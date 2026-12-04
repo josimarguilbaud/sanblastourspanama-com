@@ -1,0 +1,85 @@
+---
+/**
+ * El hueco del widget en la ficha de Cayos Holandeses (04/12/2026).
+ *
+ * El dueño decidió ese día que Holandeses solo sale en lancha privada, por la
+ * distancia. La clave compartida que montaba `<WidgetReserva>` se desactivó a
+ * las 09:15 y el botón dejó de cargar. Esta web no cobra el privado en línea:
+ * enseña su precio y manda a WhatsApp con el mensaje ya escrito.
+ *
+ * Va arriba, debajo de las etiquetas, y en todos los tamaños de pantalla: no
+ * hay barra lateral que lo repita en escritorio, porque sin clave reservable
+ * la ficha se queda a una columna.
+ *
+ * Las cifras salen de `HOLANDESES_PRIVADO` (`src/lib/precios.ts`), nunca del
+ * texto: es la regla de «ningún precio en prosa» de este repo. Los textos se
+ * escribieron a mano en los cinco idiomas (regla 8: nada de DeepL en lo
+ * visible). El precio va sin separador de miles, «$1500», como en las webs
+ * hermanas.
+ */
+import BookingCta from './BookingCta.astro';
+import { HOLANDESES_PRIVADO } from '../lib/precios';
+
+interface Props {
+  lang: string;
+}
+
+const { lang } = Astro.props;
+const { porGrupo, maxPersonas, recogida } = HOLANDESES_PRIVADO;
+const precio = `$${porGrupo}`;
+
+const TEXTOS: Record<string, { etiqueta: string; unidad: string; recogida: string; porque: string; boton: string; mensaje: string }> = {
+  en: {
+    etiqueta: 'Private boat only',
+    unidad: `per group · up to ${maxPersonas} people`,
+    recogida: `Hotel pickup at ${recogida} AM`,
+    porque: 'The crossing is the longest in San Blas, so this trip only sails as a private boat for your group.',
+    boton: 'Book on WhatsApp',
+    mensaje: `Hi! I'd like to book the private boat to Cayos Holandeses (${precio} per group, up to ${maxPersonas}). Our date and number of people:`,
+  },
+  es: {
+    etiqueta: 'Solo en lancha privada',
+    unidad: `por grupo · hasta ${maxPersonas} personas`,
+    recogida: `Recogida en tu hotel a las ${recogida} AM`,
+    porque: 'La travesía es la más larga de San Blas, así que este viaje solo sale en lancha privada para tu grupo.',
+    boton: 'Reservar por WhatsApp',
+    mensaje: `¡Hola! Quiero reservar la lancha privada a Cayos Holandeses (${precio} por grupo, hasta ${maxPersonas}). Nuestra fecha y cuántos somos:`,
+  },
+  de: {
+    etiqueta: 'Nur als Privatboot',
+    unidad: `pro Gruppe · bis zu ${maxPersonas} Personen`,
+    recogida: `Abholung im Hotel um ${recogida} Uhr`,
+    porque: 'Die Überfahrt ist die längste in San Blas, deshalb fährt diese Tour nur als Privatboot für Ihre Gruppe.',
+    boton: 'Per WhatsApp buchen',
+    mensaje: `Hallo! Ich möchte das Privatboot zu den Cayos Holandeses buchen (${precio} pro Gruppe, bis zu ${maxPersonas}). Unser Datum und wie viele wir sind:`,
+  },
+  fr: {
+    etiqueta: 'Uniquement en bateau privé',
+    unidad: `par groupe · jusqu’à ${maxPersonas} personnes`,
+    recogida: `Prise en charge à votre hôtel à ${recogida.replace(':', ' h ')}`,
+    porque: 'La traversée est la plus longue de San Blas : cette excursion ne part donc qu’en bateau privé, pour votre groupe.',
+    boton: 'Réserver sur WhatsApp',
+    mensaje: `Bonjour ! Je voudrais réserver le bateau privé pour les Cayos Holandeses (${precio} par groupe, jusqu’à ${maxPersonas}). Notre date et notre nombre :`,
+  },
+  'pt-br': {
+    etiqueta: 'Só em lancha privativa',
+    unidad: `por grupo · até ${maxPersonas} pessoas`,
+    recogida: `Busca no hotel às ${recogida.replace(':', 'h')}`,
+    porque: 'A travessia é a mais longa de San Blas, por isso este passeio só sai em lancha privativa para o seu grupo.',
+    boton: 'Reservar pelo WhatsApp',
+    mensaje: `Olá! Quero reservar a lancha privativa para os Cayos Holandeses (${precio} por grupo, até ${maxPersonas}). Nossa data e quantas pessoas somos:`,
+  },
+};
+
+const t = TEXTOS[lang] ?? TEXTOS.en;
+---
+<div class="mt-6 rounded-3xl bg-deep p-6 text-white sm:p-8" data-estado="solo-privado">
+  <p class="text-sm font-semibold uppercase tracking-wide text-lime">{t.etiqueta}</p>
+  <p class="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+    <span class="font-heading text-4xl font-bold">{precio}</span>
+    <span class="text-base text-sand/80">{t.unidad}</span>
+  </p>
+  <p class="mt-2 text-sm text-sand/80">{t.recogida}</p>
+  <p class="mt-4 text-sand/70">{t.porque}</p>
+  <BookingCta label={t.boton} message={t.mensaje} class="mt-5 w-full sm:w-auto !bg-lime !shadow-lime/30 hover:!bg-limedark" />
+</div>

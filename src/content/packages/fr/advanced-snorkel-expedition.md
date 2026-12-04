@@ -3,7 +3,7 @@ name: "Expédition Snorkeling & Récif Avancée"
 tagline: "Les récifs les plus éloignés, pour un groupe déjà familier avec les bases"
 duration: "2 jours / 1 nuit"
 heroImage: "/img/snorkel-aereo-arrecife-san-blas.webp"
-highlights: ["Récif reculé des Dutch Cays", "Snorkeling sur l'épave inclus", "Groupe plus petit, plus de temps dans l'eau", "Départ plus matinal pour des conditions plus calmes"]
+highlights: ["Récif reculé des Dutch Cays", "Snorkeling sur l'épave inclus", "Bateau privé jusqu'au récif lointain", "Départ plus matinal pour des conditions plus calmes"]
 relatedTourSlugs: ["dutch-cays-day-tour", "overwater-cabin-overnight"]
 relatedIslandSlugs: ["cayos-holandeses", "perro-chico"]
 seoTitle: "San Blas pour Amateurs de Snorkeling Confirmés"
@@ -20,7 +20,7 @@ Des voyages de club de plongée, trois amis qui organisent leurs vacances autour
 
 Le récif lointain et l'épave sont dans des directions opposées, et une seule journée oblige à choisir. Une nuit sur une île supprime ce choix. Les Cayos Holandeses obtiennent une matinée entière, quand l'eau est au plus plat et qu'il n'y a presque aucun autre bateau — c'est exactement pour cela que ce départ est plus matinal que tous nos autres. L'épave de Perro Chico, assez peu profonde pour rester au-dessus sans bouteille, a ensuite son propre créneau sans hâte au lieu d'être les vingt dernières minutes avant le retour.
 
-Nous gardons le groupe petit volontairement. Moins de monde au-dessus du même corail, c'est moins de sédiment soulevé, moins de palmes dans votre champ, et un guide qui peut montrer plutôt que compter.
+L'étape des Cayos Holandeses se fait en bateau privé : là-bas, le groupe n'est que le vôtre. Moins de monde au-dessus du même corail, c'est moins de sédiment soulevé, moins de palmes dans votre champ, et un guide qui peut montrer plutôt que compter.
 
 ## Ce qu'il faut nous dire en écrivant
 

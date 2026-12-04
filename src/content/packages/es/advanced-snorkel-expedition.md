@@ -3,7 +3,7 @@ name: "Expedición Avanzada de Snorkel y Arrecife"
 tagline: "Los arrecifes más lejanos, para un grupo que ya conoce lo básico de San Blas"
 duration: "2 días / 1 noche"
 heroImage: "/img/snorkel-aereo-arrecife-san-blas.webp"
-highlights: ["Arrecife remoto de Cayos Holandeses", "Snorkel en el barco hundido incluido", "Grupo más pequeño, más tiempo en el agua", "Salida temprana para aguas más calmas"]
+highlights: ["Arrecife remoto de Cayos Holandeses", "Snorkel en el barco hundido incluido", "Lancha privada al arrecife lejano", "Salida temprana para aguas más calmas"]
 relatedTourSlugs: ["dutch-cays-day-tour", "overwater-cabin-overnight"]
 relatedIslandSlugs: ["cayos-holandeses", "perro-chico"]
 seoTitle: "San Blas para Quienes Ya Hacen Snorkel"
@@ -20,7 +20,7 @@ Viajes de club de buceo, tres amigos que arman sus vacaciones alrededor de arrec
 
 El arrecife lejano y el barco hundido quedan en direcciones distintas, y un día obliga a elegir. Una noche en isla elimina esa elección. Cayos Holandeses se lleva una mañana completa, con el agua en su punto más plano y casi sin tráfico de otras lanchas — esa es exactamente la razón de que su salida sea más temprana que la de cualquier otro tour nuestro. El barco hundido de Perro Chico, tan poco profundo que puedes quedarte encima de él sin tanque, tiene después su propio rato sin prisa en vez de ser los últimos veinte minutos antes de que la lancha vire al continente.
 
-Mantenemos el grupo pequeño a propósito. Menos gente sobre el mismo coral significa menos sedimento levantado, menos aletas en tu encuadre, y un guía que puede señalar cosas en vez de contar cabezas.
+El tramo a Cayos Holandeses va en lancha privada, así que allá el grupo es solo el tuyo. Menos gente sobre el mismo coral significa menos sedimento levantado, menos aletas en tu encuadre, y un guía que puede señalar cosas en vez de contar cabezas.
 
 ## Qué contarnos al escribir
 

@@ -7,7 +7,7 @@ bestFor: ["schnorcheln", "premium-tour", "riffqualitaet"]
 isInhabited: false
 relatedTourKeys: ["day_tour_cayos_holandeses"]
 seoTitle: "Cayos Holandeses, San Blas — Das beste Riff"
-seoDescription: "Cayos Holandeses ist das entlegenste Riff von San Blas: eine Lagune im Korallenring, erreichbar mit Abholung um 4:30 Uhr und Mindestteilnehmerzahl."
+seoDescription: "Cayos Holandeses ist das entlegenste Riff von San Blas: eine Lagune im Korallenring, nur im Privatboot erreichbar, mit Abholung um 4:30 Uhr."
 ---
 
 Fragen Sie einen Guide in San Blas, welches Riff das beste Schnorcheln bietet, und die Antwort lautet immer gleich: Cayos Holandeses. Es ist der entfernteste Punkt, den die meisten Touren erreichen — eine türkise Lagune, eingefasst von einem Korallenring, weit draußen jenseits der belebten Inseln nahe dem Festland.
@@ -16,13 +16,13 @@ Fragen Sie einen Guide in San Blas, welches Riff das beste Schnorcheln bietet, u
 
 Was dieses Riff schützt, ist genau das, was es unbequem erreichbar macht. Weniger Boote nehmen die lange Überfahrt auf sich, also gibt es weniger Verkehr über den Korallen — und der Unterschied ist sichtbar: Die Korallen hier sind deutlich besser erhalten als an den Riffen nahe Cartí, die an jedem Betriebstag Boot um Boot empfangen. Sie zahlen nicht für eine längere Fahrt, sondern für das, was die längere Fahrt fernhält.
 
-## Was sich bei der Buchung dieser Tour ändert
+## Wie man hinauskommt
 
-Wegen der zusätzlichen Distanz folgt die Tour zu den Cayos Holandeses eigenen Regeln, und alle drei sollte man vorher kennen:
+Wegen der zusätzlichen Distanz folgen die Cayos Holandeses eigenen Regeln, und alle drei sollte man vorher kennen:
 
 - **Abholung gegen 4:30 Uhr**, früher als die 5:00–5:45 Uhr aller anderen Tagestouren, weil die Bootsüberfahrt länger dauert.
-- **Es gilt eine Mindestteilnehmerzahl** pro Buchung — die Überfahrt wird nicht für ein oder zwei Personen gefahren.
-- **Kein Kinderrabatt.** Auf dieser Tour zahlen Erwachsene und Kinder denselben Preis, anders als bei den übrigen Tagestouren.
+- **Nur im Privatboot.** Eine geteilte Abfahrt gibt es nicht: Das [Boot wird als Ganzes gebucht](/de/tours/dutch-cays-day-tour), für Ihre Gruppe, zu einem Preis, ob Sie zu zweit oder zu sechst sind.
+- **Keine Mindestzahl und kein Kinderpreis auszurechnen**, gerade weil der Preis pro Boot gilt und nicht pro Sitzplatz.
 
 ## Was dieser Stopp nicht ist
 
@@ -30,7 +30,7 @@ Es ist ein Riff und eine Lagune, keine Insel mit Serviceangebot. Nennenswerte In
 
 ## Diese Tour oder die VIP-Tour?
 
-Seien Sie ehrlich zu Ihrer Priorität. Wenn die Riffqualität der ganze Grund Ihrer San-Blas-Reise ist, dann ist das die Tour, und der Wecker um 4:30 Uhr ist der Preis. Wenn Schnorcheln nur ein guter Teil eines Tages ist, den Sie vor allem an Stränden verbringen wollen, bietet die VIP-Tagestour solides geführtes Schnorcheln näher an der Küste, zu normaler Zeit und ohne Mindestgruppe.
+Seien Sie ehrlich zu Ihrer Priorität. Wenn die Riffqualität der ganze Grund Ihrer San-Blas-Reise ist, dann ist das die Tour, und der Wecker um 4:30 Uhr ist der Preis. Wenn Schnorcheln nur ein guter Teil eines Tages ist, den Sie vor allem an Stränden verbringen wollen, bietet die VIP-Tagestour solides geführtes Schnorcheln näher an der Küste, zu normaler Zeit und zu einem Preis pro Person, der für eine bis drei Personen weit besser passt als ein ganzes Boot.
 
 ## Gut zu wissen
 
@@ -43,14 +43,14 @@ Seien Sie ehrlich zu Ihrer Priorität. Wenn die Riffqualität der ganze Grund Ih
 ### Warum startet die Tour zu den Cayos Holandeses so früh?
 Die Abholung erfolgt gegen 4:30 Uhr, weil die Bootsüberfahrt von Cartí hinaus zu den Cayos Holandeses erheblich länger dauert als zu den Inseln nahe dem Festland. Nur der frühere Start macht es möglich, das Riff zu erreichen, wirklich Zeit im Wasser zu verbringen und trotzdem am selben Abend zurück in Panama-Stadt zu sein.
 
-### Gibt es eine Mindestteilnehmerzahl für diese Tour?
-Ja. Wegen der zusätzlichen Distanz verlangt die Tour zu den Cayos Holandeses eine Mindestgruppengröße pro Buchung. Ist Ihre Gruppe kleiner, kann die Tour dennoch stattfinden, sobald weitere Reisende dasselbe Datum buchen — fragen Sie also nach konkreten Terminen, statt es abzuschreiben.
+### Kann ich in einem geteilten Boot zu den Cayos Holandeses fahren?
+Nein. Wegen der zusätzlichen Distanz fahren die Cayos Holandeses nur als Privatboot, als Ganzes für Ihre Gruppe gebucht. Es gibt keine geteilte Abfahrt, auf die man warten müsste, und keine Mindestzahl. Sind Sie zu dritt oder weniger, ist die VIP-Tagestour die geteilte Option, mit einem Preis pro Person.
 
-### Zahlen Kinder auf der Tour zu den Cayos Holandeses weniger?
-Nein. Dies ist die eine San-Blas-Tagestour, auf der Erwachsene und Kinder denselben Preis zahlen. Es gibt keinen Kinderrabatt, gerade weil die Kosten von der Überfahrt bestimmt werden und nicht von der Zahl der Sitzplätze.
+### Wie wird das Boot zu den Cayos Holandeses berechnet?
+Pro Boot, nicht pro Person: ein Preis für eine Gruppe mit bis zu sechs Personen, unabhängig vom Alter, also ohne gesonderten Kinderpreis. So wird es berechnet, weil die Kosten des Tages von der Überfahrt bestimmt werden und nicht von der Zahl der Sitzplätze. Den aktuellen Betrag finden Sie auf der [Seite des Ausflugs](/de/tours/dutch-cays-day-tour).
 
 ### Lohnen sich die Cayos Holandeses gegenüber der VIP-Tagestour?
-Das hängt davon ab, weswegen Sie kommen. Die Cayos Holandeses haben die am besten erhaltenen Korallen des Archipels, und nichts näher an der Küste kommt daran heran. Die VIP-Tour hat den freundlicheren Zeitplan, keine Mindestgruppe, einen Kinderpreis und das Wrackschnorcheln. Keine ist grundsätzlich besser; sie sind für unterschiedliche Prioritäten gebaut.
+Das hängt davon ab, weswegen Sie kommen. Die Cayos Holandeses haben die am besten erhaltenen Korallen des Archipels, und nichts näher an der Küste kommt daran heran. Die VIP-Tour hat den freundlicheren Zeitplan, einen Preis pro Person mit Kinderpreis und das Wrackschnorcheln. Keine ist grundsätzlich besser; sie sind für unterschiedliche Prioritäten gebaut.
 
 ### Kann man an den Cayos Holandeses übernachten?
 Nein. Es handelt sich um unbewohnte Inselchen und ein Riff, die als Tagesstopp besucht werden. Übernachtungen in San Blas finden auf bewohnten Inseln in Guna-geführten Hütten statt und werden nach Hüttentyp gebucht, nicht nach namentlich genannter Insel.

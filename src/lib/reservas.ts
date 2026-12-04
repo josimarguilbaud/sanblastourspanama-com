@@ -34,6 +34,12 @@
  *    WhatsApp, que es lo correcto para un producto que se cotiza.
  * 2. **Los 11 paquetes.** No tienen `tour_key` a propósito: son conceptos que
  *    se arman sobre el catálogo real, sin precio ni isla fija. WhatsApp.
+ * 3. **`dutch-cays-day-tour`** (desde el 04/12/2026). El dueño decidió que
+ *    Cayos Holandeses solo sale en lancha privada, por la distancia: un precio
+ *    por grupo de hasta 6 (`HOLANDESES_PRIVADO` de `src/lib/precios.ts`). La
+ *    clave compartida `day_tour_cayos_holandeses` quedó desactivada ese día a
+ *    las 09:15, y desde entonces el botón de esta ficha no cargaba. La ficha
+ *    pinta el precio del privado y WhatsApp en el hueco del widget.
  *
  * ── Limitación conocida de las estadías ───────────────────────────────────
  * ⚠️ Las 5 páginas de alojamiento apuntan todas a `overnight_stay`, que es UN
@@ -55,7 +61,6 @@ export const CLAVES_RESERVABLES = new Set([
   'day_tour_basico',
   'day_tour_vip',
   'day_tour_isla_diablo',
-  'day_tour_cayos_holandeses',
   'overnight_stay',
 ]);
 
@@ -70,7 +75,7 @@ const IDIOMA_WIDGET: Record<string, string> = {
 
 /**
  * La clave con la que reservar esta entrada, o `null` si no se reserva en
- * línea. Devolver `null` es una respuesta legítima, no un fallo: seis de los
+ * línea. Devolver `null` es una respuesta legítima, no un fallo: siete de los
  * dieciséis productos se cotizan por WhatsApp a propósito.
  */
 export function claveDeReserva(datos: { tourKey?: string; category?: string }): string | null {

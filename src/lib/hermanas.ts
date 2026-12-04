@@ -88,10 +88,13 @@ const GUIAS: Record<string, Destino> = {
 
 /** Isla de esta web → su página comercial en sanblasfull.
  *  ⚠️ Los slugs NO coinciden siempre: aquí es `chichime` y allí `isla-chichime`.
- *  Solo están las islas que tienen página allí; las demás no se enlazan. */
+ *  Solo están las islas que tienen página allí; las demás no se enlazan.
+ *  ⚠️ Chichime va a la FICHA de isla (`/islas/`), no a `/pasadia/`: desde el
+ *  04/12/2026 la recibe un solo tour, así que su página comercial deja de
+ *  existir y pasa a ser un 301 a la ficha. Enlazar al 301 regala un salto. */
 const ISLAS: Record<string, Destino> = {
   'perro-chico': { sitio: 'full', ruta: '/pasadia/isla-perro-chico' },
-  chichime: { sitio: 'full', ruta: '/pasadia/isla-chichime' },
+  chichime: { sitio: 'full', ruta: '/islas/isla-chichime' },
   'isla-diablo': { sitio: 'full', ruta: '/pasadia/isla-diablo' },
   'isla-aguja': { sitio: 'full', ruta: '/pasadia/isla-aguja' },
   'isla-pelicano': { sitio: 'full', ruta: '/pasadia/isla-pelicano' },

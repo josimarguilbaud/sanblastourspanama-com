@@ -38,6 +38,7 @@ import {
   RANGO_DIA,
   RANGO_NOCHE,
   VERIFICADO,
+  HOLANDESES_PRIVADO,
 } from '../lib/precios';
 
 const locale = (Astro.currentLocale ?? defaultLocale) as Locale;
@@ -72,7 +73,8 @@ const NUMEROS: Record<string, string | number> = {
   tarjeta: RECARGO_TARJETA_PCT,
   playaBonita: RECOGIDA_PLAYA_BONITA,
   nochesMax: NOCHES_MAX,
-  minCayos: TOURS_DIA.find((x) => x.minViajeros)?.minViajeros ?? 4,
+  holandesesGrupo: HOLANDESES_PRIVADO.porGrupo,
+  holandesesMax: HOLANDESES_PRIVADO.maxPersonas,
   verificado: fecha,
 };
 
@@ -177,6 +179,18 @@ const aggregateOffersLd = [
         })}
       </tbody>
     </table>
+  </div>
+
+  <!-- Cayos Holandeses, solo en lancha privada desde el 04/12/2026. Va fuera de
+       la tabla porque su precio es por grupo: dentro, la columna «por persona»
+       le haría decir $1500 por cabeza. -->
+  <div class="mt-4 rounded-2xl bg-white p-5 ring-1 ring-deep/10">
+    <p class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+      <a href={ficha(HOLANDESES_PRIVADO.slug)} class="font-heading font-bold text-teal hover:underline">{t.privado.nombre}</a>
+      <span class="font-heading text-lg font-bold text-coral">${HOLANDESES_PRIVADO.porGrupo}</span>
+      <span class="text-sm text-deep/70">{r(t.privado.unidad)}</span>
+    </p>
+    <p class="mt-2 text-sm text-deep/70">{r(t.privado.texto)}</p>
   </div>
 </section>
 
