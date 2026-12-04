@@ -1,62 +1,70 @@
 ---
-name: "Tour Cayos Holandeses"
+name: "Cayos Holandeses im Privatboot"
 category: "day-tour"
-tagline: "Das entfernteste, unberührteste Riff in San Blas — für ernsthafte Schnorchler"
+tagline: "Das entfernteste, unberührteste Riff in San Blas — in einem Boot nur für Ihre Gruppe"
 heroImage: "/img/agua-esmeralda-palmeras-san-blas.webp"
 gallery: []
 duration: "Ganztägig, frühere Abfahrt (~4:30 Uhr Abholung)"
-bestFor: ["premium", "schnorcheln", "riffqualitaet"]
+bestFor: ["privat", "schnorcheln", "riffqualitaet"]
 tourKey: "day_tour_cayos_holandeses"
 relatedIslandSlugs: ["cayos-holandeses"]
-seoTitle: "Cayos Holandeses: Lohnt sich der 4:30-Uhr-Start?"
-seoDescription: "Die Tour zu den Cayos Holandeses erreicht das entlegenste und best erhaltene Riff von San Blas. Frühere Abfahrt, Mindestgruppe, Premium-Schnorcheln."
+seoTitle: "Cayos Holandeses: Warum es dorthin nur Privatboote gibt"
+seoDescription: "Das entlegenste, best erhaltene Riff von San Blas im Privatboot für Ihre Gruppe: ein Preis pro Boot, Abholung 4:30 Uhr, Schnorcheln und Mittagessen."
 ---
 
-Fragen Sie irgendeinen Guide in San Blas, welche Tour das beste Schnorcheln bietet — die Antwort ist diese. [Cayos Holandeses](/de/islands/cayos-holandeses) ist eine türkise Lagune innerhalb eines Korallenrings, der entfernteste Punkt, den die meisten Boote erreichen — und genau die Entfernung hat das Riff in diesem Zustand gehalten.
+Fragen Sie irgendeinen Guide in San Blas, welcher Ausflug das beste Schnorcheln bietet — die Antwort ist dieser. [Cayos Holandeses](/de/islands/cayos-holandeses) ist eine türkise Lagune innerhalb eines Korallenrings, der entfernteste Punkt, den die meisten Boote erreichen — und genau die Entfernung hat das Riff in diesem Zustand gehalten. Sie ist auch der Grund, warum dieser Ausflug heute nur noch als Privatboot für Ihre Gruppe fährt.
 
-## Was diese Tour unterscheidet
+## Warum nur privat
 
-- **Frühere Abholung** — gegen 4:30 Uhr statt der üblichen 5:00–5:45 Uhr, weil die Überfahrt länger ist.
-- **Es gilt eine Mindestgruppengröße** — wegen der zusätzlichen Distanz fährt die Tour nur ab einer Mindestzahl von Reisenden pro Buchung.
-- **Keine Kinderermäßigung** — anders als bei unseren übrigen Tagestouren zahlen Erwachsene und Kinder hier gleich viel.
-- **Die Riffqualität ist der ganze Zweck** — nur wenige Boote fahren so weit hinaus, entsprechend weniger Betrieb über den Korallen, und der Unterschied zu näheren Riffen ist schon von der Oberfläche zu sehen.
+Die Überfahrt zu den Cayos Holandeses ist die längste im Archipel, und sie kostet denselben Treibstoff und dieselben Stunden, ob das Boot zwei Personen trägt oder sechs. Als geteilte Tour fand ein Termin erst statt, wenn genug Fremde ihn gebucht hatten. Jetzt wird das Boot als Ganzes verkauft: ein Preis für Ihre Gruppe, an dem Datum, das Sie wählen.
+
+- **Keine Mindestzahl** — das Boot fährt mit Ihnen, ob Sie zu zweit oder zu sechst sind.
+- **Niemand an Bord, den Sie nicht mitgebracht haben** — die Aufmerksamkeit des Guides, die Stopps und die Zeit im Wasser gehören Ihrer Gruppe.
+- **Ein Preis für das ganze Boot** — er ändert sich nicht mit dem Alter, es gibt also keinen Kinderpreis auszurechnen.
+- **Frühere Abholung** — gegen 4:30 Uhr statt der üblichen 5:00–5:45 Uhr, weil die Überfahrt länger dauert.
+
+## Die Route
+
+Der Tag führt zur Isla Tortuga, nach Banedup und zur Isla Estrella, dazu ein Halt an der Piscina Natural, der flachen Sandbank, auf der man watet statt schwimmt. Nur wenige Boote fahren so weit hinaus, also gibt es weniger Verkehr über den Korallen, und der Unterschied zu den Riffen nahe Cartí ist schon von der Oberfläche aus sichtbar.
 
 ## Was enthalten ist
 
-- ✅ Tür-zu-Tür-4x4-Transport und Bootstransfers, mit längerer Überfahrt als bei unseren Standardtouren
-- ✅ Schnorcheln an den Cayos Holandeses
+- ✅ Privater Tür-zu-Tür-4x4-Transport und ein Privatboot für Ihre Gruppe
+- ✅ Ein erfahrener Guna-Guide
+- ✅ Schnorchelausrüstung und Schwimmwesten
 - ✅ Mittagessen mit Getränk
-- ✅ Schwimmwesten und ein erfahrener lokaler Guna-Guide
 - ⛔ Guna-Yala-Gemeinschaftssteuer (separat zu zahlen, bar oder mit Karte beim Fahrer)
 
-## Für wen diese Tour gedacht ist
+## Für wen dieser Ausflug gedacht ist
 
-Seien Sie ehrlich zu Ihren Prioritäten. Wenn das Riff der Grund Ihrer Panamareise ist und Sie dafür gern eine Stunde Schlaf und etwas Flexibilität eintauschen, hat das Archipel nichts Vergleichbares. Ist Schnorcheln eher ein netter Zusatz als der Sinn des Tages, gibt Ihnen die [VIP-Tagestour](/de/tours/vip-day-tour) eine geführte Einheit näher an der Küste zu normaler Zeit — und die werden Sie mehr genießen als einen Wecker um 4:30 Uhr.
+Am meisten haben Gruppen von vier bis sechs Personen davon, denen das Riff am wichtigsten ist: Der Preis gilt pro Boot, er verteilt sich also am besten, wenn das Boot voll ist. Er passt auch zu Familien und Freunden, die einen langen Tag auf See lieber nicht mit Fremden teilen.
 
-**Schreiben Sie uns auf WhatsApp** für Verfügbarkeit, den aktuellen Preis und die Mindestgruppe an Ihrem Datum.
+Sind Sie zu dritt oder weniger, steigt der Preis pro Kopf schnell. Die [VIP-Tagestour](/de/tours/vip-day-tour) ist die geteilte Alternative: geführtes Schnorcheln näher an der Küste, normale Zeiten und ein Preis pro Person.
+
+**Schreiben Sie uns auf WhatsApp** mit Ihrem Datum und wie viele Sie sind — der Button oben auf dieser Seite hat die Nachricht schon vorbereitet.
 
 ## Häufige Fragen
+
+### Kann ich mich noch einer geteilten Tour zu den Cayos Holandeses anschließen?
+
+Nein. Weil die Überfahrt mit zwei Personen an Bord genauso viel kostet wie mit sechs, hing eine geteilte Abfahrt davon ab, dass andere Reisende dasselbe Datum buchten, und ein Termin konnte bis zuletzt unbestätigt bleiben. Das Privatboot fährt an dem Tag, den Sie wählen, sofern das Wetter es erlaubt.
+
+### Wie viele Personen passen ins Boot?
+
+Bis zu sechs. Der Preis ist derselbe, ob Sie zu zweit oder zu sechst sind, ein volles Boot ist pro Kopf also die günstigste Art zu fahren. Für eine größere Gruppe fragen Sie uns auf WhatsApp.
 
 ### Warum ist die Abholung so viel früher als bei den anderen Touren?
 
 Die Bootsüberfahrt zu den Cayos Holandeses ist deutlich länger als zu den näheren Inselgruppen, und das Meer ist früh am Tag ruhiger. Der Start gegen 4:30 Uhr ist das, was es möglich macht, so weit hinauszufahren, wirklich Zeit im Wasser zu verbringen und am selben Abend zurück zu sein.
 
-### Wie groß ist die Mindestgruppe?
-
-Die Tour fährt erst, wenn für das Datum eine Mindestzahl von Reisenden gebucht ist. Wie es an Ihrem Wunschtag aussieht, sagen wir Ihnen, sobald Sie schreiben — oft ist die Fahrt bereits bestätigt und Sie schließen sich einfach an.
-
-### Zahlen Kinder dasselbe wie Erwachsene?
-
-Ja. Das ist die einzige Tagestour ohne Kinderermäßigung, eine direkte Folge von Treibstoff und Zeit, die die längere Überfahrt kostet. Wer mit Kindern reist und die Kinderrate möchte, findet sie bei allen anderen Tagestouren.
-
 ### Wird mir auf der Bootsfahrt schlecht?
 
 Sie ist länger und offener als die anderen Routen. Wer zu Reiseübelkeit neigt, nimmt besser vor der Abfahrt etwas ein statt erst bei den ersten Symptomen — dasselbe gilt für die kurvige Bergstraße nach Cartí.
 
-### Muss ich eigene Schnorchelausrüstung mitbringen?
+### Ist Schnorchelausrüstung inklusive?
 
-Bringen Sie sie mit, wenn Sie welche haben. Ausrüstung ist manchmal vorhanden, aber weder ihre Verfügbarkeit noch die Passform sind garantiert — und ausgerechnet auf der Tour, deren ganzer Zweck das Riff ist, ist eine undichte Maske eine ärgerliche Art, den Vormittag zu verbringen.
+Ja, zusammen mit den Schwimmwesten. Wenn Sie eine Maske haben, die Ihnen gut passt, bringen Sie sie trotzdem mit: Ausgerechnet auf dem Ausflug, dessen ganzer Zweck das Riff ist, ist eine undichte Maske eine ärgerliche Art, den Vormittag zu verbringen.
 
-### Gibt es an den Cays Einrichtungen?
+### Gibt es dort draußen Einrichtungen?
 
-Praktisch keine — das hier ist ein Riff und eine Lagune, keine Insel mit Infrastruktur. Nehmen Sie Wasser, Sonnenschutz und eine Kopfbedeckung mit und rechnen Sie damit, dass die Sonne über offenem Wasser weit stärker wirkt, als sie sich anfühlt.
+Sehr wenige — das hier sind ein Riff, eine Lagune und kleine Inselchen, kein Resort. Das Mittagessen mit Getränk ist inklusive; nehmen Sie Wasser, Sonnenschutz und eine Kopfbedeckung mit und rechnen Sie damit, dass die Sonne über offenem Wasser weit stärker wirkt, als sie sich anfühlt.

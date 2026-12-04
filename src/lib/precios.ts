@@ -59,7 +59,12 @@ export interface PrecioTourDia {
 }
 
 /**
- * Los cuatro tours de un día que se pueden reservar y pagar en esta web.
+ * Los tres tours de un día que se pueden reservar y pagar en esta web.
+ *
+ * Eran cuatro hasta el 04/12/2026: Cayos Holandeses salió de la lista al pasar
+ * a ser solo privado (ver `HOLANDESES_PRIVADO`, abajo). Su fila no puede
+ * quedarse: el script exige que cada una esté en el catálogo vivo, y la clave
+ * compartida ya no lo está.
  *
  * ⚠️ El formato de cada línea lo lee `scripts/verificar-reservas.mjs` con una
  * expresión regular. Si se reordenan los campos o se parte una línea en dos,
@@ -70,8 +75,34 @@ export const TOURS_DIA: PrecioTourDia[] = [
   { tourKey: 'day_tour_basico', slug: 'classic-day-tour', adulto: 114, abono: 41, minViajeros: null },
   { tourKey: 'day_tour_vip', slug: 'vip-day-tour', adulto: 135, abono: 62, minViajeros: null },
   { tourKey: 'day_tour_isla_diablo', slug: 'isla-diablo-day-tour', adulto: 135, abono: 62, minViajeros: null },
-  { tourKey: 'day_tour_cayos_holandeses', slug: 'dutch-cays-day-tour', adulto: 225, abono: 100, minViajeros: 4 },
 ];
+
+/**
+ * Cayos Holandeses, solo en lancha privada (decisión del dueño, 04/12/2026).
+ *
+ * La travesía es la más larga del archipiélago y ya no sale en compartido: se
+ * vende la lancha entera, con un precio por grupo de hasta `maxPersonas`. Esta
+ * web no la cobra en línea (su clave no está en `CLAVES_RESERVABLES`): la ficha
+ * pinta este precio y manda a WhatsApp.
+ *
+ * ⚠️ `scripts/verificar-reservas.mjs` NO coteja esta constante, a propósito:
+ * el producto privado vive en el catálogo de las otras webs, no en el de esta
+ * (`?site=sanblastourspanama` no lo trae). La fuente es la decisión del dueño
+ * del 04/12/2026, la misma que siembra el motor de reservas.
+ *
+ * ⚠️ Va FUERA de `TOURS_DIA` y de `RANGO_DIA`: es un precio por grupo, y
+ * mezclarlo con los precios por persona haría decir a /prices que un tour de un
+ * día cuesta «hasta $1500 por persona».
+ */
+export const HOLANDESES_PRIVADO = {
+  tourKey: 'day_tour_cayos_holandeses',
+  slug: 'dutch-cays-day-tour',
+  /** USD por la lancha entera, no por persona. */
+  porGrupo: 1500,
+  maxPersonas: 6,
+  /** Hora de recogida en el hotel, antes que el resto por la travesía. */
+  recogida: '4:30',
+};
 
 export interface PrecioCabana {
   /** La clave de la sub-opción dentro de `overnight_stay`. */

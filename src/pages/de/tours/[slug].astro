@@ -6,12 +6,13 @@ import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import EnlaceHermana from '../../../components/EnlaceHermana.astro';
 import WidgetReserva from '../../../components/WidgetReserva.astro';
 import ReservarArriba from '../../../components/ReservarArriba.astro';
+import ReservaPrivada from '../../../components/ReservaPrivada.astro';
 import BarraReservar from '../../../components/BarraReservar.astro';
 import { localesForSlug } from '../../../i18n/content';
 import { useTranslations } from '../../../i18n/ui';
 import { claveDeReserva } from '../../../lib/reservas';
 import { faqJsonLd } from '../../../lib/faq';
-import { TOURS_DIA, CABANAS } from '../../../lib/precios';
+import { TOURS_DIA, CABANAS, HOLANDESES_PRIVADO } from '../../../lib/precios';
 import { Image } from 'astro:assets';
 import { resolverImagen } from '../../../lib/images';
 
@@ -41,8 +42,13 @@ const claveReservable = claveDeReserva({ tourKey, category });
 // correcto, inventar un precio es justo el error que ese fichero previene.
 const baseUrl = Astro.site?.toString().replace(/\/$/, '');
 const pageUrl = `${baseUrl}/de/tours/${slug}`;
-let offers: { '@type': string; price: number; priceCurrency: string; availability: string; url: string } | undefined;
-if (category === 'day-tour') {
+let offers: { '@type': string; price: number; priceCurrency: string; availability: string; url: string; eligibleQuantity?: { '@type': string; maxValue: number } } | undefined;
+// Cayos Holandeses solo sale en lancha privada desde el 04/12/2026: su precio
+// es por grupo, no por persona, y sale de HOLANDESES_PRIVADO. Ver ReservaPrivada.astro.
+const esHolandesesPrivado = tourKey === HOLANDESES_PRIVADO.tourKey;
+if (esHolandesesPrivado) {
+  offers = { '@type': 'Offer', price: HOLANDESES_PRIVADO.porGrupo, priceCurrency: 'USD', availability: 'https://schema.org/InStock', url: pageUrl, eligibleQuantity: { '@type': 'QuantitativeValue', maxValue: HOLANDESES_PRIVADO.maxPersonas } };
+} else if (category === 'day-tour') {
   const precioEntry = TOURS_DIA.find((t) => t.tourKey === tourKey);
   if (precioEntry) {
     offers = { '@type': 'Offer', price: precioEntry.adulto, priceCurrency: 'USD', availability: 'https://schema.org/InStock', url: pageUrl };
@@ -110,6 +116,7 @@ const faqLd = faqJsonLd(entry.body ?? '');
         ))}
       </div>
 
+      {esHolandesesPrivado && <ReservaPrivada lang="de" />}
       {claveReservable && <ReservarArriba lang="de" precio={offers?.price} />}
       {claveReservable && <BarraReservar lang="de" precio={offers?.price} />}
 

@@ -3,7 +3,7 @@ name: "Fortgeschrittene Schnorchel- & Riff-Expedition"
 tagline: "Die entferntesten Riffe, für eine Gruppe, die die Grundlagen bereits kennt"
 duration: "2 Tage / 1 Nacht"
 heroImage: "/img/snorkel-aereo-arrecife-san-blas.webp"
-highlights: ["Entlegenes Riff der Dutch Cays", "Schiffswrack-Schnorcheln inklusive", "Kleinere Gruppe, mehr Wasserzeit", "Frühere Abfahrt für ruhigere Bedingungen"]
+highlights: ["Entlegenes Riff der Dutch Cays", "Schiffswrack-Schnorcheln inklusive", "Privatboot zum fernen Riff", "Frühere Abfahrt für ruhigere Bedingungen"]
 relatedTourSlugs: ["dutch-cays-day-tour", "overwater-cabin-overnight"]
 relatedIslandSlugs: ["cayos-holandeses", "perro-chico"]
 seoTitle: "San Blas für erfahrene Schnorchler"
@@ -20,7 +20,7 @@ Reisen von Tauchclubs, drei Freunde, die ihren Urlaub um Riffe herum planen, Paa
 
 Das entlegene Riff und das Wrack liegen in verschiedenen Richtungen, und ein einzelner Tag zwingt zur Wahl. Eine Nacht auf einer Insel nimmt diese Wahl weg. Die Cayos Holandeses bekommen einen ganzen frühen Vormittag, wenn das Wasser am flachsten ist und kaum ein anderes Boot unterwegs ist — genau deshalb startet diese Tour früher als jede andere bei uns. Das Wrack von Perro Chico, so flach, dass man ohne Flasche darüber schweben kann, bekommt danach seinen eigenen unbeeilten Slot, statt die letzten zwanzig Minuten vor der Rückfahrt zu sein.
 
-Wir halten die Gruppe bewusst klein. Weniger Menschen über demselben Korallenstück heißt weniger aufgewirbeltes Sediment, weniger Flossen im Bild und ein Guide, der zeigen kann statt zu zählen.
+Die Etappe zu den Cayos Holandeses fährt als Privatboot, draußen ist die Gruppe also nur Ihre. Weniger Menschen über demselben Korallenstück heißt weniger aufgewirbeltes Sediment, weniger Flossen im Bild und ein Guide, der zeigen kann statt zu zählen.
 
 ## Was Sie uns schreiben sollten
 

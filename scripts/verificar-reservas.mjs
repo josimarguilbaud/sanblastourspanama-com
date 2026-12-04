@@ -18,10 +18,13 @@
  * anunciaba $135 para dos tours de $114 y $149, y nadie lo vio.
  *
  * Así que la segunda mitad de este script compara, una a una, todas las cifras
- * de `precios.ts` contra lo que responde la API: precio de los cuatro tours de
+ * de `precios.ts` contra lo que responde la API: precio de los tres tours de
  * un día, abono de cada uno, mínimo de viajeros, precio y noche extra de las
  * cinco cabañas, impuesto de la comarca, suplemento de Playa Bonita y noches
  * máximas.
+ *
+ * `HOLANDESES_PRIVADO` no se coteja: es un producto privado que vive en el
+ * catálogo de las otras webs, no en el de esta (ver `precios.ts`).
  *
  * ⚠️ Lo único que NO se puede contrastar es `RECARGO_TARJETA_PCT`: el 7 % no
  * viaja en `/api/tours`, vive en el motor de cobros. Está anotado como límite
@@ -168,7 +171,7 @@ if (!toursEscritos?.length || !cabanasEscritas?.length) {
   console.error('  ✗ No pude leer TOURS_DIA o CABANAS de src/lib/precios.ts.');
   console.error('    ¿Se partió alguna entrada en varias líneas? Este script espera una por línea.');
 } else {
-  /* 1. Los cuatro tours de un día: precio, abono y mínimo de viajeros. */
+  /* 1. Los tours de un día: precio, abono y mínimo de viajeros. */
   for (const t of toursEscritos) {
     const vivo = respuesta.catalog?.[t.tourKey];
     if (!vivo) {

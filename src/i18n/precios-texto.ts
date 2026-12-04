@@ -64,6 +64,9 @@ export interface TextoPrecios {
   verFicha: string;
   /** Por slug de la ficha en `/tours/`. */
   tours: Record<string, FilaTour>;
+  /** Cayos Holandeses, solo en lancha privada desde el 04/12/2026: precio por
+   *  grupo, así que va en una línea propia bajo la tabla por persona. */
+  privado: { nombre: string; unidad: string; texto: string };
 
   nocheH2: string;
   nocheIntro: string;
@@ -136,12 +139,13 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
         incluye:
           'Isla Diablo, neighbouring Isla Hierva, the Piscina de Estrellas sandbank and a visit to a Guna community. Same transport, lunch and guide as the classic trip.',
       },
-      'dutch-cays-day-tour': {
-        nombre: 'Dutch Cays premium',
-        incluye:
-          'The reef furthest from the coast, and for that reason the best preserved one: a longer boat ride, basic snorkel gear and lunch on board or on an island.',
-        nota: 'Runs with a minimum of {minCayos} travellers.',
-      },
+    },
+
+    privado: {
+      nombre: 'Dutch Cays, private boat',
+      unidad: 'per group of up to {holandesesMax}',
+      texto:
+        'The farthest reef in San Blas only sails as a private boat: one price for the whole boat, not per person, which is why it sits outside the table above. You book it on WhatsApp.',
     },
 
     nocheH2: 'Overnight stay prices',
@@ -205,7 +209,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       {
         titulo: 'Your group size, in one case only',
         texto:
-          'Every price is per person, so travelling as a couple costs the same per head as travelling as a group of eight. The one exception is the Dutch Cays tour, which needs {minCayos} travellers to sail.',
+          'Every day-tour price is per person, so travelling as a couple costs the same per head as travelling as a group of eight. The one exception is the Dutch Cays: the crossing is so long that it only sails as a private boat, priced per group of up to {holandesesMax}, so a full boat works out far cheaper per head than a half-empty one.',
       },
       {
         titulo: 'Which cabin, not which island',
@@ -232,7 +236,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     faq: [
       {
         q: 'How much does a San Blas tour cost per person?',
-        a: 'From ${diaDesde} per person for a full day trip out of Panama City, up to ${diaHasta} for the Dutch Cays premium tour. Sleeping on an island starts at ${nocheDesde} per person per night. The Guna Yala comarca tax is paid separately at the border: ${impExtranjero} for foreigners, ${impResidente} for residents.',
+        a: 'From ${diaDesde} to ${diaHasta} per person for a full day trip out of Panama City. The Dutch Cays only sail as a private boat, at ${holandesesGrupo} for a group of up to {holandesesMax}. Sleeping on an island starts at ${nocheDesde} per person per night. The Guna Yala comarca tax is paid separately at the border: ${impExtranjero} for foreigners, ${impResidente} for residents.',
       },
       {
         q: 'Is the Guna Yala tax included in the tour price?',
@@ -309,12 +313,13 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
         incluye:
           'Isla Diablo, la vecina Isla Hierva, el banco de arena de la Piscina de Estrellas y la visita a una comunidad Guna. Mismo transporte, almuerzo y guía que el tour clásico.',
       },
-      'dutch-cays-day-tour': {
-        nombre: 'Cayos Holandeses premium',
-        incluye:
-          'El arrecife más alejado de la costa y, justo por eso, el mejor conservado: travesía más larga en lancha, equipo básico de snorkel y almuerzo a bordo o en isla.',
-        nota: 'Sale con un mínimo de {minCayos} viajeros.',
-      },
+    },
+
+    privado: {
+      nombre: 'Cayos Holandeses en lancha privada',
+      unidad: 'por grupo de hasta {holandesesMax}',
+      texto:
+        'El arrecife más lejano de San Blas solo sale en lancha privada: un precio por la lancha entera, no por persona, y por eso va fuera de la tabla. Se reserva por WhatsApp.',
     },
 
     nocheH2: 'Precio de las estadías',
@@ -378,7 +383,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       {
         titulo: 'El tamaño del grupo, en un solo caso',
         texto:
-          'Todos los precios son por persona, así que ir en pareja cuesta lo mismo por cabeza que ir en un grupo de ocho. La única excepción es el tour a Cayos Holandeses, que necesita {minCayos} viajeros para salir.',
+          'Todos los precios de los tours de un día son por persona, así que ir en pareja cuesta lo mismo por cabeza que ir en un grupo de ocho. La única excepción es Cayos Holandeses: la travesía es tan larga que solo sale en lancha privada, con un precio por grupo de hasta {holandesesMax}, así que una lancha llena sale mucho más barata por cabeza que una a medias.',
       },
       {
         titulo: 'Qué cabaña, no qué isla',
@@ -405,7 +410,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     faq: [
       {
         q: '¿Cuánto cuesta un tour a San Blas por persona?',
-        a: 'Desde ${diaDesde} por persona un día completo saliendo de Ciudad de Panamá, y hasta ${diaHasta} el tour premium a Cayos Holandeses. Dormir en una isla arranca en ${nocheDesde} por persona y noche. El impuesto de la comarca de Guna Yala se paga aparte en la frontera: ${impExtranjero} extranjeros, ${impResidente} residentes.',
+        a: 'De ${diaDesde} a ${diaHasta} por persona un día completo saliendo de Ciudad de Panamá. Cayos Holandeses solo sale en lancha privada, a ${holandesesGrupo} por grupo de hasta {holandesesMax}. Dormir en una isla arranca en ${nocheDesde} por persona y noche. El impuesto de la comarca de Guna Yala se paga aparte en la frontera: ${impExtranjero} extranjeros, ${impResidente} residentes.',
       },
       {
         q: '¿El impuesto de Guna Yala va incluido en el precio del tour?',
@@ -482,12 +487,13 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
         incluye:
           'Isla Diablo, die benachbarte Isla Hierva, die Sandbank Piscina de Estrellas und der Besuch einer Guna-Gemeinde. Gleicher Transport, gleiches Mittagessen und gleiche Reiseleitung wie bei der klassischen Tour.',
       },
-      'dutch-cays-day-tour': {
-        nombre: 'Cayos Holandeses Premium',
-        incluye:
-          'Das Riff am weitesten von der Küste entfernt und genau deshalb das besterhaltene: längere Bootsfahrt, einfache Schnorchelausrüstung und Mittagessen an Bord oder auf einer Insel.',
-        nota: 'Findet ab {minCayos} Reisenden statt.',
-      },
+    },
+
+    privado: {
+      nombre: 'Cayos Holandeses im Privatboot',
+      unidad: 'pro Gruppe mit bis zu {holandesesMax} Personen',
+      texto:
+        'Das entlegenste Riff von San Blas fährt nur als Privatboot: ein Preis für das ganze Boot, nicht pro Person – deshalb steht es nicht in der Tabelle oben. Gebucht wird per WhatsApp.',
     },
 
     nocheH2: 'Preise für Übernachtungen',
@@ -551,7 +557,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       {
         titulo: 'Die Gruppengröße, in einem einzigen Fall',
         texto:
-          'Alle Preise gelten pro Person, zu zweit zahlt man also pro Kopf dasselbe wie zu acht. Die einzige Ausnahme ist die Tour zu den Cayos Holandeses, für die {minCayos} Reisende zusammenkommen müssen.',
+          'Alle Preise der Tagestouren gelten pro Person, zu zweit zahlt man also pro Kopf dasselbe wie zu acht. Die einzige Ausnahme sind die Cayos Holandeses: Die Überfahrt ist so lang, dass sie nur als Privatboot fahren, mit einem Preis pro Gruppe mit bis zu {holandesesMax} Personen – ein volles Boot kommt pro Kopf also deutlich günstiger als ein halb leeres.',
       },
       {
         titulo: 'Welche Hütte, nicht welche Insel',
@@ -578,7 +584,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     faq: [
       {
         q: 'Was kostet eine San-Blas-Tour pro Person?',
-        a: 'Ab ${diaDesde} pro Person für einen ganzen Tag ab Panama-Stadt, bis ${diaHasta} für die Premium-Tour zu den Cayos Holandeses. Eine Übernachtung auf einer Insel beginnt bei ${nocheDesde} pro Person und Nacht. Die Gebühr des Comarca Guna Yala wird separat an der Grenze bezahlt: ${impExtranjero} für Ausländer, ${impResidente} für Personen mit Wohnsitz in Panama.',
+        a: 'Ab ${diaDesde} bis ${diaHasta} pro Person für einen ganzen Tag ab Panama-Stadt. Die Cayos Holandeses gibt es nur als Privatboot, für ${holandesesGrupo} pro Gruppe mit bis zu {holandesesMax} Personen. Eine Übernachtung auf einer Insel beginnt bei ${nocheDesde} pro Person und Nacht. Die Gebühr des Comarca Guna Yala wird separat an der Grenze bezahlt: ${impExtranjero} für Ausländer, ${impResidente} für Personen mit Wohnsitz in Panama.',
       },
       {
         q: 'Ist die Guna-Yala-Gebühr im Tourpreis enthalten?',
@@ -655,12 +661,13 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
         incluye:
           'Isla Diablo, l’île voisine d’Isla Hierva, le banc de sable de la Piscina de Estrellas et la visite d’une communauté Guna. Même transport, même déjeuner et même guide que l’excursion classique.',
       },
-      'dutch-cays-day-tour': {
-        nombre: 'Cayos Holandeses premium',
-        incluye:
-          'Le récif le plus éloigné de la côte et, pour cette raison même, le mieux conservé : une navigation plus longue, le matériel de snorkeling de base et le déjeuner à bord ou sur une île.',
-        nota: 'Départ garanti à partir de {minCayos} voyageurs.',
-      },
+    },
+
+    privado: {
+      nombre: 'Cayos Holandeses en bateau privé',
+      unidad: 'par groupe jusqu’à {holandesesMax} personnes',
+      texto:
+        'Le récif le plus éloigné de San Blas ne part qu’en bateau privé : un prix pour le bateau entier, pas par personne, et c’est pourquoi il ne figure pas dans le tableau ci-dessus. La réservation se fait sur WhatsApp.',
     },
 
     nocheH2: 'Tarifs des nuits sur les îles',
@@ -724,7 +731,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       {
         titulo: 'La taille du groupe, dans un seul cas',
         texto:
-          'Tous les prix sont par personne : voyager à deux coûte donc autant par tête qu’à huit. La seule exception est l’excursion aux Cayos Holandeses, qui a besoin de {minCayos} voyageurs pour partir.',
+          'Tous les prix des excursions à la journée sont par personne : voyager à deux coûte donc autant par tête qu’à huit. La seule exception, ce sont les Cayos Holandeses : la traversée est si longue qu’ils ne se font qu’en bateau privé, avec un prix par groupe jusqu’à {holandesesMax} personnes. Un bateau plein revient donc bien moins cher par tête qu’un bateau à moitié vide.',
       },
       {
         titulo: 'Quel logement, pas quelle île',
@@ -751,7 +758,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     faq: [
       {
         q: 'Combien coûte une excursion à San Blas par personne ?',
-        a: 'À partir de ${diaDesde} par personne pour une journée complète au départ de Panama City, et jusqu’à ${diaHasta} pour l’excursion premium aux Cayos Holandeses. Dormir sur une île commence à ${nocheDesde} par personne et par nuit. La taxe de la comarca Guna Yala se paie à part à la frontière : ${impExtranjero} pour les étrangers, ${impResidente} pour les résidents.',
+        a: 'De ${diaDesde} à ${diaHasta} par personne pour une journée complète au départ de Panama City. Les Cayos Holandeses ne se font qu’en bateau privé, à ${holandesesGrupo} pour un groupe jusqu’à {holandesesMax} personnes. Dormir sur une île commence à ${nocheDesde} par personne et par nuit. La taxe de la comarca Guna Yala se paie à part à la frontière : ${impExtranjero} pour les étrangers, ${impResidente} pour les résidents.',
       },
       {
         q: 'La taxe Guna Yala est-elle comprise dans le prix ?',
@@ -828,12 +835,13 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
         incluye:
           'Isla Diablo, a vizinha Isla Hierva, o banco de areia da Piscina de Estrellas e a visita a uma comunidade Guna. Mesmo transporte, almoço e guia do passeio clássico.',
       },
-      'dutch-cays-day-tour': {
-        nombre: 'Cayos Holandeses premium',
-        incluye:
-          'O recife mais distante da costa e, justamente por isso, o mais bem preservado: travessia mais longa de lancha, equipamento básico de snorkel e almoço a bordo ou em uma ilha.',
-        nota: 'Sai com no mínimo {minCayos} viajantes.',
-      },
+    },
+
+    privado: {
+      nombre: 'Cayos Holandeses em lancha privativa',
+      unidad: 'por grupo de até {holandesesMax} pessoas',
+      texto:
+        'O recife mais distante de San Blas só sai em lancha privativa: um preço pela lancha inteira, não por pessoa, e por isso ele fica fora da tabela acima. A reserva é feita pelo WhatsApp.',
     },
 
     nocheH2: 'Preço das estadias com pernoite',
@@ -897,7 +905,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       {
         titulo: 'O tamanho do grupo, em um caso só',
         texto:
-          'Todos os preços são por pessoa, então viajar a dois custa por cabeça o mesmo que viajar em oito. A única exceção é o passeio aos Cayos Holandeses, que precisa de {minCayos} viajantes para sair.',
+          'Todos os preços dos passeios de um dia são por pessoa, então viajar a dois custa por cabeça o mesmo que viajar em oito. A única exceção são os Cayos Holandeses: a travessia é tão longa que eles só saem em lancha privativa, com um preço por grupo de até {holandesesMax} pessoas, então uma lancha cheia sai bem mais barata por cabeça do que uma pela metade.',
       },
       {
         titulo: 'Qual acomodação, não qual ilha',
@@ -924,7 +932,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     faq: [
       {
         q: 'Quanto custa um passeio a San Blas por pessoa?',
-        a: 'A partir de ${diaDesde} por pessoa para um dia inteiro saindo da Cidade do Panamá, e até ${diaHasta} no passeio premium aos Cayos Holandeses. Dormir em uma ilha começa em ${nocheDesde} por pessoa e por noite. A taxa da comarca de Guna Yala se paga à parte na fronteira: ${impExtranjero} para estrangeiros, ${impResidente} para residentes.',
+        a: 'De ${diaDesde} a ${diaHasta} por pessoa para um dia inteiro saindo da Cidade do Panamá. Os Cayos Holandeses só saem em lancha privativa, a ${holandesesGrupo} por grupo de até {holandesesMax} pessoas. Dormir em uma ilha começa em ${nocheDesde} por pessoa e por noite. A taxa da comarca de Guna Yala se paga à parte na fronteira: ${impExtranjero} para estrangeiros, ${impResidente} para residentes.',
       },
       {
         q: 'A taxa de Guna Yala está incluída no preço do passeio?',

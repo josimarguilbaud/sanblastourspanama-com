@@ -3,7 +3,7 @@ name: "Expedição Avançada de Snorkel e Recife"
 tagline: "Os recifes mais distantes, para um grupo que já conhece o básico"
 duration: "2 dias / 1 noite"
 heroImage: "/img/snorkel-aereo-arrecife-san-blas.webp"
-highlights: ["Recife remoto de Cayos Holandeses", "Snorkel no naufrágio incluído", "Grupo menor, mais tempo na água", "Saída mais cedo para condições mais calmas"]
+highlights: ["Recife remoto de Cayos Holandeses", "Snorkel no naufrágio incluído", "Lancha privativa até o recife distante", "Saída mais cedo para condições mais calmas"]
 relatedTourSlugs: ["dutch-cays-day-tour", "overwater-cabin-overnight"]
 relatedIslandSlugs: ["cayos-holandeses", "perro-chico"]
 seoTitle: "San Blas para Quem Já Faz Snorkel"
@@ -20,7 +20,7 @@ Viagens de clube de mergulho, três amigos que montam as férias em torno de rec
 
 O recife distante e o naufrágio ficam em direções diferentes, e um único dia obriga a escolher. Uma noite em ilha elimina essa escolha. Os Cayos Holandeses ganham uma manhã inteira, com a água no ponto mais plano e quase nenhum outro barco por perto — é exatamente por isso que essa saída é mais cedo que a de qualquer outro passeio nosso. O naufrágio de Perro Chico, raso o bastante para você ficar por cima dele sem cilindro, ganha depois seu próprio tempo sem pressa, em vez de ser os últimos vinte minutos antes de a lancha virar para o continente.
 
-Mantemos o grupo pequeno de propósito. Menos gente sobre o mesmo coral significa menos sedimento levantado, menos nadadeiras no seu enquadramento e um guia que consegue apontar coisas em vez de contar cabeças.
+O trecho aos Cayos Holandeses vai em lancha privativa, então lá o grupo é só o seu. Menos gente sobre o mesmo coral significa menos sedimento levantado, menos nadadeiras no seu enquadramento e um guia que consegue apontar coisas em vez de contar cabeças.
 
 ## O que nos contar ao escrever
 

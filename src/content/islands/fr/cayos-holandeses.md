@@ -7,7 +7,7 @@ bestFor: ["plongee-libre", "excursion-premium", "qualite-du-recif"]
 isInhabited: false
 relatedTourKeys: ["day_tour_cayos_holandeses"]
 seoTitle: "Cayos Holandeses, San Blas — Le Meilleur Récif"
-seoDescription: "Cayos Holandeses est le récif le plus isolé de San Blas : un lagon dans un anneau de corail, atteint avec un départ à 4h30 et un minimum de participants."
+seoDescription: "Cayos Holandeses est le récif le plus isolé de San Blas : un lagon dans un anneau de corail, atteint uniquement en bateau privé, avec un départ à 4h30."
 ---
 
 Demandez à un guide de San Blas quel récif offre la meilleure plongée libre et la réponse ne change pas : Cayos Holandeses. C'est le point le plus lointain qu'atteignent la plupart des excursions — un lagon turquoise enfermé dans un anneau de corail, bien au-delà des îlots fréquentés proches du continent.
@@ -16,13 +16,13 @@ Demandez à un guide de San Blas quel récif offre la meilleure plongée libre e
 
 Ce qui protège ce récif est exactement ce qui le rend malcommode à atteindre. Moins de bateaux affrontent la longue traversée, donc moins de passage au-dessus du corail, et la différence se voit : le corail est ici nettement mieux conservé que sur les récifs proches de Cartí, qui reçoivent bateau après bateau chaque jour d'exploitation. Vous ne payez pas un trajet plus long, vous payez ce que ce trajet plus long tient à distance.
 
-## Ce qui change quand on réserve cette sortie
+## Comment s'y rendre
 
-En raison de la distance supplémentaire, l'excursion aux Cayos Holandeses suit ses propres règles, et les trois méritent d'être connues avant de s'engager :
+En raison de la distance supplémentaire, les Cayos Holandeses suivent leurs propres règles, et les trois méritent d'être connues avant de s'engager :
 
 - **Prise en charge vers 4h30**, plus tôt que la fourchette 5h00–5h45 de toutes les autres journées, parce que la traversée en bateau est plus longue.
-- **Un nombre minimum de participants** s'applique par réservation : la traversée ne se fait pas pour une ou deux personnes.
-- **Pas de tarif enfant.** Sur cette sortie, adultes et enfants paient le même prix, contrairement aux autres journées à San Blas.
+- **Uniquement en bateau privé.** Il n'y a pas de départ partagé : le [bateau se réserve entier](/fr/tours/dutch-cays-day-tour) pour votre groupe, à un seul prix que vous soyez deux ou six.
+- **Ni minimum ni tarif enfant à calculer**, précisément parce que le prix est par bateau et non par place.
 
 ## Ce que cet arrêt n'est pas
 
@@ -30,7 +30,7 @@ C'est un récif et un lagon, pas une île avec des services. Il n'y a pas d'infr
 
 ## Choisir entre cette sortie et la journée VIP
 
-Soyez honnête sur votre priorité. Si la qualité du récif est la raison même de votre venue à San Blas, c'est cette excursion qu'il faut, et le réveil à 4h30 en est le prix. Si la plongée libre n'est qu'un bon moment dans une journée que vous voulez surtout passer sur des plages, la journée VIP propose une plongée libre guidée solide plus près de la côte, à horaire normal et sans minimum de participants.
+Soyez honnête sur votre priorité. Si la qualité du récif est la raison même de votre venue à San Blas, c'est cette excursion qu'il faut, et le réveil à 4h30 en est le prix. Si la plongée libre n'est qu'un bon moment dans une journée que vous voulez surtout passer sur des plages, la journée VIP propose une plongée libre guidée solide plus près de la côte, à horaire normal et à un prix par personne, qui convient bien mieux à une, deux ou trois personnes qu'un bateau entier.
 
 ## Bon à savoir
 
@@ -43,14 +43,14 @@ Soyez honnête sur votre priorité. Si la qualité du récif est la raison même
 ### Pourquoi l'excursion aux Cayos Holandeses part-elle si tôt ?
 La prise en charge a lieu vers 4h30 parce que la traversée en bateau depuis Cartí jusqu'aux Cayos Holandeses est bien plus longue que vers les îles proches du continent. C'est ce départ avancé qui permet d'atteindre le récif, de passer un vrai temps dans l'eau et d'être malgré tout rentré à Panama City le soir même.
 
-### Y a-t-il un nombre minimum de voyageurs ?
-Oui. En raison de la distance, l'excursion aux Cayos Holandeses exige un minimum de participants par réservation. Si votre groupe est plus petit, la sortie peut tout de même avoir lieu si d'autres voyageurs réservent la même date : mieux vaut demander pour des dates précises que d'y renoncer d'avance.
+### Peut-on aller aux Cayos Holandeses en bateau partagé ?
+Non. En raison de la distance, les Cayos Holandeses ne se font qu'en bateau privé, réservé entier pour votre groupe. Il n'y a pas de départ partagé à attendre ni de minimum à atteindre. Si vous êtes une à trois personnes, la journée VIP est l'option partagée, avec un prix par personne.
 
-### Les enfants paient-ils moins cher sur cette excursion ?
-Non. C'est la seule journée à San Blas où adultes et enfants paient le même tarif : il n'y a pas de réduction enfant, précisément parce que le coût de la sortie tient à la traversée et non au nombre de places.
+### Comment le bateau pour les Cayos Holandeses est-il facturé ?
+Par bateau, pas par personne : un prix pour un groupe jusqu'à six personnes, quel que soit l'âge, donc sans tarif enfant à part. Il est facturé ainsi parce que le coût de la journée tient à la traversée et non au nombre de places. Le montant en vigueur figure sur la [page de la sortie](/fr/tours/dutch-cays-day-tour).
 
 ### Les Cayos Holandeses valent-ils la peine face à la journée VIP ?
-Cela dépend de ce que vous êtes venu chercher. Les Cayos Holandeses offrent le corail le mieux conservé de l'archipel, et rien de plus proche de la côte ne l'égale. La journée VIP a un horaire plus doux, pas de minimum de participants, un tarif enfant et l'épave à explorer. Aucune n'est meilleure dans l'absolu : elles répondent à des priorités différentes.
+Cela dépend de ce que vous êtes venu chercher. Les Cayos Holandeses offrent le corail le mieux conservé de l'archipel, et rien de plus proche de la côte ne l'égale. La journée VIP a un horaire plus doux, un prix par personne avec tarif enfant, et l'épave à explorer. Aucune n'est meilleure dans l'absolu : elles répondent à des priorités différentes.
 
 ### Peut-on dormir aux Cayos Holandeses ?
 Non. Ce sont des îlots inhabités et un récif, visités le temps d'un arrêt à la journée. Les nuits à San Blas se passent sur des îles habitées, dans des cabanes tenues par des familles guna, et se réservent par type de cabane et non par île nommée.
