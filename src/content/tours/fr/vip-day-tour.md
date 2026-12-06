@@ -22,7 +22,7 @@ Tous les prestataires ne le disent pas franchement ; nous, si : la VIP est un **
 - ✅ **Snorkeling guidé sur récif**, en général au-dessus de l'épave de [Perro Chico](/fr/islands/perro-chico)
 - ✅ Un arrêt dans une **communauté Guna**, où les molas sont fabriquées et vendues par les artisanes elles-mêmes
 - ✅ Davantage d'arrêts au total que l'itinéraire Classic
-- ⛔ Le matériel de snorkeling n'est pas garanti — apportez le vôtre si la taille du masque compte pour vous
+- ✅ Matériel de snorkeling inclus (apportez votre masque si la taille compte pour vous)
 - ⛔ Taxe communautaire de Guna Yala (payée séparément, en espèces ou par carte au chauffeur — montant dans nos [questions fréquentes](/fr/faq))
 
 ## Le snorkeling sur l'épave
@@ -33,13 +33,13 @@ L'épave au large de Perro Chico est l'arrêt le plus demandé de tout l'archipe
 
 C'est un village qui vit, pas une mise en scène. Vous verrez des molas — ces panneaux d'appliqué superposé qui font la réputation des femmes Guna — fabriquées et vendues directement par les artisanes, et vous verrez comment le quotidien s'organise dans un territoire autonome. Prévoyez de petites coupures : à Guna Yala, rien ne se paie par carte.
 
-**Réservez votre journée VIP** — écrivez-nous sur WhatsApp pour les dates et le tarif du moment.
+**Réservez votre journée VIP** — choisissez votre date dans le formulaire de réservation de cette page, ou écrivez-nous sur WhatsApp si vous préférez demander d'abord.
 
 ## Questions fréquentes
 
 ### En quoi diffère-t-elle de l'excursion Classic ?
 
-La Classic couvre une île plus la Piscine Naturelle, et rien d'autre. La VIP ajoute le snorkeling guidé sur le récif de l'épave, un arrêt dans une communauté Guna et davantage d'arrêts sur la journée. C'est un itinéraire différent, pas une autre étiquette de prix sur le même parcours.
+La Classic couvre deux îles plus la Piscine Naturelle, et rien d'autre. La VIP ajoute le snorkeling guidé sur le récif de l'épave, un arrêt dans une communauté Guna et davantage d'arrêts sur la journée. C'est un itinéraire différent, pas une autre étiquette de prix sur le même parcours.
 
 ### Faut-il de l'expérience en snorkeling ?
 
@@ -47,7 +47,7 @@ Non. L'épave repose en eau peu profonde et la session est encadrée, c'est pré
 
 ### Le matériel de snorkeling est-il fourni ?
 
-Parfois, mais ce n'est pas garanti et le matériel partagé ne vous ira pas forcément. Si l'étanchéité du masque vous importe, apportez le vôtre — c'est le détail le plus facile à rater ce jour-là.
+Oui, le matériel de snorkeling est inclus dans la VIP. Le matériel partagé ne vous ira pas forcément parfaitement : si l'étanchéité du masque vous importe, apportez le vôtre — c'est le détail le plus facile à rater ce jour-là.
 
 ### Puis-je acheter une mola directement à l'artisane ?
 

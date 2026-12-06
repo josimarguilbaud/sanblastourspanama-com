@@ -22,7 +22,7 @@ Nem todo operador diz isso com clareza; nós dizemos: o VIP é um **roteiro dife
 - ✅ **Snorkel guiado no recife**, normalmente sobre o naufrágio de [Perro Chico](/pt-br/islands/perro-chico)
 - ✅ Uma parada em **comunidade Guna**, onde as molas são feitas e vendidas pelas próprias artesãs
 - ✅ Mais paradas no total do que o roteiro Classic
-- ⛔ O equipamento de snorkel não é garantido — leve o seu se faz questão do caimento
+- ✅ Equipamento de snorkel incluído (leve sua máscara se faz questão do caimento)
 - ⛔ Taxa comunitária de Guna Yala (paga separadamente, em dinheiro ou com cartão ao motorista — o valor está nas nossas [perguntas frequentes](/pt-br/faq))
 
 ## O snorkel no naufrágio
@@ -33,13 +33,13 @@ O naufrágio em frente a Perro Chico é a parada mais pedida do arquipélago. Um
 
 É uma aldeia que funciona, não uma encenação. Você verá molas — os painéis de aplicação em camadas pelos quais as mulheres Guna são conhecidas — sendo feitas e vendidas diretamente pelas artesãs, e verá como a vida diária se organiza em um território autônomo. Leve notas pequenas: em Guna Yala nada se paga com cartão.
 
-**Reserve seu dia VIP agora** — fale conosco no WhatsApp para datas e o preço atual.
+**Reserve seu dia VIP agora** — escolha a data no formulário de reserva desta página, ou fale conosco no WhatsApp se preferir perguntar antes.
 
 ## Perguntas frequentes
 
 ### Qual é a diferença para o passeio Classic?
 
-O Classic cobre uma ilha mais a Piscina Natural, e nada além disso. O VIP acrescenta snorkel guiado sobre o recife do naufrágio, uma parada em comunidade Guna e mais paradas ao longo do dia. É um roteiro diferente, não outra etiqueta de preço sobre o mesmo trajeto.
+O Classic cobre duas ilhas mais a Piscina Natural, e nada além disso. O VIP acrescenta snorkel guiado sobre o recife do naufrágio, uma parada em comunidade Guna e mais paradas ao longo do dia. É um roteiro diferente, não outra etiqueta de preço sobre o mesmo trajeto.
 
 ### Preciso de experiência com snorkel?
 
@@ -47,7 +47,7 @@ Não. O naufrágio fica em água rasa e a sessão é guiada, que é justamente p
 
 ### O equipamento de snorkel é fornecido?
 
-Às vezes, mas não é garantido e o equipamento compartilhado pode não servir bem em você. Se a vedação da máscara importa, leve a sua — é o detalhe mais fácil de dar errado no dia.
+Sim, o equipamento de snorkel está incluído no VIP. Mas o equipamento compartilhado pode não servir perfeitamente: se a vedação da máscara importa, leve a sua — é o detalhe mais fácil de dar errado no dia.
 
 ### Posso comprar uma mola direto da artesã?
 

@@ -9,10 +9,10 @@ bestFor: ["primera-vez", "economico", "familias"]
 tourKey: "day_tour_basico"
 relatedIslandSlugs: ["piscina-natural"]
 seoTitle: "Tour Clásico a San Blas"
-seoDescription: "El Tour Clásico a San Blas: una isla más la famosa Piscina Natural, transporte puerta a puerta, almuerzo incluido. Escríbenos por WhatsApp para reservar."
+seoDescription: "El Tour Clásico a San Blas: dos islas más la famosa Piscina Natural, transporte puerta a puerta y almuerzo incluido. Resérvalo en línea en un minuto."
 ---
 
-Si esta es tu primera vez en San Blas y quieres la versión directa — sin extras, sin fatiga de decisión — este es tu tour. Una isla, la legendaria Piscina Natural, y todo resuelto desde el momento en que te recogemos.
+Si esta es tu primera vez en San Blas y quieres la versión directa — sin extras, sin fatiga de decisión — este es tu tour. Dos islas, la legendaria Piscina Natural, y todo resuelto desde el momento en que te recogemos.
 
 ## Qué incluye realmente este tour
 
@@ -20,7 +20,7 @@ Algunos operadores difuminan la línea entre sus paquetes; nosotros preferimos d
 
 - ✅ Transporte 4x4 puerta a puerta desde tu hospedaje en Ciudad de Panamá
 - ✅ Traslados en lancha hacia y desde las islas
-- ✅ Una parada de isla más la Piscina Natural
+- ✅ Dos paradas en isla más la Piscina Natural
 - ✅ Almuerzo con bebida incluido
 - ✅ Chalecos salvavidas y guía local Guna
 - ⛔ Snorkel guiado en arrecife (solo tour VIP)
@@ -29,13 +29,13 @@ Algunos operadores difuminan la línea entre sus paquetes; nosotros preferimos d
 
 ## Un día típico
 
-La recogida es entre 5:00 y 5:45 AM, seguida de un cruce en 4x4 de unas 2.5 horas por una carretera de montaña llena de curvas hacia la comarca de Guna Yala, hasta el punto de embarque de Cartí. Desde ahí sale la lancha rápida. Tendrás tiempo libre en la isla, una parada para vadear la Piscina Natural y buscar estrellas de mar, y almuerzo en la playa antes del regreso. Puerta a puerta el día son unas 14 horas — el madrugón y la carretera son reales, y conviene saberlo antes de reservar.
+La recogida es entre 5:00 y 5:45 AM, seguida de un cruce en 4x4 de unas 2.5 horas por una carretera de montaña llena de curvas hacia la comarca de Guna Yala, hasta el punto de embarque de Cartí. Desde ahí sale la lancha rápida. Tendrás tiempo libre en dos islas, una parada para vadear la Piscina Natural y buscar estrellas de mar, y almuerzo en la playa antes del regreso. Puerta a puerta el día son unas 14 horas — el madrugón y la carretera son reales, y conviene saberlo antes de reservar.
 
 ## Para quién es, y para quién no
 
 Elige el Clásico si quieres San Blas sin extras: sin presión de hacer snorkel, sin horario apretado. Es una primera visita sólida y un día fácil con niños. Es el tour equivocado si vienes por el arrecife del barco hundido — eso es el [Tour VIP](/es/tours/vip-day-tour) — o si quieres varias paradas en el día, que es para lo que está hecho el [Tour Isla Diablo](/es/tours/isla-diablo-day-tour).
 
-**¿Listo para asegurar tu fecha?** Escríbenos por WhatsApp y una persona real te confirma disponibilidad y la tarifa vigente para tu grupo.
+**¿Listo para asegurar tu fecha?** Elígela en el formulario de reserva de esta página y hoy paga solo el abono. ¿Prefieres preguntar antes? Escríbenos por WhatsApp y te contesta una persona real.
 
 ## Preguntas frecuentes
 

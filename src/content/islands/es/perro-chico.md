@@ -50,7 +50,7 @@ No. Toda la gracia de esta parada es que el naufragio está lo bastante somero p
 Los pasadías y las estadías estándar de San Blas no incluyen buceo con tanque. Los arrecifes de aquí, este entre ellos, se disfrutan mejor desde la superficie, en pocos metros de agua. Si bucear con tanque es el motivo de tu viaje, San Blas no es el destino diseñado para eso, y preferimos decirlo antes que venderlo.
 
 ### ¿Qué tour incluye el snorkel guiado del naufragio?
-El pasadía VIP. Esa es la diferencia concreta frente al pasadía Clásico, que cubre transporte, una isla y la Piscina Natural pero no snorkel guiado. Los huéspedes que pernoctan también hacen el snorkel del barco hundido en el tour de islas de la mañana siguiente.
+El pasadía VIP. Esa es la diferencia concreta frente al pasadía Clásico, que cubre transporte, dos islas y la Piscina Natural pero no snorkel guiado. Los huéspedes que pernoctan también hacen el snorkel del barco hundido en el tour de islas de la mañana siguiente.
 
 ### ¿Prestan el equipo de snorkel?
 A veces sí, pero no en todos los tours ni en todas las tallas. Revisa qué incluye tu reserva concreta y lleva tu propia máscara si el ajuste te importa: una máscara que entra agua arruina una parada que, por lo demás, no exige ninguna destreza.

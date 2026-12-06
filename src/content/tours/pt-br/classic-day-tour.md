@@ -9,10 +9,10 @@ bestFor: ["primeira-vez", "economico", "familias"]
 tourKey: "day_tour_basico"
 relatedIslandSlugs: ["piscina-natural"]
 seoTitle: "Passeio Classic San Blas"
-seoDescription: "O passeio Classic de San Blas: uma ilha mais a famosa Piscina Natural, transporte porta a porta, almoço incluído. Reserve pelo WhatsApp."
+seoDescription: "O passeio Classic de San Blas: duas ilhas mais a famosa Piscina Natural, transporte porta a porta e almoço incluído. Reserve on-line em um minuto."
 ---
 
-Se esta é sua primeira viagem a San Blas e você quer a versão direta — sem extras, sem fadiga de decisão — este é o passeio certo. Uma ilha, a lendária Piscina Natural, e tudo resolvido a partir do momento em que buscamos você.
+Se esta é sua primeira viagem a San Blas e você quer a versão direta — sem extras, sem fadiga de decisão — este é o passeio certo. Duas ilhas, a lendária Piscina Natural, e tudo resolvido a partir do momento em que buscamos você.
 
 ## O que este passeio realmente inclui
 
@@ -20,7 +20,7 @@ Alguns operadores embaralham a linha entre seus pacotes; preferimos ser claros. 
 
 - ✅ Transporte porta a porta em 4x4 saindo da sua hospedagem na Cidade do Panamá
 - ✅ Traslados de barco até e das ilhas
-- ✅ Uma parada de ilha mais a Piscina Natural
+- ✅ Duas paradas em ilhas mais a Piscina Natural
 - ✅ Almoço com bebida incluído
 - ✅ Coletes salva-vidas e um guia Guna local
 - ⛔ Snorkel guiado no recife (apenas passeio VIP)
@@ -29,13 +29,13 @@ Alguns operadores embaralham a linha entre seus pacotes; preferimos ser claros. 
 
 ## Um dia típico
 
-A busca acontece entre 5h00 e 5h45, seguida de uma travessia de cerca de 2h30 em 4x4 por uma estrada de montanha cheia de curvas até a comarca de Guna Yala e o ponto de embarque de Cartí. De lá, uma lancha rápida leva você às ilhas. Você tem tempo livre na ilha, uma parada para caminhar dentro da Piscina Natural e procurar estrelas-do-mar, e almoço na praia antes do retorno. Porta a porta, o dia leva cerca de 14 horas — o despertar cedo e a estrada são reais, e vale saber disso antes de reservar.
+A busca acontece entre 5h00 e 5h45, seguida de uma travessia de cerca de 2h30 em 4x4 por uma estrada de montanha cheia de curvas até a comarca de Guna Yala e o ponto de embarque de Cartí. De lá, uma lancha rápida leva você às ilhas. Você tem tempo livre em duas ilhas, uma parada para caminhar dentro da Piscina Natural e procurar estrelas-do-mar, e almoço na praia antes do retorno. Porta a porta, o dia leva cerca de 14 horas — o despertar cedo e a estrada são reais, e vale saber disso antes de reservar.
 
 ## Para quem é, e para quem não é
 
 Escolha o Classic se você quer San Blas sem extras: sem pressão para fazer snorkel, sem agenda apertada. É uma primeira visita sólida e um dia fácil com crianças. É o passeio errado se você vem pelo recife do naufrágio — isso é o [passeio VIP](/pt-br/tours/vip-day-tour) — ou se quer várias paradas no mesmo dia, que é para o que serve o [passeio Isla Diablo](/pt-br/tours/isla-diablo-day-tour).
 
-**Pronto para garantir sua data?** Fale conosco no WhatsApp: uma pessoa de verdade confirma disponibilidade e o preço atual para o seu grupo.
+**Pronto para garantir sua data?** Escolha-a no formulário de reserva desta página e pague hoje só o sinal. Prefere perguntar antes? Fale conosco no WhatsApp: uma pessoa de verdade responde.
 
 ## Perguntas frequentes
 

@@ -22,7 +22,7 @@ Nicht jeder Anbieter sagt das offen, wir schon: VIP ist eine **andere Route**, k
 - ✅ **Geführtes Riff-Schnorcheln**, meist über dem Schiffswrack bei [Perro Chico](/de/islands/perro-chico)
 - ✅ Ein Stopp in einer **Guna-Gemeinde**, wo Molas von den Kunsthandwerkerinnen selbst gefertigt und verkauft werden
 - ✅ Insgesamt mehr Stopps als die Classic-Route
-- ⛔ Schnorchelausrüstung ist nicht garantiert — bringen Sie eigene mit, wenn Ihnen die Passform wichtig ist
+- ✅ Schnorchelausrüstung inklusive (bringen Sie Ihre eigene Maske mit, wenn Ihnen die Passform wichtig ist)
 - ⛔ Guna-Yala-Gemeinschaftssteuer (separat, bar oder mit Karte beim Fahrer — der Betrag steht in unseren [häufigen Fragen](/de/faq))
 
 ## Das Schnorcheln am Schiffswrack
@@ -33,13 +33,13 @@ Das Wrack vor Perro Chico ist der meistgefragte Stopp des Archipels. Ein gesunke
 
 Das ist ein funktionierendes Dorf, keine Inszenierung. Sie sehen Molas — die geschichteten Applikationsstoffe, für die Guna-Frauen bekannt sind — direkt bei den Kunsthandwerkerinnen entstehen und verkauft werden, und Sie bekommen einen Eindruck davon, wie der Alltag in einem autonomen Territorium organisiert ist. Bringen Sie kleine Scheine mit: In Guna Yala zahlt niemand mit Karte.
 
-**Buchen Sie jetzt Ihren VIP-Tag** — schreiben Sie uns auf WhatsApp für Termine und den aktuellen Preis.
+**Buchen Sie jetzt Ihren VIP-Tag** — wählen Sie Ihr Datum im Buchungsformular auf dieser Seite oder schreiben Sie uns auf WhatsApp, wenn Sie lieber erst fragen.
 
 ## Häufige Fragen
 
 ### Worin unterscheidet sie sich von der Classic-Tour?
 
-Die Classic-Tour deckt eine Insel plus den Naturpool ab, mehr nicht. VIP ergänzt geführtes Schnorcheln über dem Wrackriff, einen Stopp in einer Guna-Gemeinde und mehr Stopps über den Tag verteilt. Es ist eine andere Route, kein anderes Preisschild für dieselbe.
+Die Classic-Tour deckt zwei Inseln plus den Naturpool ab, mehr nicht. VIP ergänzt geführtes Schnorcheln über dem Wrackriff, einen Stopp in einer Guna-Gemeinde und mehr Stopps über den Tag verteilt. Es ist eine andere Route, kein anderes Preisschild für dieselbe.
 
 ### Brauche ich Schnorchel-Erfahrung?
 
@@ -47,7 +47,7 @@ Nein. Das Wrack liegt in flachem Wasser und die Einheit ist geführt — genau d
 
 ### Wird Schnorchelausrüstung gestellt?
 
-Manchmal, aber garantiert ist es nicht, und geliehene Ausrüstung passt nicht unbedingt gut. Wenn Ihnen ein dichter Maskensitz wichtig ist, bringen Sie eigene mit — das ist die am leichtesten vermeidbare Enttäuschung des Tages.
+Ja, bei der VIP-Tour ist die Schnorchelausrüstung inklusive. Geliehene Ausrüstung passt allerdings nicht immer perfekt: Wenn Ihnen ein dichter Maskensitz wichtig ist, bringen Sie eigene mit — das ist die am leichtesten vermeidbare Enttäuschung des Tages.
 
 ### Kann ich eine Mola direkt bei der Kunsthandwerkerin kaufen?
 

@@ -22,7 +22,7 @@ L'eau autour d'Isla Aguja est particulièrement calme et peu profonde près du r
 
 ## Sa place dans l'itinéraire
 
-Du fait de cette proximité, Isla Aguja est souvent le premier ou le dernier arrêt d'une journée à plusieurs îles. Elle figure sur la journée Classique, le plus simple des itinéraires : transport porte-à-porte, une île, la Piscine Naturelle et le déjeuner sur le sable, sans plongée libre guidée ni visite communautaire prévues.
+Du fait de cette proximité, Isla Aguja est souvent le premier ou le dernier arrêt d'une journée à plusieurs îles. Elle figure sur la journée Classique, le plus simple des itinéraires : transport porte-à-porte, deux îles, la Piscine Naturelle et le déjeuner sur le sable, sans plongée libre guidée ni visite communautaire prévues.
 
 ## Personne n'habite ici
 

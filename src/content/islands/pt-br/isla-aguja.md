@@ -22,7 +22,7 @@ A água em volta de Isla Aguja é notavelmente calma e rasa perto da margem, sem
 
 ## Onde ela entra no roteiro
 
-Por causa dessa proximidade, Isla Aguja costuma ser a primeira ou a última parada de um dia com várias ilhas. Ela aparece no passeio Clássico, o mais simples dos roteiros: transporte porta a porta, uma ilha, a Piscina Natural e almoço na areia, sem snorkel guiado em recife nem visita comunitária previstos.
+Por causa dessa proximidade, Isla Aguja costuma ser a primeira ou a última parada de um dia com várias ilhas. Ela aparece no passeio Clássico, o mais simples dos roteiros: transporte porta a porta, duas ilhas, a Piscina Natural e almoço na areia, sem snorkel guiado em recife nem visita comunitária previstos.
 
 ## Aqui não mora ninguém
 

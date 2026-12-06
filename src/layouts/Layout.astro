@@ -5,6 +5,7 @@ import TopBar from '../components/TopBar.astro';
 import Temporada from '../components/Temporada.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import newsreaderLatin from '@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2?url';
 
 interface Props {
   title: string;
@@ -130,12 +131,9 @@ const ldItems = [negocio, ...(jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld
         f.parentNode.insertBefore(j, f);
       })(window, document, 'script', 'dataLayer', 'GTM-KKGVTL38');
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Fredoka:wght@500;600;700&family=Caveat:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
+    <!-- Fuentes autoalojadas desde global.css (Lagoon Atlas, 06/12/2026). Se
+         precarga solo la serif de titulares: es la del H1, o sea la del LCP. -->
+    <link rel="preload" href={newsreaderLatin} as="font" type="font/woff2" crossorigin />
   </head>
   <body class="bg-sand font-sans text-deep">
     <noscript>

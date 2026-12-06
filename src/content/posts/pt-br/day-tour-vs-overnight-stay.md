@@ -31,7 +31,7 @@ Os preços de cada passeio e de cada tipo de cabana estão na nossa [página de 
 
 O passeio de um dia é a forma mais eficiente de conhecer San Blas. Uma única reserva cobre o 4x4, a lancha, o almoço e um guia guna, você leva só uma mochila de dia e dorme na sua cama. Combina com uma estadia curta no Panamá, com famílias com crianças pequenas ou com quem quer conhecer o arquipélago antes de decidir se volta por mais tempo.
 
-Os passeios não são todos iguais, e vale saber disso antes de compará-los com uma estadia. O [Passeio Classic](/pt-br/tours/classic-day-tour) é o mais simples: uma ilha mais a Piscina Natural, sem agenda apertada. O [Passeio VIP de Um Dia](/pt-br/tours/vip-day-tour) acrescenta snorkel guiado sobre o naufrágio perto da Isla Perro Chico e uma parada numa comunidade guna. Outros encadeiam vários cayos num só dia.
+Os passeios não são todos iguais, e vale saber disso antes de compará-los com uma estadia. O [Passeio Classic](/pt-br/tours/classic-day-tour) é o mais simples: duas ilhas mais a Piscina Natural, sem agenda apertada. O [Passeio VIP de Um Dia](/pt-br/tours/vip-day-tour) acrescenta snorkel guiado sobre o naufrágio perto da Isla Perro Chico e uma parada numa comunidade guna. Outros encadeiam vários cayos num só dia.
 
 Os limites honestos têm a ver com o tempo. Cerca de cinco horas do dia vão para ir e voltar, então sobram umas seis horas e meia de água e areia. Você chega com as outras lanchas vindas de Cartí e vai embora com elas no meio da tarde, justamente quando a luz fica mais suave. E o dia começa antes do amanhecer: uma busca às 5:00 faz parte do pacote.
 

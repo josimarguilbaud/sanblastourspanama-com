@@ -22,7 +22,7 @@ The water around Isla Aguja is notably calm and shallow close to shore, without 
 
 ## Where it sits in the itinerary
 
-Because of that proximity, Isla Aguja tends to be the first or the last stop of a multi-island day. It appears on the Classic day tour, the simplest of the itineraries — door-to-door transport, one island, the Natural Pool and lunch on the sand, with no guided reef snorkeling and no community visit built in.
+Because of that proximity, Isla Aguja tends to be the first or the last stop of a multi-island day. It appears on the Classic day tour, the simplest of the itineraries — door-to-door transport, two islands, the Natural Pool and lunch on the sand, with no guided reef snorkeling and no community visit built in.
 
 ## Nobody lives here
 

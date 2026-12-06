@@ -31,7 +31,7 @@ Les prix de chaque excursion et de chaque type de cabane figurent sur notre [pag
 
 L'excursion d'une journée est la façon la plus efficace de voir San Blas. Une seule réservation couvre le 4x4, le bateau, le déjeuner et un guide guna, vous ne portez qu'un sac de jour et vous dormez dans votre lit. Elle convient à un court séjour au Panama, à une famille avec de jeunes enfants ou à quiconque veut découvrir l'archipel avant de décider s'il reviendra plus longtemps.
 
-Les excursions ne se valent pas toutes, et mieux vaut le savoir avant de les comparer à un séjour. L'[Excursion Classic](/fr/tours/classic-day-tour) est la plus simple : une île plus la Piscina Natural, sans programme chargé. L'[Excursion VIP d'une Journée](/fr/tours/vip-day-tour) ajoute un snorkeling guidé au-dessus de l'épave près d'Isla Perro Chico et un arrêt dans une communauté guna. D'autres enchaînent plusieurs cayes dans la journée.
+Les excursions ne se valent pas toutes, et mieux vaut le savoir avant de les comparer à un séjour. L'[Excursion Classic](/fr/tours/classic-day-tour) est la plus simple : deux îles plus la Piscina Natural, sans programme chargé. L'[Excursion VIP d'une Journée](/fr/tours/vip-day-tour) ajoute un snorkeling guidé au-dessus de l'épave près d'Isla Perro Chico et un arrêt dans une communauté guna. D'autres enchaînent plusieurs cayes dans la journée.
 
 Les limites honnêtes tiennent au temps. Environ cinq heures de la journée passent dans l'aller et le retour, il vous reste donc à peu près six heures et demie d'eau et de sable. Vous arrivez avec les autres bateaux venus de Cartí et repartez avec eux en milieu d'après-midi, juste quand la lumière s'adoucit. Et la journée commence avant l'aube : une prise en charge à 5 h fait partie du marché.
 
