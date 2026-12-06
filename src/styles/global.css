@@ -2,54 +2,67 @@
 @plugin "@tailwindcss/typography";
 
 /*
- * Brand palette matches the existing San Blas Travel booking app
- * (widget/resources/views/landing.blade.php) so this site feels like the
- * same brand, not a different product.
+ * Lagoon Atlas (DESIGN.md, 06/12/2026). Las fuentes van autoalojadas: el enlace
+ * de Google Fonts con cuatro familias bloqueaba el primer pintado.
+ */
+@import "@fontsource-variable/newsreader/opsz.css";
+@import "@fontsource-variable/newsreader/opsz-italic.css";
+@import "@fontsource-variable/schibsted-grotesk/index.css";
+
+/*
+ * Los NOMBRES de los tokens se conservan de los sistemas anteriores para que
+ * las ~390 páginas cambien de piel sin tocar su marcado:
+ *   sand = papel (fondo) · deep = tinta · lime = verde selva (la acción)
+ *   amber = ocre (palabras de acento en titulares) · coral = terracota.
+ * Los nuevos: shell, sun, lagoon y los del mapa. Ver DESIGN.md.
  */
 @theme {
-  --color-sand: #FBF7F0;
-  --color-deep: #0B3B4A;
-  --color-teal: #0E7C86;
-  --color-aqua: #12B3C4;
-  --color-coral: #FF6B4A;
-  --color-coraldark: #E8502E;
+  --color-sand: #FAF6EE;
+  --color-shell: #F1E7D3;
+  --color-deep: #0F3B3A;
+  --color-teal: #1B6F66;
+  --color-aqua: #2BB3A8;
+  --color-lagoon: #2BB3A8;
+  --color-coral: #D2603A;
+  --color-coraldark: #B44C2A;
 
-  /* Hero/header accent pair added to match the Travlla reference (bright
-     green CTA + orange highlight) — used only on Header + homepage Hero,
-     the rest of the site keeps the original coral/teal brand pair. */
-  --color-lime: #7CB82F;
-  --color-limedark: #6AA321;
-  --color-amber: #F5A623;
+  --color-lime: #1F5C45;
+  --color-limedark: #174A37;
+  --color-amber: #B7791F;
+  --color-sun: #F6C445;
 
-  --font-heading: "Plus Jakarta Sans", sans-serif;
-  --font-sans: "Inter", sans-serif;
-  --font-display: "Fredoka", sans-serif;
-  --font-script: "Caveat", cursive;
+  --color-map-water: #CFEAE5;
+  --color-map-reef: #E6F5F1;
+  --color-map-land: #3C7556;
+
+  --font-heading: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Newsreader Variable", Georgia, "Times New Roman", serif;
+  --font-script: "Newsreader Variable", Georgia, "Times New Roman", serif;
 }
 
 body {
   font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
 }
 
-/*
- * Los dos emoji del hero (globo y palmera). Antes usaban `animate-bounce`, cuya
- * curva `cubic-bezier(0.8, 0, 1, 1)` acelera y para en seco: ese tiron es lo que
- * se lee como anticuado. Flotar es lo que hacen de verdad, asi que se queda el
- * movimiento y cambia la curva.
- *
- * La preferencia de movimiento reducido se respeta abajo a mano: al no ser ya
- * una utilidad de Tailwind, el prefijo `motion-safe:` no aplica.
- */
-@keyframes flotar {
-  0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(-10px); }
+/* La utilidad vieja `font-script` (antes Caveat, a mano) queda como cursiva de
+ * Newsreader: las páginas que la usan conservan su tono sin una letra de
+ * caligrafía que no casa con una guía. */
+.font-script {
+  font-style: italic;
+  font-weight: 450;
 }
 
-.flotar {
-  animation: flotar 6s cubic-bezier(0.33, 0, 0.67, 1) infinite;
-  will-change: transform;
+.tabular {
+  font-variant-numeric: tabular-nums;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .flotar { animation: none; }
+:focus-visible {
+  outline: 2px solid var(--color-lagoon);
+  outline-offset: 2px;
 }
+
+/* Resto del diseño anterior: si alguna página vieja todavía lleva la clase, se
+ * queda quieta en vez de flotar. */
+.flotar { animation: none; }

@@ -22,7 +22,7 @@ Das Wasser rund um Isla Aguja ist ufernah auffallend ruhig und flach, ohne die s
 
 ## Der Platz im Tagesablauf
 
-Wegen dieser Nähe ist Isla Aguja meist der erste oder der letzte Stopp eines Mehrinsel-Tages. Sie gehört zur Klassik-Tagestour, der schlichtesten der Routen: Haustürtransport, eine Insel, der Naturpool und Mittagessen im Sand — ohne geführtes Riffschnorcheln und ohne eingeplanten Gemeindebesuch.
+Wegen dieser Nähe ist Isla Aguja meist der erste oder der letzte Stopp eines Mehrinsel-Tages. Sie gehört zur Klassik-Tagestour, der schlichtesten der Routen: Haustürtransport, zwei Inseln, der Naturpool und Mittagessen im Sand — ohne geführtes Riffschnorcheln und ohne eingeplanten Gemeindebesuch.
 
 ## Hier lebt niemand
 

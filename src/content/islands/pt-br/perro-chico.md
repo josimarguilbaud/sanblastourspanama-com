@@ -50,7 +50,7 @@ Não. A graça toda dessa parada é que o naufrágio está raso o suficiente par
 Os passeios de um dia e as estadias padrão de San Blas não incluem mergulho com cilindro. Os recifes daqui, este entre eles, rendem mais vistos da superfície, em poucos metros de água. Se mergulhar com cilindro é o objetivo da sua viagem, San Blas não é o destino feito para isso, e preferimos dizer isso antes.
 
 ### Qual passeio inclui o snorkel guiado no naufrágio?
-O passeio VIP. Essa é a diferença concreta em relação ao passeio Clássico, que cobre transporte, uma ilha e a Piscina Natural, mas não snorkel guiado. Quem dorme em San Blas também faz o naufrágio no passeio de ilhas da manhã seguinte.
+O passeio VIP. Essa é a diferença concreta em relação ao passeio Clássico, que cobre transporte, duas ilhas e a Piscina Natural, mas não snorkel guiado. Quem dorme em San Blas também faz o naufrágio no passeio de ilhas da manhã seguinte.
 
 ### O equipamento de snorkel é fornecido?
 Às vezes, mas não em todos os passeios nem em todos os tamanhos. Confira o que a sua reserva inclui e leve a sua própria máscara se o encaixe importa para você: uma máscara que entra água estraga uma parada que, de resto, não exige técnica alguma.

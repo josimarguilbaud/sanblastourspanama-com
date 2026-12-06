@@ -50,7 +50,7 @@ Non. Tout l'intérêt de cet arrêt est que l'épave est assez peu profonde pour
 Les journées et les nuits standard à San Blas n'incluent pas de plongée en bouteille. Les récifs d'ici, celui-ci compris, se découvrent au mieux depuis la surface, dans quelques mètres d'eau. Si la plongée en bouteille est le but de votre voyage, San Blas n'est pas la destination faite pour cela, et nous préférons le dire d'emblée.
 
 ### Quelle excursion comprend la plongée libre guidée sur l'épave ?
-La journée VIP. C'est la différence concrète avec la journée Classique, qui couvre le transport, une île et la Piscine Naturelle mais pas la plongée libre guidée. Les hôtes qui dorment sur place font aussi l'épave lors de la sortie en îles du lendemain matin.
+La journée VIP. C'est la différence concrète avec la journée Classique, qui couvre le transport, deux îles et la Piscine Naturelle mais pas la plongée libre guidée. Les hôtes qui dorment sur place font aussi l'épave lors de la sortie en îles du lendemain matin.
 
 ### Le matériel de snorkeling est-il fourni ?
 Parfois, mais pas sur toutes les excursions ni dans toutes les tailles. Vérifiez ce que comprend votre réservation et emportez votre masque si l'ajustement compte pour vous : un masque qui prend l'eau gâche un arrêt qui, autrement, ne demande aucune technique.

@@ -31,7 +31,7 @@ Die Preise jeder Tagestour und jedes Hüttentyps stehen auf unserer [Preisseite]
 
 Eine Tagestour ist der effizienteste Weg, San Blas zu sehen. Eine Buchung umfasst den 4x4, das Boot, das Mittagessen und einen Guna-Guide, Sie tragen nur einen Tagesrucksack und schlafen im eigenen Bett. Sie passt zu einem kurzen Panama-Aufenthalt, zu Familien mit kleinen Kindern oder zu allen, die den Archipel erst sehen möchten, bevor sie entscheiden, ob sie länger wiederkommen.
 
-Die Touren sind nicht alle gleich, und das sollten Sie wissen, bevor Sie sie mit einer Übernachtung vergleichen. Die [Classic Tagestour](/de/tours/classic-day-tour) ist die einfachste: eine Insel plus die Piscina Natural, kein voller Zeitplan. Die [VIP Tagestour](/de/tours/vip-day-tour) ergänzt geführtes Schnorcheln über dem Schiffswrack bei Isla Perro Chico und einen Halt in einer Guna-Gemeinschaft. Andere reihen mehrere Cayos an einem Tag aneinander.
+Die Touren sind nicht alle gleich, und das sollten Sie wissen, bevor Sie sie mit einer Übernachtung vergleichen. Die [Classic Tagestour](/de/tours/classic-day-tour) ist die einfachste: zwei Inseln plus die Piscina Natural, kein voller Zeitplan. Die [VIP Tagestour](/de/tours/vip-day-tour) ergänzt geführtes Schnorcheln über dem Schiffswrack bei Isla Perro Chico und einen Halt in einer Guna-Gemeinschaft. Andere reihen mehrere Cayos an einem Tag aneinander.
 
 Die ehrlichen Grenzen betreffen die Zeit. Rund fünf Stunden des Tages gehen für Hin- und Rückweg drauf, sodass Ihnen etwa sechseinhalb Stunden für Wasser und Sand bleiben. Sie kommen mit den anderen Booten aus Cartí an und fahren am Nachmittag mit ihnen zurück, gerade wenn das Licht weicher wird. Und der Tag beginnt vor Sonnenaufgang: Eine Abholung um 5:00 Uhr gehört dazu.
 

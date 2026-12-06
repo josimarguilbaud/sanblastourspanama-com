@@ -22,7 +22,7 @@ Not every operator is upfront about this, so we will be: VIP is a **different ro
 - ✅ **Guided reef snorkeling**, usually over the shipwreck at [Perro Chico](/islands/perro-chico)
 - ✅ A stop at a **Guna community**, where molas are made and sold by the artisans themselves
 - ✅ More stops overall than the Classic itinerary
-- ⛔ Snorkel gear isn't guaranteed as standard — bring your own if you're particular about fit
+- ✅ Snorkel gear included (bring your own mask if you're particular about fit)
 - ⛔ Guna Yala community entry tax (paid separately, in cash or by card to the driver — see our [FAQ](/faq) for the amount)
 
 ## The shipwreck snorkel
@@ -33,13 +33,13 @@ The wreck off Perro Chico is the single most requested stop in the archipelago. 
 
 This is a working village, not a staged performance. You'll see molas — the layered appliqué panels Guna women are known for — being made and sold directly by the artisans, and you'll get a look at how daily life is organised in an autonomous territory. Bring small bills: nothing in Guna Yala takes cards.
 
-**Book your VIP day now** — message us on WhatsApp for live dates and the current rate.
+**Book your VIP day now** — pick your date in the booking form on this page, or message us on WhatsApp if you'd rather ask first.
 
 ## Frequently asked questions
 
 ### How is this different from the Classic tour?
 
-The Classic covers one island plus the Natural Pool and nothing more. VIP adds guided snorkeling over the shipwreck reef, a Guna community stop, and more stops across the day. It's a different itinerary, not a different price tag on the same route.
+The Classic covers two islands plus the Natural Pool and nothing more. VIP adds guided snorkeling over the shipwreck reef, a Guna community stop, and more stops across the day. It's a different itinerary, not a different price tag on the same route.
 
 ### Do I need snorkeling experience?
 
@@ -47,7 +47,7 @@ No. The wreck lies in shallow water and the session is guided, which is exactly 
 
 ### Is snorkel gear provided?
 
-Sometimes, but it isn't guaranteed and shared gear won't necessarily fit you well. If a good seal on the mask matters to you, bring your own — it's the single easiest thing to get wrong on the day.
+Yes, snorkel gear is included on the VIP. Shared gear won't necessarily fit you perfectly, though: if a good seal on the mask matters to you, bring your own — it's the single easiest thing to get wrong on the day.
 
 ### Can I buy a mola directly from the artisan?
 

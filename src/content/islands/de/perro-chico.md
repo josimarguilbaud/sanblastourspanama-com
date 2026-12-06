@@ -50,7 +50,7 @@ Nein. Der ganze Reiz dieses Stopps ist, dass das Wrack flach genug für Menschen
 Die üblichen Tagestouren und Übernachtungen in San Blas beinhalten kein Gerätetauchen. Die Riffe hier, dieses eingeschlossen, kommen von der Oberfläche aus in wenigen Metern Wassertiefe am besten zur Geltung. Wenn Gerätetauchen der Zweck Ihrer Reise ist, ist San Blas dafür nicht das passende Ziel — das sagen wir lieber vorher.
 
 ### Welche Tour enthält das geführte Wrackschnorcheln?
-Die VIP-Tagestour. Das ist der konkrete Unterschied zur Klassik-Tagestour, die Transport, eine Insel und den Naturpool abdeckt, aber kein geführtes Riffschnorcheln. Übernachtungsgäste machen das Wrackschnorcheln zusätzlich auf der Inseltour am Morgen danach.
+Die VIP-Tagestour. Das ist der konkrete Unterschied zur Klassik-Tagestour, die Transport, zwei Inseln und den Naturpool abdeckt, aber kein geführtes Riffschnorcheln. Übernachtungsgäste machen das Wrackschnorcheln zusätzlich auf der Inseltour am Morgen danach.
 
 ### Wird Schnorchelausrüstung gestellt?
 Manchmal, aber nicht auf jeder Tour und nicht in jeder Größe. Prüfen Sie, was Ihre konkrete Buchung enthält, und bringen Sie Ihre eigene Maske mit, wenn Ihnen der Sitz wichtig ist: Eine undichte Maske verdirbt einen Stopp, der sonst überhaupt kein Können verlangt.

@@ -31,7 +31,7 @@ Prices for every day tour and every cabin type are on our [prices page](/prices)
 
 A day tour is the most efficient way to see San Blas. One booking covers the 4x4, the boat, lunch and a Guna guide, you carry only a day bag, and you sleep in your own bed. It fits a short stay in Panama, a family with small children, or anyone who wants to see the archipelago before deciding whether to come back for longer.
 
-The tours are not all the same, which is worth knowing before you compare them with a stay. The [Classic Day Tour](/tours/classic-day-tour) is the simplest: one island plus the Piscina Natural, no packed schedule. The [VIP Day Tour](/tours/vip-day-tour) adds guided snorkelling over the shipwreck near Isla Perro Chico and a stop in a Guna community. Others string several cays into one day.
+The tours are not all the same, which is worth knowing before you compare them with a stay. The [Classic Day Tour](/tours/classic-day-tour) is the simplest: two islands plus the Piscina Natural, no packed schedule. The [VIP Day Tour](/tours/vip-day-tour) adds guided snorkelling over the shipwreck near Isla Perro Chico and a stop in a Guna community. Others string several cays into one day.
 
 The honest limits are about time. Around five hours of the day are spent getting there and back, so you have roughly six and a half hours on the water and sand. You arrive with the other boats from Cartí and leave with them in mid-afternoon, just as the light softens. And the day starts before dawn: a pickup at 5:00 AM is part of the deal.
 

@@ -1,191 +1,177 @@
 ---
 # gstack: design-md-format=spec
-name: Deep Water
-description: A cinematic, maximalist experience — pure black depth, acid-green and hot-magenta energy, monster type in Unbounded and Petrona, driven by GSAP and Lenis. Impact over restraint.
+name: Lagoon Atlas
+description: An editorial travel guide that sells. Warm paper, ink-teal type, a serif with real optical sizes, and an illustrated island atlas where every island leads to the tour that goes there. Calm enough to read, direct enough to book.
 colors:
-  base: "#0A0A0A"            # pure deep dark — the canvas
-  surface: "#151515"          # raised panels, cards — barely lighter than base
-  surface-raised: "#1E1E1E"   # hover/active surface state
-  text: "#F2F0EA"             # warm near-white, not stark #FFF
-  text-muted: "#8A8A85"
-  accent: "#C8FF3D"            # acid green — primary: links, CTAs, cursor glow, the signature color
-  accent-deep: "#9FCC26"       # acid green, pressed/active state
-  accent-secondary: "#FF3D8A"  # hot magenta — tension color, used sparingly for contrast moments
-  success: "#4ADE80"
-  warning: "#FBBF24"
-  error: "#FF3D5A"
-  border: "rgba(242,240,234,0.10)"
+  paper: "#FAF6EE"          # canvas (token: sand)
+  shell: "#F1E7D3"          # warm bands: trust strip, FAQ, alternating sections
+  ink: "#0F3B3A"            # text and dark surfaces (token: deep)
+  ink-muted: "rgba(15,59,58,0.72)"
+  teal: "#1B6F66"           # secondary text accent, readable on paper (5.6:1)
+  lagoon: "#2BB3A8"         # water, focus rings, decoration. NEVER body text on paper (2.5:1)
+  jungle: "#1F5C45"         # primary action (token: lime). White text 8:1
+  jungle-dark: "#174A37"    # pressed / hover (token: limedark)
+  sun: "#F6C445"            # price tags, with ink text (8:1). Background only
+  ochre: "#B7791F"          # accent words in display headings only (token: amber)
+  terracotta: "#D2603A"     # rare tension accent (token: coral)
+  map-water: "#CFEAE5"
+  map-reef: "#E6F5F1"
+  map-land: "#3C7556"
 typography:
   display:
-    fontFamily: "Unbounded"
-    fontWeight: 800
-    fontSize: "clamp(3.5rem, 15vw, 13rem)"
-    letterSpacing: "-0.02em"
-  display-serif:
-    fontFamily: "Petrona"
+    fontFamily: "Newsreader Variable"
     fontWeight: 500
-    fontSize: "clamp(2rem, 6vw, 5rem)"
-    letterSpacing: "0em"
+    fontSize: "clamp(2.6rem, 6vw, 5.2rem)"
+    letterSpacing: "-0.02em"
+    lineHeight: 1.02
+  heading:
+    fontFamily: "Newsreader Variable"
+    fontWeight: 500
+    fontSize: "clamp(1.9rem, 3.4vw, 3rem)"
+    letterSpacing: "-0.015em"
   body:
-    fontFamily: "Unbounded"
+    fontFamily: "Schibsted Grotesk Variable"
     fontWeight: 400
-    fontSize: 1rem
+    fontSize: 1.0625rem
     lineHeight: 1.6
   label:
-    fontFamily: "Unbounded"
-    fontSize: 0.75rem
-    letterSpacing: 0.12em
-  mono: null
+    fontFamily: "Schibsted Grotesk Variable"
+    fontWeight: 600
+    fontSize: 0.78rem
+    letterSpacing: 0.08em
+  price:
+    fontFamily: "Schibsted Grotesk Variable"
+    fontWeight: 700
+    fontVariantNumeric: tabular-nums
 rounded:
-  sm: 2px
-  md: 6px
-  lg: 0px
+  sm: 6px
+  md: 12px
+  lg: 20px
   full: 9999px
 spacing:
   xs: 8px
   sm: 16px
   md: 32px
   lg: 64px
-  xl: 96px
-  2xl: 160px
+  xl: 112px
 components:
   button-primary:
-    backgroundColor: "{colors.accent}"
-    textColor: "{colors.base}"
+    backgroundColor: "{colors.jungle}"
+    textColor: "#FFFFFF"
     rounded: "{rounded.full}"
-  button-primary-hover:
-    backgroundColor: "{colors.text}"
-  cursor-dot:
-    backgroundColor: "{colors.accent}"
-    mixBlendMode: difference
-  reveal-mask:
-    overflow: hidden
-    transform-origin: bottom
-  panel:
-    backgroundColor: "{colors.surface}"
-    borderColor: "{colors.border}"
+  button-secondary:
+    backgroundColor: transparent
+    border: "1.5px solid {colors.ink}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.full}"
+  price-tag:
+    backgroundColor: "{colors.sun}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.full}"
+  booking-card:
+    backgroundColor: "#FFFFFF"
     rounded: "{rounded.lg}"
+    shadow: "0 24px 60px -24px rgba(15,59,58,0.35)"
 ---
 
-# Deep Water
+# Lagoon Atlas
 
 ## Overview
 
-**Creative North Star:** Impact first, information second — the visitor's
-first three seconds should feel like the site itself is alive: huge kinetic
-type, a fluid scroll, an accent color that reacts to the cursor.
+sanblastourspanama.com is the GUIDE of the three San Blas sites: the one people
+land on when they are still deciding (which island, how to get there, what it
+costs). The design has two jobs at once and neither may win alone:
 
-**Product context:** sanblastourspanama.com, San Blas archipelago tours,
-Panama. Superseding **Field Guide** (see Decisions Log) at the owner's
-explicit instruction: this is now a full visual-impact experience across the
-site's 391 pages, not an editorial guide.
+1. **Read like a magazine.** Long, honest guides set in a serif with optical
+   sizes, on warm paper, with generous measure. Authority is the product.
+2. **Sell on every screen.** A booking card in the hero, prices on sun-yellow
+   tags, an island atlas where every island answers "which tour goes here and
+   from how much", and one clear button per screen.
 
-**Mode per surface:** Experience, deliberately, on every surface — including
-the long-form guide/blog pages that were previously Read-mode. Motion and
-scale are now the primary tools everywhere.
-
-**Key characteristics:**
-- Pure black canvas (`#0A0A0A`), never a lighter "dark gray" dark mode.
-- One neon accent (acid green) does almost everything; hot magenta is a rare
-  second voice for tension moments, not a competing primary.
-- Type at extreme scale (`clamp(3.5rem, 15vw, 13rem)`) carries the page —
-  Unbounded (geometric, huge, confident) paired with Petrona (serif, italic-
-  capable) for the mandated serif/sans mix.
-- Every scroll has friction (Lenis), every text block reveals through a
-  clip-path mask, every primary interactive element has a magnetic hover.
+It is the mix of two of the four fal.ai variants shown to the owner on
+2026-12-06: variant 1 (editorial magazine, hero booking card) and variant 2
+(map-first island explorer). See the Decisions Log.
 
 ## Colors
 
-**Strategy:** Drenched, but disciplined to one dominant accent. Acid green
-(`#C8FF3D`) is the signature — it is what makes this site instantly
-recognizable in a screenshot. Hot magenta (`#FF3D8A`) exists only for the rare
-moment that needs a second temperature (an alternate CTA state, a single
-accent word inside a huge headline) — if it starts appearing as often as
-green, the system has lost its signature.
+The token NAMES in `src/styles/global.css` are kept from the previous systems so
+the ~390 pages reskin without touching their markup: `sand` is the paper canvas,
+`deep` is ink, `lime` is jungle green (the action color), `amber` is ochre,
+`coral` is terracotta. New tokens: `shell`, `sun`, `lagoon`, `map-*`.
 
-**Light or dark:** Dark only, by design — this direction does not have a
-light mode. `color-scheme: dark` is set globally; do not add a toggle.
-
-Text is `#F2F0EA` (warm near-white), not pure `#FFFFFF` — full-white text at
-this scale on pure black causes visible halation/glow on most screens, which
-reads as a rendering bug, not intentional design.
+- **Jungle is the only action color.** One primary button per screen.
+- **Sun is for prices**, always as a tag with ink text, never as text color.
+- **Lagoon is water.** It decorates the map and focus rings; it is too light
+  for text on paper.
+- Ochre may color one or two words of a display heading. Never body text.
 
 ## Typography
 
-**Unbounded** (display + body + label) — 8 weights, Google Fonts, OFL
-license, verified 28/09/2026. Its geometric, slightly unconventional forms
-hold up at `15vw` without falling apart the way a humanist sans would; used at
-weight 800 for hero type, 400 for body/UI.
-
-**Petrona** (display-serif) — 9 weights with full italic range, Google Fonts,
-OFL license, verified 28/09/2026. The serif half of the mandated mix — used in
-italic for the one line inside a hero that needs a different texture from the
-huge Unbounded headline around it, and for pull-quote-style moments.
-
-Two families, both freshly verified, neither shared with either sister site
-nor with this project's own prior system (Instrument Serif / Source Sans 3).
+- **Newsreader** (variable, optical sizes 6-72) for display and headings. Its
+  `opsz` axis is what makes the big hero line look drawn rather than scaled.
+- **Schibsted Grotesk** (variable) for body, labels, buttons and prices.
+  Prices use tabular numbers.
+- Both are self-hosted with `@fontsource-variable/*` (no Google Fonts request:
+  the old 4-family link blocked first render, flagged by the SEO audit of
+  2026-12-06).
+- `font-script` (a legacy utility used by older pages) now renders Newsreader
+  italic, so kicker lines keep their voice without a handwriting font.
+- Fonts the sibling sites already use and this one must not: Fraunces + Hanken
+  Grotesk (sanblasfull), Bricolage Grotesque + Onest (sanblastourspty), Plus
+  Jakarta Sans (sanblastravel).
 
 ## Layout
 
-Grid-breaking, asymmetric, generous negative space (`spacing.xl`/`2xl` between
-major sections — `96-160px`). Overlap and z-index are deliberate tools:
-headline type may overlap a photograph, a label may sit outside its section's
-normal flow. No 3-column feature grid, no centered-everything.
+- Max content width 80rem; reading measure 68ch.
+- Home order follows the buyer's questions: what is it (hero + booking card)
+  → can I trust it (trust strip) → which day (tour cards with prices) → which
+  island (atlas) → how do I plan it (guide chapters) → where do I sleep
+  (stays) → who went (reviews) → objections (FAQ) → act (final band).
+- Mobile: the booking card sits right under the H1; a fixed bottom bar
+  ("from $114 · Book") appears once the card scrolls out of view.
 
 ## Elevation & Depth
 
-Minimal use of shadow in the literal sense — depth here comes from z-index
-overlap, parallax offset, and the accent glow around interactive elements
-(`box-shadow: 0 0 40px -10px var(--accent)` on hover, not a default state), not
-from card drop-shadows.
+Flat paper with one real shadow: the booking card and the island panel float.
+Everything else separates with tone (paper / shell / ink bands), not shadow.
 
 ## Shapes
 
-Mostly sharp (`rounded.lg: 0px`) — this is not a rounded-card system. The one
-exception is `rounded.full` on pill-shaped buttons and the custom cursor dot,
-where a circle is the honest shape for that element, not decoration.
+Rounded but not bubbly: 12px cards, 20px for the floating card and photos,
+pills for buttons and price tags. The map uses organic island blobs; no clip-path
+polygons, no emoji decoration.
 
 ## Components
 
-- **button-primary**: acid-green pill, base-black text. Hover inverts to
-  warm-white background — never a gradient.
-- **cursor-dot**: a small accent-colored dot that follows the pointer with
-  a slight lag, `mix-blend-mode: difference` so it stays visible over both
-  light and dark imagery; scales up over interactive elements ("magnetic").
-- **reveal-mask**: `overflow: hidden` wrapper with a `translateY` inner
-  element — the mechanism behind every text reveal.
-- **panel**: sharp-cornered, near-black surface, hairline border — used
-  sparingly; most of the page is type and image, not boxed content.
+- **Booking card** (hero): pick one of the three bookable day tours (radio
+  cards with price tags), see the deposit due today with the 7 % card fee
+  already inside, then go to that tour's page at `#reservar` where the widget
+  lives. It does not embed the widget: the guide stays light.
+- **Island atlas**: an illustrated SVG map (labelled "illustrative, not to
+  scale"). Pins are real links to each island guide; with JavaScript they open
+  a panel (side panel on desktop, card under the map on mobile) with the
+  island's photo, its tours and the lowest price, and two buttons: book the
+  tour that goes there, read the island guide.
+- **Price tag**: sun pill, ink text, "from $114".
+- **Tour card**: photo, name in serif, one line, duration, price tag, button.
+- WhatsApp is always the secondary action (outline), except for products
+  that are only sold by quote (private boats, packages).
 
 ## Do's and Don'ts
 
-- Do: let type size do the talking — `15vw` headlines are not hierarchy
-  decoration, they are the content.
-- Do: keep the acid-green accent singular in purpose (interaction + brand
-  signature); if it starts decorating static text, it has become wallpaper.
-- Do: respect `prefers-reduced-motion` — disable Lenis smoothing, cut GSAP
-  durations to near-zero, and skip parallax offsets entirely for users who
-  request it. Non-negotiable even in a motion-forward system.
-- Don't: add a second accent hue beyond magenta — a third color turns
-  "drenched but disciplined" into noise.
-- Don't: round every corner — sharpness is part of this system's identity.
-- Don't: let this system's weight (GSAP + Lenis + custom cursor script) load
-  on a page where it never gets used — scope the scripts per page.
+- Do read every price from `src/lib/precios.ts`. No price in prose.
+- Do keep place names in Spanish in all five languages.
+- Do say "book online" where the widget exists; WhatsApp is for private boats,
+  packages and questions.
+- Don't add emoji, floating balloons or palm icons as decoration.
+- Don't use sun or lagoon as text colors on paper.
+- Don't put more than one primary button in a viewport.
 
 ## Motion
 
-- **Approach:** expressive — full choreography is the point of this system.
-- **Easing:** `power4.out` for reveals/entrances, `power2.inOut` for
-  scroll-linked movement, never a linear ease on anything the eye tracks.
-- **Duration:** reveal(700-1000ms) micro-hover(150-250ms) page-transition(600-
-  900ms)
-- **The one authored moment:** the hero's text reveal on load — each line
-  masked and animated up from `y: 100%` in a staggered `power4.out` sequence,
-  the first thing the visitor sees move.
-- **Reduced motion:** `prefers-reduced-motion: reduce` — Lenis instantiated
-  with `syncTouch: false` and near-zero `duration`, GSAP timelines set
-  durations to `0.01`, parallax `y` transforms clamped to `0`. The experience
-  degrades to instant, static, fully readable — never broken.
+Quiet. Hover lifts of 2px on cards, 150-200ms ease-out color and transform
+transitions, the island panel cross-fades. No scroll-jacking, no GSAP/Lenis on
+the home. Everything respects `prefers-reduced-motion`.
 
 ## Decisions Log
 
@@ -195,3 +181,4 @@ where a circle is the honest shape for that element, not decoration.
 | 2026-09-28 | First Field Guide direction (near-monochrome) rejected | Owner: "muy sobria / fría, falta color y vida" |
 | 2026-09-28 | Field Guide revised and approved (jungle/mango/hibiscus) | Warmer full palette, same editorial concept |
 | 2026-09-28 | **Field Guide superseded by Deep Water** | Owner's explicit instruction: full maximalist/Awwwards-style direction across all 391 pages, GSAP + Lenis, overriding the editorial-restraint rationale from earlier today. Confirmed in chat that this replaces the whole site, not a single page. Decision logged: `4fade112-1712-47d9-b834-7abecc1469a9`. |
+| 2026-12-06 | **Deep Water superseded by Lagoon Atlas** (it never reached production; production still ran the sand/lime/Fredoka look) | Owner asked for a full redesign of the guide "que cierre ventas", saw four fal.ai variants (editorial, map explorer, trip planner, calm minimal) and chose: "mezcla la 1 y 2 y crea algo muy pro". Editorial type and hero booking card from variant 1, the island atlas from variant 2. Holandeses shown as a private boat, per the owner's decision of 2026-12-04. |

@@ -22,7 +22,7 @@ El agua alrededor de Isla Aguja es notablemente tranquila y poco profunda junto 
 
 ## Dónde encaja en el itinerario
 
-Por esa cercanía, Isla Aguja suele ser la primera o la última parada de un día de varias islas. Aparece en el pasadía Clásico, el más simple de los itinerarios: transporte puerta a puerta, una isla, la Piscina Natural y almuerzo en la arena, sin snorkel guiado de arrecife ni visita comunitaria incluidos.
+Por esa cercanía, Isla Aguja suele ser la primera o la última parada de un día de varias islas. Aparece en el pasadía Clásico, el más simple de los itinerarios: transporte puerta a puerta, dos islas, la Piscina Natural y almuerzo en la arena, sin snorkel guiado de arrecife ni visita comunitaria incluidos.
 
 ## Aquí no vive nadie
 

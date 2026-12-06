@@ -1,0 +1,423 @@
+---
+/**
+ * El atlas de las islas: un mapa ilustrado donde cada isla contesta «cómo es,
+ * qué tour para aquí y desde cuánto» (variante 2 de las maquetas del 06/12/2026).
+ *
+ * ── Honestidad del mapa ──────────────────────────────────────────────────
+ * Es ILUSTRATIVO y lo dice en pantalla: las posiciones respetan el orden real
+ * de oeste a este (Cartí, El Porvenir y Chichime al oeste; el grupo de Isla
+ * Perro en el centro; Cayos Limones y Cayos Holandeses al este), pero no la
+ * escala. Las colecciones no tienen lat/lng, y un mapa que parece exacto sin
+ * serlo promete algo que no es.
+ *
+ * ── Qué tours salen en cada isla ─────────────────────────────────────────
+ * Salen de `relatedTourKeys` de cada isla cruzado con `TOURS_DIA`: solo se
+ * ofrece reservar lo que esta web de verdad cobra en línea. Cayos Holandeses va
+ * aparte, en lancha privada (decisión del dueño del 04/12/2026). Una isla sin
+ * tour reservable lo dice y ofrece WhatsApp, en vez de inventarse una ruta.
+ *
+ * ── Sin JavaScript también funciona ───────────────────────────────────────
+ * Cada chincheta es un enlace real a la guía de su isla (enlazado interno para
+ * buscadores), y el panel de la primera isla se ve sin script. Con script, la
+ * chincheta abre su panel en vez de navegar.
+ */
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import { resolverImagen } from '../../lib/images';
+import { HOLANDESES_PRIVADO } from '../../lib/precios';
+import { portada, dinero, rellenar } from '../../i18n/portada';
+import { localizedPath, type Locale } from '../../i18n/ui';
+
+/** El id de una entrada, con o sin extensión según el cargador: se compara sin ella. */
+const sinExt = (id: string) => id.replace(/\.md$/, '');
+import { TOURS_PORTADA, tourDe, esHolandesesPrivado } from './datos';
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = portada[lang];
+const WA = '50764684720';
+
+/* Posición en el lienzo de 1000×560 y hacia dónde va la etiqueta. Los nombres
+ * van en español en los cinco idiomas, como en las webs hermanas. */
+const MAPA: { slug: string; nombre: string; x: number; y: number; et: 't' | 'b' | 'l' | 'r' }[] = [
+  { slug: 'el-porvenir', nombre: 'El Porvenir', x: 178, y: 196, et: 't' },
+  { slug: 'isla-franklin', nombre: 'Isla Franklin', x: 232, y: 292, et: 'r' },
+  { slug: 'isla-aguja', nombre: 'Isla Aguja', x: 168, y: 356, et: 'r' },
+  { slug: 'chichime', nombre: 'Chichime', x: 386, y: 162, et: 't' },
+  { slug: 'perro-chico', nombre: 'Perro Chico', x: 470, y: 196, et: 'l' },
+  { slug: 'perro-grande', nombre: 'Perro Grande', x: 528, y: 176, et: 't' },
+  { slug: 'isla-diablo', nombre: 'Isla Diablo', x: 452, y: 252, et: 'b' },
+  { slug: 'nugnudub', nombre: 'Nugnudub', x: 522, y: 246, et: 'r' },
+  { slug: 'piscina-natural', nombre: 'Piscina Natural', x: 604, y: 214, et: 't' },
+  { slug: 'cayos-limones', nombre: 'Cayos Limones', x: 684, y: 270, et: 'b' },
+  { slug: 'isla-pelicano', nombre: 'Isla Pelícano', x: 782, y: 204, et: 'b' },
+  { slug: 'cayos-holandeses', nombre: 'Cayos Holandeses', x: 852, y: 142, et: 't' },
+];
+
+const todas = await getCollection('islands');
+const entrada = (slug: string) =>
+  todas.find((e) => sinExt(e.id) === `${lang}/${slug}`) ?? todas.find((e) => sinExt(e.id) === `en/${slug}`);
+
+const nombreTour = Object.fromEntries(TOURS_PORTADA.map((x) => [x.tourKey, t.tours[x.clave].nombre]));
+const ficha = (slug: string) => localizedPath(lang, `/tours/${slug}`);
+
+const islas = MAPA.map((m) => {
+  const e = entrada(m.slug);
+  if (!e) throw new Error(`atlas: falta la isla ${m.slug}`);
+  const claves = e.data.relatedTourKeys;
+  const tours = claves
+    .filter((k) => nombreTour[k])
+    .map((k) => {
+      const tour = tourDe(k);
+      return { nombre: nombreTour[k], precio: tour.adulto, href: `${ficha(tour.slug)}#reservar` };
+    })
+    .sort((a, b) => a.precio - b.precio);
+  const privado = claves.some(esHolandesesPrivado);
+  return {
+    ...m,
+    blurb: e.data.seoDescription ?? '',
+    foto: e.data.heroImage,
+    sector: e.data.sector ?? '',
+    habitada: e.data.isInhabited,
+    guia: localizedPath(lang, `/islands/${m.slug}`),
+    tours,
+    desde: tours.length ? tours[0].precio : null,
+    privado,
+  };
+});
+
+const inicial = 'perro-chico';
+const waIsla = (nombre: string) =>
+  `https://wa.me/${WA}?text=${encodeURIComponent(`${t.hero.waMsg} (${nombre})`)}`;
+
+const pct = (n: number, total: number) => `${((n / total) * 100).toFixed(2)}%`;
+
+/* Islotes de adorno: el archipiélago tiene más de 300 y el mapa no puede
+ * parecer vacío entre las doce que tienen guía. Coordenadas fijas, no al azar:
+ * el mapa sale igual en cada build. */
+const islotes: [number, number, number][] = [
+  [212, 238, 3], [262, 214, 2.5], [300, 250, 3], [330, 190, 2], [352, 232, 3.5], [420, 128, 2.5],
+  [432, 214, 2], [500, 140, 3], [560, 206, 2.5], [574, 160, 2], [628, 248, 3], [652, 196, 2.5],
+  [716, 300, 3], [760, 270, 2], [790, 196, 3], [812, 124, 2], [884, 172, 2.5], [902, 116, 3],
+  [930, 200, 2], [618, 310, 2.5], [404, 300, 2], [286, 330, 2.5], [126, 300, 2], [960, 250, 2.5],
+];
+---
+
+<div class="atlas grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_23rem] lg:gap-8" data-atlas>
+  <div class="min-w-0">
+    <div class="relative overflow-hidden rounded-[20px] border border-deep/10 bg-map-water shadow-[0_30px_60px_-40px_rgba(15,59,58,0.45)]">
+      <div class="relative aspect-[1000/560]">
+        <svg viewBox="0 0 1000 560" class="absolute inset-0 h-full w-full" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="atlas-mar" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#B9E0D9" />
+              <stop offset="1" stop-color="#DCF1EC" />
+            </linearGradient>
+            <radialGradient id="atlas-arrecife" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stop-color="#F2FBF8" stop-opacity="0.95" />
+              <stop offset="1" stop-color="#F2FBF8" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="1000" height="560" fill="url(#atlas-mar)" />
+          <g stroke="#0F3B3A" stroke-opacity="0.06" stroke-width="1">
+            {[100, 200, 300, 400].map((y) => <line x1="0" x2="1000" y1={y} y2={y} />)}
+            {[200, 400, 600, 800].map((x) => <line y1="0" y2="560" x1={x} x2={x} />)}
+          </g>
+
+          <!-- Rutas de lancha desde Cartí -->
+          <g fill="none" stroke="#0F3B3A" stroke-opacity="0.32" stroke-width="1.6" stroke-dasharray="2 7" stroke-linecap="round">
+            <path d="M118 430 C 190 330, 300 210, 380 172" />
+            <path d="M118 430 C 250 380, 380 280, 462 206" />
+            <path d="M118 430 C 320 420, 540 330, 676 276" />
+            <path d="M118 430 C 400 400, 700 260, 846 152" />
+          </g>
+
+          {islas.map((i) => <ellipse cx={i.x} cy={i.y} rx="34" ry="20" fill="url(#atlas-arrecife)" />)}
+          {islotes.map(([x, y, r]) => (
+            <g>
+              <ellipse cx={x} cy={y} rx={r * 2.2} ry={r * 1.4} fill="#F4E7C6" />
+              <ellipse cx={x + 0.5} cy={y - 0.6} rx={r * 1.2} ry={r * 0.8} fill="#4F8B63" />
+            </g>
+          ))}
+          {islas.map((i) => (
+            <g>
+              <ellipse cx={i.x} cy={i.y + 1} rx="15" ry="8.5" fill="#F4E7C6" />
+              <ellipse cx={i.x + 1} cy={i.y - 0.5} rx="9" ry="5.2" fill="#3C7556" />
+            </g>
+          ))}
+
+          <!-- Tierra firme: la costa de Guna Yala baja de oeste a este -->
+          <path
+            d="M0 446 C 40 440, 70 452, 96 436 C 112 426, 128 428, 140 440 C 170 466, 230 452, 290 462 C 360 474, 420 468, 480 480 C 560 494, 640 486, 720 498 C 800 510, 880 502, 1000 516 L 1000 560 L 0 560 Z"
+            fill="#3C7556"
+          />
+          <path
+            d="M0 446 C 40 440, 70 452, 96 436 C 112 426, 128 428, 140 440 C 170 466, 230 452, 290 462 C 360 474, 420 468, 480 480 C 560 494, 640 486, 720 498 C 800 510, 880 502, 1000 516"
+            fill="none" stroke="#F4E7C6" stroke-width="3" stroke-opacity="0.8"
+          />
+          <circle cx="118" cy="432" r="6" fill="#0F3B3A" stroke="#FAF6EE" stroke-width="2.5" />
+          <text x="118" y="476" text-anchor="middle" font-family="Schibsted Grotesk Variable, sans-serif" font-size="15" font-weight="600" fill="#FAF6EE">{t.atlas.puerto}</text>
+          <text x="560" y="540" text-anchor="middle" font-family="Schibsted Grotesk Variable, sans-serif" font-size="17" font-weight="700" letter-spacing="9" fill="#FAF6EE" fill-opacity="0.75">{t.atlas.tierra.toUpperCase()}</text>
+
+          <!-- Rosa de los vientos -->
+          <g transform="translate(948 52)" fill="#0F3B3A">
+            <circle r="20" fill="none" stroke="#0F3B3A" stroke-opacity="0.25" />
+            <path d="M0 -17 L5 0 L0 4 L-5 0 Z" />
+            <path d="M0 17 L5 0 L0 -4 L-5 0 Z" fill-opacity="0.3" />
+            <text y="-24" text-anchor="middle" font-size="12" font-weight="700" font-family="Schibsted Grotesk Variable, sans-serif">N</text>
+          </g>
+        </svg>
+
+        {islas.map((i) => (
+          <a
+            href={i.guia}
+            class:list={['atlas-pin', `et-${i.et}`, { 'es-reservable': i.desde !== null || i.privado }]}
+            style={`left:${pct(i.x, 1000)};top:${pct(i.y, 560)}`}
+            data-isla={i.slug}
+            aria-controls={`atlas-panel-${i.slug}`}
+            aria-current={i.slug === inicial ? 'true' : undefined}
+          >
+            <span class="atlas-punto" aria-hidden="true"></span>
+            <span class="atlas-etiqueta">
+              <span class="atlas-nombre">{i.nombre}</span>
+              {i.desde !== null && <span class="atlas-precio">{dinero(i.desde, lang)}</span>}
+              {i.privado && <span class="atlas-precio atlas-precio--privado">{dinero(HOLANDESES_PRIVADO.porGrupo, lang)}</span>}
+            </span>
+            <span class="sr-only">{i.desde !== null ? ` · ${t.atlas.desde} ${dinero(i.desde, lang)}` : ''}</span>
+          </a>
+        ))}
+      </div>
+      <p class="absolute bottom-2 right-3 rounded-full bg-sand/80 px-2.5 py-1 text-[11px] font-medium text-deep/70 backdrop-blur">{t.atlas.nota}</p>
+    </div>
+
+    <ul class="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs font-medium text-deep/65">
+      <li class="flex items-center gap-1.5"><span class="h-2.5 w-2.5 rounded-full border-2 border-deep bg-sun" aria-hidden="true"></span>{t.atlas.leyendaTour}</li>
+      <li class="flex items-center gap-1.5"><span class="h-2.5 w-2.5 rounded-full border-2 border-deep bg-white" aria-hidden="true"></span>{t.atlas.leyendaGuia}</li>
+      <li class="flex items-center gap-1.5"><span class="h-2.5 w-2.5 rounded-full border-2 border-sand bg-deep" aria-hidden="true"></span>{t.atlas.leyendaPuerto}</li>
+    </ul>
+
+    <!-- En escritorio la ficha de la isla es más alta que el mapa: el hueco
+         que deja se usa para contar cómo es el día, que es lo que el
+         visitante se pregunta justo después de elegir isla. -->
+    <div class="mt-8 hidden lg:block">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-deep/60">{t.atlas.rutaTitulo}</p>
+      <ol class="mt-3 grid grid-cols-4 gap-px overflow-hidden rounded-2xl border border-deep/10 bg-deep/10">
+        {t.atlas.ruta.map(([cuando, que], n) => (
+          <li class="bg-white/80 px-4 py-4">
+            <span class="font-display text-xl italic text-teal">{cuando}</span>
+            <p class="mt-1.5 text-sm leading-snug text-deep/75">{que}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+
+    <!-- En pantallas chicas las etiquetas del mapa no caben: se elige aquí. -->
+    <div class="mt-4 lg:hidden">
+      <p class="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-deep/60">{t.atlas.elegir}</p>
+      <div class="-mx-4 flex gap-2 overflow-x-auto px-4 pb-2 [scrollbar-width:none]">
+        {islas.map((i) => (
+          <button
+            type="button"
+            class="atlas-chip shrink-0 rounded-full border border-deep/15 bg-white px-3.5 py-2 text-sm font-medium text-deep transition"
+            data-isla={i.slug}
+            aria-pressed={i.slug === inicial ? 'true' : 'false'}
+          >
+            {i.nombre}
+            {i.desde !== null && <span class="ml-1.5 rounded-full bg-sun px-2 py-0.5 text-xs font-bold">{dinero(i.desde, lang)}</span>}
+          </button>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <div class="relative" aria-live="polite" data-paneles>
+    {islas.map((i) => (
+      <article
+        id={`atlas-panel-${i.slug}`}
+        class="atlas-panel overflow-hidden rounded-[20px] bg-white shadow-[0_24px_60px_-24px_rgba(15,59,58,0.35)] lg:sticky lg:top-24"
+        data-panel={i.slug}
+        hidden={i.slug !== inicial}
+      >
+        <div class="aspect-[16/10] overflow-hidden">
+          <Image src={resolverImagen(i.foto)} widths={[400, 720]} sizes="(min-width: 1024px) 23rem, 100vw" alt={i.nombre} loading="lazy" class="h-full w-full object-cover" />
+        </div>
+        <div class="p-5 sm:p-6">
+          <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold uppercase tracking-[0.1em] text-teal">
+            {i.sector && <span>{i.sector}</span>}
+            <span aria-hidden="true" class="text-deep/30">·</span>
+            <span class="normal-case tracking-normal text-deep/60">{i.habitada ? t.atlas.habitada : t.atlas.deshabitada}</span>
+          </p>
+          <h3 class="mt-2 font-display text-[1.9rem] font-medium leading-tight tracking-tight text-deep">{i.nombre}</h3>
+          <p class="mt-2 text-[0.97rem] leading-relaxed text-deep/75">{i.blurb}</p>
+
+          {i.tours.length > 0 && (
+            <div class="mt-5">
+              <p class="text-xs font-semibold uppercase tracking-[0.1em] text-deep/55">{t.atlas.toursAqui}</p>
+              <ul class="mt-2 divide-y divide-deep/10 border-y border-deep/10">
+                {i.tours.map((tour) => (
+                  <li>
+                    <a href={tour.href} class="flex items-center justify-between gap-3 py-2.5 text-sm font-medium text-deep hover:text-lime">
+                      <span>{tour.nombre}</span>
+                      <span class="rounded-full bg-sun px-2.5 py-0.5 text-xs font-bold text-deep">{dinero(tour.precio, lang)}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <a href={i.tours[0].href} class="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-lime px-5 py-3 font-semibold text-white transition hover:bg-limedark">
+                {t.atlas.reservar}
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.64l-3.97-3.97a.75.75 0 111.06-1.06l5.25 5.25a.75.75 0 010 1.06l-5.25 5.25a.75.75 0 11-1.06-1.06l3.97-3.97H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
+              </a>
+            </div>
+          )}
+
+          {i.privado && (
+            <div class="mt-5">
+              <p class="flex items-baseline justify-between gap-3 border-y border-deep/10 py-3 text-sm">
+                <span class="font-semibold text-deep">{t.atlas.soloPrivado}</span>
+                <span class="text-deep/70"><strong class="text-deep">{dinero(HOLANDESES_PRIVADO.porGrupo, lang)}</strong> {rellenar(t.dias.porLancha, { n: HOLANDESES_PRIVADO.maxPersonas })}</span>
+              </p>
+              <a href={ficha(HOLANDESES_PRIVADO.slug)} class="mt-5 flex w-full items-center justify-center rounded-full bg-lime px-5 py-3 font-semibold text-white transition hover:bg-limedark">{t.atlas.privadoBoton}</a>
+            </div>
+          )}
+
+          {i.tours.length === 0 && !i.privado && (
+            <div class="mt-5">
+              <p class="rounded-xl bg-shell px-4 py-3 text-sm text-deep/80">{t.atlas.sinTour}</p>
+              <a href={waIsla(i.nombre)} target="_blank" rel="noopener" class="mt-4 flex w-full items-center justify-center rounded-full border-[1.5px] border-deep px-5 py-3 font-semibold text-deep transition hover:bg-deep hover:text-white">{t.atlas.preguntar}</a>
+            </div>
+          )}
+
+          <a href={i.guia} class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-teal underline-offset-4 hover:underline">
+            {t.atlas.guia} <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+    ))}
+  </div>
+</div>
+
+<style>
+  .atlas-pin {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: block;
+    z-index: 2;
+  }
+  .atlas-punto {
+    display: block;
+    width: 14px;
+    height: 14px;
+    border-radius: 9999px;
+    background: #fff;
+    border: 2.5px solid var(--color-deep);
+    box-shadow: 0 2px 6px rgba(15, 59, 58, 0.35);
+    transition: transform 0.18s ease-out, background-color 0.18s ease-out;
+  }
+  .es-reservable .atlas-punto {
+    background: var(--color-sun);
+  }
+  .atlas-pin:hover .atlas-punto,
+  .atlas-pin[aria-current='true'] .atlas-punto {
+    transform: scale(1.35);
+    background: var(--color-lime);
+    border-color: #fff;
+  }
+  .atlas-pin::after {
+    /* Área de toque mayor que el punto. */
+    content: '';
+    position: absolute;
+    inset: -14px;
+  }
+  .atlas-etiqueta {
+    display: none;
+    position: absolute;
+    white-space: nowrap;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 6px 4px 10px;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 6px 16px -8px rgba(15, 59, 58, 0.5);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-deep);
+    transition: background-color 0.18s ease-out, color 0.18s ease-out;
+  }
+  .atlas-pin:not(.es-reservable) .atlas-etiqueta {
+    padding-right: 10px;
+  }
+  .atlas-precio {
+    border-radius: 9999px;
+    background: var(--color-sun);
+    padding: 1px 7px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .atlas-precio--privado {
+    background: var(--color-deep);
+    color: #fff;
+  }
+  .atlas-pin[aria-current='true'] .atlas-etiqueta,
+  .atlas-pin:hover .atlas-etiqueta {
+    background: var(--color-deep);
+    color: #fff;
+  }
+  @media (min-width: 1024px) {
+    .atlas-etiqueta { display: inline-flex; }
+  }
+  .et-t .atlas-etiqueta { bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); }
+  .et-b .atlas-etiqueta { top: calc(100% + 8px); left: 50%; transform: translateX(-50%); }
+  .et-l .atlas-etiqueta { right: calc(100% + 8px); top: 50%; transform: translateY(-50%); }
+  .et-r .atlas-etiqueta { left: calc(100% + 8px); top: 50%; transform: translateY(-50%); }
+  .atlas-chip[aria-pressed='true'] {
+    background: var(--color-deep);
+    border-color: var(--color-deep);
+    color: #fff;
+  }
+  .atlas-panel:not([hidden]) {
+    animation: atlas-entra 0.22s ease-out;
+  }
+  @keyframes atlas-entra {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .atlas-panel:not([hidden]) { animation: none; }
+    .atlas-punto, .atlas-etiqueta { transition: none; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-atlas]').forEach((atlas) => {
+    const pins = atlas.querySelectorAll<HTMLAnchorElement>('.atlas-pin');
+    const chips = atlas.querySelectorAll<HTMLButtonElement>('.atlas-chip');
+    const paneles = atlas.querySelectorAll<HTMLElement>('[data-panel]');
+    const contenedor = atlas.querySelector<HTMLElement>('[data-paneles]');
+
+    function elegir(slug: string, desdeMapa: boolean) {
+      paneles.forEach((p) => (p.hidden = p.dataset.panel !== slug));
+      pins.forEach((p) => {
+        if (p.dataset.isla === slug) p.setAttribute('aria-current', 'true');
+        else p.removeAttribute('aria-current');
+      });
+      chips.forEach((c) => {
+        const activo = c.dataset.isla === slug;
+        c.setAttribute('aria-pressed', activo ? 'true' : 'false');
+        if (activo && !desdeMapa) c.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+      });
+      // En móvil el panel queda debajo del mapa: se acerca para que se vea qué cambió.
+      if (contenedor && window.matchMedia('(max-width: 1023px)').matches) {
+        const r = contenedor.getBoundingClientRect();
+        if (r.top > window.innerHeight * 0.75) contenedor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    pins.forEach((pin) =>
+      pin.addEventListener('click', (e) => {
+        e.preventDefault();
+        elegir(pin.dataset.isla!, true);
+      }),
+    );
+    chips.forEach((chip) => chip.addEventListener('click', () => elegir(chip.dataset.isla!, false)));
+  });
+</script>

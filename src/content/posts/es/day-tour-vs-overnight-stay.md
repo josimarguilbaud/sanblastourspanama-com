@@ -31,7 +31,7 @@ Los precios de cada excursión y de cada tipo de cabaña están en nuestra [pág
 
 Una excursión de un día es la forma más eficiente de ver San Blas. Una sola reserva cubre el 4x4, la lancha, el almuerzo y un guía guna, llevas solo una mochila de día y duermes en tu cama. Encaja con una estancia corta en Panamá, con una familia con niños pequeños o con quien quiere conocer el archipiélago antes de decidir si vuelve por más tiempo.
 
-No todos los tours son iguales, y conviene saberlo antes de compararlos con una estadía. El [Tour Clásico](/es/tours/classic-day-tour) es el más sencillo: una isla más la Piscina Natural, sin agenda apretada. El [Tour VIP](/es/tours/vip-day-tour) añade snorkel guiado sobre el barco hundido cerca de Isla Perro Chico y una parada en una comunidad guna. Otros encadenan varios cayos en un día.
+No todos los tours son iguales, y conviene saberlo antes de compararlos con una estadía. El [Tour Clásico](/es/tours/classic-day-tour) es el más sencillo: dos islas más la Piscina Natural, sin agenda apretada. El [Tour VIP](/es/tours/vip-day-tour) añade snorkel guiado sobre el barco hundido cerca de Isla Perro Chico y una parada en una comunidad guna. Otros encadenan varios cayos en un día.
 
 Los límites honestos tienen que ver con el tiempo. Unas cinco horas del día se van en ir y volver, así que te quedan unas seis horas y media de agua y arena. Llegas con las demás lanchas desde Cartí y te vas con ellas a media tarde, justo cuando la luz se suaviza. Y el día empieza antes del amanecer: una recogida a las 5:00 AM es parte del trato.
 

@@ -9,10 +9,10 @@ bestFor: ["first-timers", "budget-conscious", "families"]
 tourKey: "day_tour_basico"
 relatedIslandSlugs: ["piscina-natural"]
 seoTitle: "Classic San Blas Day Tour"
-seoDescription: "The Classic San Blas day tour: one island plus the famous Natural Pool, door-to-door transport, lunch included. Message us on WhatsApp to book."
+seoDescription: "The Classic San Blas day tour: two islands plus the famous Natural Pool, door-to-door transport and lunch included. Book online in a minute."
 ---
 
-If this is your first trip to San Blas and you want the straightforward version — no add-ons, no decision fatigue — this is the tour. One island, the legendary Natural Pool, and everything handled from the moment you're picked up.
+If this is your first trip to San Blas and you want the straightforward version — no add-ons, no decision fatigue — this is the tour. Two islands, the legendary Natural Pool, and everything handled from the moment you're picked up.
 
 ## What this tour actually includes
 
@@ -20,7 +20,7 @@ Some operators blur the line between their packages; we'd rather be plain. The C
 
 - ✅ Door-to-door 4x4 transport from your Panama City accommodation
 - ✅ Boat transfers to and from the islands
-- ✅ One island stop plus the Natural Pool
+- ✅ Two island stops plus the Natural Pool
 - ✅ Lunch with a drink included
 - ✅ Life jackets and a local Guna guide
 - ⛔ Guided reef snorkeling (VIP tour only)
@@ -29,13 +29,13 @@ Some operators blur the line between their packages; we'd rather be plain. The C
 
 ## A typical day
 
-Pickup runs 5:00–5:45 AM, followed by a roughly 2.5-hour 4x4 crossing on a winding mountain road into the Guna Yala comarca, ending at the Carti embarkation point. A speedboat takes you out from there. You get free time on the island, a stop to wade the Natural Pool and look for starfish, and lunch on the beach before the return. Door to door the day runs around 14 hours — the early alarm and the road are real, and worth knowing before you book.
+Pickup runs 5:00–5:45 AM, followed by a roughly 2.5-hour 4x4 crossing on a winding mountain road into the Guna Yala comarca, ending at the Carti embarkation point. A speedboat takes you out from there. You get free time on two islands, a stop to wade the Natural Pool and look for starfish, and lunch on the beach before the return. Door to door the day runs around 14 hours — the early alarm and the road are real, and worth knowing before you book.
 
 ## Who it's for, and who it isn't
 
 Choose the Classic if you want San Blas without extras: no pressure to snorkel, no packed schedule. It's a solid first visit and an easy day with children. It's the wrong tour if the shipwreck reef is the reason you're coming — that's the [VIP Day Tour](/tours/vip-day-tour) — or if you want several stops in a day, which is what the [Isla Diablo Tour](/tours/isla-diablo-day-tour) is built for.
 
-**Ready to lock in your date?** Message us on WhatsApp and a real person confirms availability and the current rate for your group.
+**Ready to lock in your date?** Pick it in the booking form on this page and pay only the deposit today. Rather ask first? Message us on WhatsApp and a real person answers.
 
 ## Frequently asked questions
 

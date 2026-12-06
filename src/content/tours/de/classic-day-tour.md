@@ -9,10 +9,10 @@ bestFor: ["erstbesucher", "preisbewusst", "familien"]
 tourKey: "day_tour_basico"
 relatedIslandSlugs: ["piscina-natural"]
 seoTitle: "Classic San Blas Tagestour"
-seoDescription: "Die Classic San-Blas-Tagestour: eine Insel plus der berühmte Naturpool, Tür-zu-Tür-Transport, Mittagessen inklusive. Buchung über WhatsApp."
+seoDescription: "Die Classic San-Blas-Tagestour: zwei Inseln plus der berühmte Naturpool, Tür-zu-Tür-Transport und Mittagessen inklusive. In einer Minute online buchen."
 ---
 
-Wenn dies Ihre erste Reise nach San Blas ist und Sie die unkomplizierte Version wollen — ohne Zusatzoptionen, ohne Entscheidungsstress — dann ist das Ihre Tour. Eine Insel, der legendäre Naturpool, und ab der Abholung ist alles für Sie organisiert.
+Wenn dies Ihre erste Reise nach San Blas ist und Sie die unkomplizierte Version wollen — ohne Zusatzoptionen, ohne Entscheidungsstress — dann ist das Ihre Tour. Zwei Inseln, der legendäre Naturpool, und ab der Abholung ist alles für Sie organisiert.
 
 ## Was diese Tour tatsächlich beinhaltet
 
@@ -20,7 +20,7 @@ Manche Anbieter lassen die Grenze zwischen ihren Paketen verschwimmen; wir sagen
 
 - ✅ Tür-zu-Tür-4x4-Transport ab Ihrer Unterkunft in Panama-Stadt
 - ✅ Bootstransfers zu und von den Inseln
-- ✅ Ein Inselstopp plus der Naturpool
+- ✅ Zwei Inselstopps plus der Naturpool
 - ✅ Mittagessen mit Getränk inklusive
 - ✅ Schwimmwesten und ein lokaler Guna-Guide
 - ⛔ Geführtes Riff-Schnorcheln (nur VIP-Tour)
@@ -29,13 +29,13 @@ Manche Anbieter lassen die Grenze zwischen ihren Paketen verschwimmen; wir sagen
 
 ## Ein typischer Tag
 
-Die Abholung läuft zwischen 5:00 und 5:45 Uhr, danach folgt eine rund zweieinhalbstündige 4x4-Fahrt über eine kurvige Bergstraße in die Comarca Guna Yala bis zum Einschiffungspunkt Cartí. Von dort bringt Sie ein Schnellboot zu den Inseln. Sie haben freie Zeit auf der Insel, einen Stopp zum Waten im Naturpool mit Blick auf die Seesterne und Mittagessen am Strand vor der Rückfahrt. Tür zu Tür dauert der Tag etwa 14 Stunden — das frühe Aufstehen und die Straße sind real und sollten vor der Buchung bekannt sein.
+Die Abholung läuft zwischen 5:00 und 5:45 Uhr, danach folgt eine rund zweieinhalbstündige 4x4-Fahrt über eine kurvige Bergstraße in die Comarca Guna Yala bis zum Einschiffungspunkt Cartí. Von dort bringt Sie ein Schnellboot zu den Inseln. Sie haben freie Zeit auf zwei Inseln, einen Stopp zum Waten im Naturpool mit Blick auf die Seesterne und Mittagessen am Strand vor der Rückfahrt. Tür zu Tür dauert der Tag etwa 14 Stunden — das frühe Aufstehen und die Straße sind real und sollten vor der Buchung bekannt sein.
 
 ## Für wen sie passt, und für wen nicht
 
 Wählen Sie die Classic-Tour, wenn Sie San Blas ohne Extras wollen: kein Schnorchelzwang, kein gedrängter Zeitplan. Ein solider erster Besuch und ein entspannter Tag mit Kindern. Sie ist die falsche Tour, wenn Sie wegen des Schiffswrack-Riffs kommen — dafür gibt es die [VIP-Tagestour](/de/tours/vip-day-tour) — oder wenn Sie mehrere Stopps an einem Tag wollen, wofür die [Isla-Diablo-Tour](/de/tours/isla-diablo-day-tour) gebaut ist.
 
-**Bereit, Ihr Datum zu sichern?** Schreiben Sie uns auf WhatsApp, und ein echter Mensch bestätigt Verfügbarkeit und den aktuellen Preis für Ihre Gruppe.
+**Bereit, Ihr Datum zu sichern?** Wählen Sie es im Buchungsformular auf dieser Seite und zahlen Sie heute nur die Anzahlung. Lieber erst fragen? Schreiben Sie uns auf WhatsApp — ein echter Mensch antwortet.
 
 ## Häufige Fragen
 

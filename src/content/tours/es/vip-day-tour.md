@@ -22,7 +22,7 @@ No todos los operadores lo dicen claro, así que lo decimos nosotros: el VIP es 
 - ✅ **Snorkel guiado en arrecife**, normalmente sobre el barco hundido de [Perro Chico](/es/islands/perro-chico)
 - ✅ Una parada en **comunidad Guna**, donde las molas se hacen y se venden por las propias artesanas
 - ✅ Más paradas en total que el itinerario Clásico
-- ⛔ El equipo de snorkel no está garantizado como estándar — lleva el tuyo si te importa que calce bien
+- ✅ Equipo de snorkel incluido (lleva tu máscara si te importa que calce bien)
 - ⛔ Impuesto de entrada a Guna Yala (se paga aparte, en efectivo o con tarjeta al conductor — el monto está en nuestras [preguntas frecuentes](/es/faq))
 
 ## El snorkel del barco hundido
@@ -33,13 +33,13 @@ El barco hundido frente a Perro Chico es la parada más solicitada del archipié
 
 Es un pueblo que funciona, no un montaje para turistas. Verás molas — los paneles de aplicación en capas por los que se conoce a las mujeres Guna — hechas y vendidas directamente por las artesanas, y podrás ver cómo se organiza la vida diaria en un territorio autónomo. Lleva billetes pequeños: en Guna Yala nada se paga con tarjeta.
 
-**Reserva tu día VIP ahora** — escríbenos por WhatsApp para fechas y la tarifa vigente.
+**Reserva tu día VIP ahora** — elige la fecha en el formulario de reserva de esta página, o escríbenos por WhatsApp si prefieres preguntar antes.
 
 ## Preguntas frecuentes
 
 ### ¿En qué se diferencia del Tour Clásico?
 
-El Clásico cubre una isla más la Piscina Natural y nada más. El VIP suma snorkel guiado sobre el arrecife del barco hundido, una parada en comunidad Guna, y más paradas a lo largo del día. Es un itinerario distinto, no otra etiqueta de precio sobre la misma ruta.
+El Clásico cubre dos islas más la Piscina Natural y nada más. El VIP suma snorkel guiado sobre el arrecife del barco hundido, una parada en comunidad Guna, y más paradas a lo largo del día. Es un itinerario distinto, no otra etiqueta de precio sobre la misma ruta.
 
 ### ¿Necesito experiencia en snorkel?
 
@@ -47,7 +47,7 @@ No. El barco hundido está en agua poco profunda y la sesión es guiada, que es 
 
 ### ¿Prestan el equipo de snorkel?
 
-A veces, pero no está garantizado y el equipo compartido no siempre calza bien. Si te importa que la máscara selle, lleva la tuya — es lo más fácil de que salga mal ese día.
+Sí, el equipo de snorkel va incluido en el VIP. Eso sí, el equipo compartido no siempre calza perfecto: si te importa que la máscara selle, lleva la tuya — es lo más fácil de que salga mal ese día.
 
 ### ¿Puedo comprarle una mola directamente a la artesana?
 
