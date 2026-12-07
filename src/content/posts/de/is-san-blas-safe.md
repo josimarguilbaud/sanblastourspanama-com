@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Ist San Blas Sicher? Eine Ehrliche Antwort zu Meer, Gesundheit und Kriminalität"
+tour: day_tour_basico
 excerpt: "Straftaten gegen Besucher sind in Guna Yala selten. Die echten Risiken sind Sonne, Meer und die Entfernung zum Krankenhaus. Was jedes bedeutet und wie Sie damit umgehen."
 heroImage: "/img/palmera-inclinada-playa-san-blas.webp"
 publishedAt: 2026-07-04

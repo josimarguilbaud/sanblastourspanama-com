@@ -6,7 +6,7 @@ gallery:
   - "/img/turistas-piscina-natural-san-blas.webp"
 bestFor: ["schnorcheln", "tagesausflug", "fotografie", "familien"]
 isInhabited: true
-relatedTourKeys: ["day_tour_basico"]
+relatedTourKeys: []
 seoTitle: "Chichime, San Blas — Zwei Inseln, ein Wattkanal"
 seoDescription: "Chichime sind zwei palmenbewachsene Inselchen, getrennt durch einen bei Ebbe durchwatbaren Kanal, mit Guna-Fischerdorf und flachem Riff für Anfänger."
 ---
@@ -27,7 +27,7 @@ Das Riff beginnt direkt vor dem Ufer und bleibt flach — genau das, was jemand 
 
 ## Die Anreise nach Chichime
 
-Chichime liegt am westlichen Rand des Archipels und wird erreicht wie jede andere Insel hier: Abholung in Panama-Stadt zwischen 5:00 und 5:45 Uhr, rund zweieinhalb Stunden im 4x4 bis zum Einschiffungspunkt Cartí, dann per Schnellboot hinaus. Die meisten Klassik-Tagestouren ab Cartí halten in Chichime, meist kombiniert mit einer zweiten nahen Insel, damit Sie am selben Tag zwei sehr unterschiedliche Inseln vergleichen können.
+Chichime liegt am westlichen Rand des Archipels und wird erreicht wie jede andere Insel hier: Abholung in Panama-Stadt zwischen 5:00 und 5:45 Uhr, rund zweieinhalb Stunden im 4x4 bis zum Einschiffungspunkt Cartí, dann per Schnellboot hinaus. Keine der drei Tagestouren, die Sie auf dieser Website buchen, hält allerdings hier: Chichime wird auf einer eigenen Chichime-Tagestour besucht, die unsere Partnerseite anbietet und die am Ende dieser Seite verlinkt ist.
 
 ## Gut zu wissen
 
@@ -47,7 +47,7 @@ Es ist einer der sanftesten Orte in San Blas für den Anfang. Das Riff liegt ufe
 Nicht an die Insel selbst, aber jeder Besucher von Guna Yala zahlt eine Eintrittsabgabe an die Comarca — 22 US-Dollar für Ausländer, 7 für Residenten mit gültigem Pass oder Residentenausweis — getrennt vom Tourpreis, bar oder mit Karte bei unserem Fahrer. Sie geht direkt an die Guna-Gemeinde. Wer bar zahlt, bringt das Geld mit, denn in der Comarca gibt es keine Geldautomaten.
 
 ### Kann ich auf Chichime übernachten?
-Übernachtungen in San Blas werden nach Hüttentyp gebucht, nicht nach namentlich genannter Insel, und die Insel wird je nach Verfügbarkeit erst kurz vor dem Termin bestätigt — Chichime lässt sich also nicht namentlich zusagen. Chichime erscheint stattdessen als Stopp auf den Tages- und Mehrtagestouren ab Cartí.
+Übernachtungen in San Blas werden nach Hüttentyp gebucht, nicht nach namentlich genannter Insel, und die Insel wird je nach Verfügbarkeit erst kurz vor dem Termin bestätigt — Chichime lässt sich also nicht namentlich zusagen. Für einen Tag auf Chichime ist die eigene Chichime-Tagestour ab Cartí der Weg, unten verlinkt; auf unseren Routen Klassisch, VIP und Isla Diablo ist die Insel kein Stopp.
 
 ### Was sollte ich für einen Tag auf Chichime mitbringen?
 Biologisch abbaubare Sonnencreme, Hut und Sonnenbrille, Handtuch, Drybag, Ihren Original-Pass oder Ausweis — eine Fotokopie wird an der Kontrolle der Comarca nicht akzeptiert — und Bargeld für die Eintrittsabgabe, sofern Sie sie nicht mit Karte bei unserem Fahrer zahlen. Auf der Insel gibt es keinen Laden und kein Trinkwasser für Besucher, alles Nötige muss also mit Ihnen im Boot ankommen.

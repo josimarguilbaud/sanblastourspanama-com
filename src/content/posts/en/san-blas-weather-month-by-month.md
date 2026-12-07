@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas Weather Month by Month: Rain, Sea and Crowds"
+tour: day_tour_basico
 excerpt: "A month-by-month table for San Blas: when the dry season really starts and ends, what green-season rain looks like on the water, when Panama's holidays fill the boats, and what the calendar changes on your plate."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-15

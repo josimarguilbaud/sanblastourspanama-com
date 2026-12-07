@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Wohin Geht die Guna-Yala-Gemeinschaftssteuer Tatsächlich?"
+tour: day_tour_vip
 excerpt: "Die 22 $, die Sie an der Straße nach San Blas zahlen, sind keine nationale Tourismusabgabe. Wer sie erhebt, wofür der Allgemeine Guna-Kongress sie verwendet und warum ihr Einzug Teil der Guna-Autonomie ist."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-23

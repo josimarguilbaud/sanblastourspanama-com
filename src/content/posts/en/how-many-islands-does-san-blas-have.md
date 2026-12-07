@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "How Many Islands Does San Blas Actually Have?"
+tour: day_tour_basico
 excerpt: "365 is the figure everyone repeats, the Guna General Congress speaks of more than 400 islands and islets, and about 50 are inhabited. What each number counts, and how many you will actually see."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-01

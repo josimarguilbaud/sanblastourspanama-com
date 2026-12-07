@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Wetter in San Blas Monat für Monat: Regen, Meer und Andrang"
+tour: day_tour_basico
 excerpt: "Eine Monatstabelle für San Blas: wann die Trockenzeit wirklich beginnt und endet, wie Regen in der grünen Jahreszeit auf dem Wasser aussieht, wann Panamas Feiertage die Boote füllen und was der Kalender auf Ihrem Teller verändert."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-15

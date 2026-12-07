@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-28
 title: "San Blas Overnight Stays — 5 Cabin Types Explained"
+tour: overnight_stay
 heroImage: "/img/cabana-colorida-san-blas.webp"
 relatedGuideSlugs: ["what-to-pack", "best-time-to-visit"]
 relatedIslandSlugs: ["isla-diablo"]

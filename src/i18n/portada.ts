@@ -47,7 +47,7 @@ export interface TextoPortada {
     privado: string;
   };
   tours: Record<ClaveTour, { nombre: string; linea: string }>;
-  confianza: { valoracion: string; recogida: string; almuerzo: string; guias: string; mar: string };
+  confianza: { recogida: string; almuerzo: string; guias: string; mar: string };
   dias: {
     kicker: string;
     h2: string;
@@ -150,7 +150,6 @@ export const portada: Record<Locale, TextoPortada> = {
       diablo: { nombre: 'Isla Diablo Tour', linea: 'Isla Diablo, Isla Hierva, the starfish pool and a Guna village.' },
     },
     confianza: {
-      valoracion: '{rating}/5 from {count}+ reviews',
       recogida: 'Hotel pickup from 5:00 AM',
       almuerzo: 'Lunch included',
       guias: 'Guna guides',
@@ -277,7 +276,6 @@ export const portada: Record<Locale, TextoPortada> = {
       diablo: { nombre: 'Tour a Isla Diablo', linea: 'Isla Diablo, Isla Hierva, la piscina de estrellas y una aldea Guna.' },
     },
     confianza: {
-      valoracion: '{rating}/5 en más de {count} opiniones',
       recogida: 'Recogida en tu hotel desde las 5:00',
       almuerzo: 'Almuerzo incluido',
       guias: 'Guías Guna',
@@ -404,7 +402,6 @@ export const portada: Record<Locale, TextoPortada> = {
       diablo: { nombre: 'Tour nach Isla Diablo', linea: 'Isla Diablo, Isla Hierva, der Seesternpool und ein Guna-Dorf.' },
     },
     confianza: {
-      valoracion: '{rating}/5 aus über {count} Bewertungen',
       recogida: 'Abholung am Hotel ab 5:00 Uhr',
       almuerzo: 'Mittagessen inklusive',
       guias: 'Guna-Guides',
@@ -531,7 +528,6 @@ export const portada: Record<Locale, TextoPortada> = {
       diablo: { nombre: 'Excursion à Isla Diablo', linea: 'Isla Diablo, Isla Hierva, la piscine aux étoiles de mer et un village guna.' },
     },
     confianza: {
-      valoracion: '{rating}/5 sur plus de {count} avis',
       recogida: 'Prise en charge à l’hôtel dès 5 h',
       almuerzo: 'Déjeuner inclus',
       guias: 'Guides guna',
@@ -658,7 +654,6 @@ export const portada: Record<Locale, TextoPortada> = {
       diablo: { nombre: 'Passeio à Isla Diablo', linea: 'Isla Diablo, Isla Hierva, a piscina de estrelas-do-mar e uma aldeia Guna.' },
     },
     confianza: {
-      valoracion: '{rating}/5 em mais de {count} avaliações',
       recogida: 'Busca no hotel a partir das 5h',
       almuerzo: 'Almoço incluído',
       guias: 'Guias Guna',

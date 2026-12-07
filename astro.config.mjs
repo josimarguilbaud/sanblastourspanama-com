@@ -5,9 +5,21 @@ import tailwindcss from '@tailwindcss/vite';
 
 import sitemap from '@astrojs/sitemap';
 
+import { satteri } from '@astrojs/markdown-satteri';
+import { entradillaArticulo } from './src/lib/entradilla.mjs';
+
 // https://astro.build/config
 export default defineConfig({
   site: 'https://sanblastourspanama.com',
+
+  // El procesador de Markdown de serie de Astro 7 (Sätteri), con un solo
+  // añadido: separa la entradilla de los posts y guías que venden un tour, para
+  // que la tarjeta de reserva vaya justo debajo de la respuesta. Ver
+  // src/lib/entradilla.mjs. ⚠️ `@astrojs/markdown-satteri` va fijado a la
+  // MISMA versión que fija Astro: con otra, npm instala dos copias.
+  markdown: {
+    processor: satteri({ hastPlugins: [entradillaArticulo] }),
+  },
 
   // Sin esto el sitemap emitia `/blog/` mientras cada pagina declara `/blog`
   // en su canonical: dos direcciones distintas para la misma pagina, y la

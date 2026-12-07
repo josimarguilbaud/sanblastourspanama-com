@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Moucherons (Chitras), Méduses et Autres Désagréments à San Blas"
+tour: day_tour_basico
 excerpt: "Les petites choses qui peuvent gâcher une journée à San Blas : les chitras qui piquent au crépuscule, une piqûre occasionnelle dans l'eau, les oursins sous les pieds et le soleil. Ce qu'ils sont, quand ils sont pires et que faire pour chacun."
 heroImage: "/img/atardecer-palmeras-san-blas.webp"
 publishedAt: 2026-10-13

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-28
 title: "Day Tour or Overnight Stay in San Blas? How to Choose"
+tour: overnight_stay
 excerpt: "A day tour shows you the islands in about fourteen hours; a stay lets you be there after the day boats leave. What really changes, what it costs you in comfort and time, and who each one suits."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-07-08

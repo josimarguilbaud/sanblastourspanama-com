@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-09-02
 title: "Mit dem Segelboot von Cartagena nach San Blas"
+tour: overnight_stay
 heroImage: "/img/catamaran-atardecer-san-blas.webp"
 relatedGuideSlugs: ["how-to-get-to-san-blas", "flights-to-san-blas"]
 relatedIslandSlugs: ["cayos-holandeses"]

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Über San Blas: Der Komplette Guide zu Guna Yala, Panama"
+tour: day_tour_basico
 heroImage: "/img/palmera-inclinada-playa-san-blas.webp"
 relatedGuideSlugs: ["history-of-san-blas", "guna-culture", "how-to-get-to-san-blas"]
 relatedIslandSlugs: ["chichime", "el-porvenir"]

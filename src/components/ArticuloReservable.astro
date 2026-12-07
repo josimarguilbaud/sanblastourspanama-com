@@ -1,0 +1,51 @@
+---
+/**
+ * El cuerpo de un post o una guía, con la tarjeta de reserva tras la
+ * entradilla cuando el frontmatter declara `tour` (07/12/2026).
+ *
+ * Sin `tour`, pinta el cuerpo exactamente como antes. Con `tour`:
+ *
+ *   entradilla (la respuesta en negrita)  →  tarjeta  →  resto del cuerpo
+ *
+ * La entradilla la separa del cuerpo el plugin `src/lib/entradilla.mjs` y llega
+ * como HTML en `remarkPluginFrontmatter.entradilla`. Si el artículo no empieza
+ * por un párrafo, no hay entradilla y la tarjeta va antes del cuerpo.
+ *
+ * El `<slot />` va al final del cuerpo, dentro de la prosa: ahí es donde las
+ * guías ponen su enlace a la web hermana.
+ *
+ * El widget del final y la barra del móvil los pinta `ReservaFinalArticulo`,
+ * fuera del `<article>`, porque el widget es una sección a todo lo ancho.
+ */
+import { render, type CollectionEntry } from 'astro:content';
+import ReservaTarjetaArticulo from './ReservaTarjetaArticulo.astro';
+import { reservaArticulo } from '../lib/reserva-articulo';
+import type { Locale } from '../i18n/ui';
+
+interface Props {
+  entry: CollectionEntry<'posts'> | CollectionEntry<'guides'>;
+  lang: Locale;
+}
+
+const { entry, lang } = Astro.props;
+const { Content, remarkPluginFrontmatter } = await render(entry);
+const reserva = entry.data.tour ? reservaArticulo(entry.data.tour, lang) : null;
+const entradilla: string | undefined = reserva ? remarkPluginFrontmatter?.entradilla : undefined;
+const prosa = 'prose prose-headings:font-heading prose-headings:text-deep prose-a:text-teal mt-8 max-w-none';
+---
+
+{reserva ? (
+  <>
+    {entradilla && <div class={prosa} set:html={entradilla} />}
+    <ReservaTarjetaArticulo reserva={reserva} lang={lang} />
+    <div class={prosa}>
+      <Content />
+      <slot />
+    </div>
+  </>
+) : (
+  <div class={prosa}>
+    <Content />
+    <slot />
+  </div>
+)}

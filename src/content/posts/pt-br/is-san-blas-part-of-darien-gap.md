@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas faz parte do Tampão do Darién? Onde Guna Yala fica de verdade no mapa"
+tour: day_tour_basico
 excerpt: "Não. As ilhas de San Blas ficam na costa caribenha do Panamá, a cerca de 200 km de Yaviza, onde a estrada termina e começa o Tampão do Darién. Veja como as duas regiões se relacionam e qual é a única área de fronteira que pede cuidado."
 heroImage: "/img/palmera-inclinada-playa-san-blas.webp"
 publishedAt: 2026-04-21

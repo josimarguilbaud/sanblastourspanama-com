@@ -6,7 +6,7 @@ gallery:
   - "/img/turistas-piscina-natural-san-blas.webp"
 bestFor: ["snorkeling", "day-trip", "photography", "families"]
 isInhabited: true
-relatedTourKeys: ["day_tour_basico"]
+relatedTourKeys: []
 seoTitle: "Chichime Island, San Blas: Walk Between Two Cays"
 seoDescription: "Chichime is two palm-covered cays split by a channel you can wade at low tide, with a Guna village and a shallow reef for first-time snorkelers."
 ---
@@ -27,7 +27,7 @@ The reef starts just off the shore and stays shallow, which is what a first-time
 
 ## Getting to Chichime
 
-Chichime sits toward the western edge of the archipelago and is reached like every other island here: pickup in Panama City between 5:00 and 5:45 AM, roughly two and a half hours by 4x4 to the Carti embarkation point, then a speedboat out. Most Classic day-tour itineraries from Carti include a Chichime stop, usually paired with a second nearby cay so you can compare two very different islands in one day.
+Chichime sits toward the western edge of the archipelago and is reached like every other island here: pickup in Panama City between 5:00 and 5:45 AM, roughly two and a half hours by 4x4 to the Carti embarkation point, then a speedboat out. None of the three day tours booked on this site stops here, though: Chichime is visited on its own dedicated day tour, sold by our sister site and linked at the end of this page.
 
 ## Good to know
 
@@ -47,7 +47,7 @@ It is one of the gentlest places in San Blas to start. The reef sits close to sh
 Not to the island itself, but every visitor to Guna Yala pays a comarca entry tax — $22 for foreigners and $7 for residents with a valid passport or residency card — separately from the tour price, in cash or by card to our driver. It goes directly to the Guna community. If you pay in cash, bring it with you, because there are no ATMs in the comarca.
 
 ### Can I sleep on Chichime?
-Overnight stays in San Blas are booked by cabin type rather than by a named island, and the island is confirmed closer to your date based on availability, so Chichime cannot be promised by name. Chichime appears instead as a stop on the day-tour and multi-day itineraries that depart from Carti.
+Overnight stays in San Blas are booked by cabin type rather than by a named island, and the island is confirmed closer to your date based on availability, so Chichime cannot be promised by name. To spend a day on Chichime, the way in is the dedicated Chichime day tour from Carti, linked below; it is not a stop on our Classic, VIP or Isla Diablo routes.
 
 ### What should I bring for a day on Chichime?
 Biodegradable sunscreen, a hat and sunglasses, a towel, a dry bag, your original passport or ID — a photocopy is not accepted at the comarca checkpoint — and cash for the entry tax unless you will pay it by card to our driver. There is no shop on the cay and no drinking water for visitors, so whatever you need has to arrive with you on the boat.

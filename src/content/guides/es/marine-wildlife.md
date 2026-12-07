@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-09-02
 title: "Vida Marina y Fauna de San Blas"
+tour: day_tour_vip
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 relatedGuideSlugs: ["snorkeling-diving", "eco-tourism"]
 relatedIslandSlugs: ["cayos-holandeses", "perro-chico"]

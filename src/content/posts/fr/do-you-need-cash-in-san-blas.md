@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Faut-il des Espèces à San Blas ? L'Argent pour l'Excursion, le Séjour et la Voile"
+tour: day_tour_basico
 excerpt: "Aucun distributeur à Guna Yala, aucun terminal de carte sur les îles. Ce que vous payez en espèces lors d'une excursion d'une journée, d'un séjour sur une île ou d'un voyage en voilier, et où retirer."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-29

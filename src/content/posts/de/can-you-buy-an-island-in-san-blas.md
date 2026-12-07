@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Kann man in San Blas eine Insel kaufen? Was das Guna-Recht sagt"
+tour: day_tour_basico
 excerpt: "Niemand von außen kann in San Blas eine Insel kaufen, besitzen oder dauerhaft pachten. Wem die Inseln gehören, welche Gesetze das festlegen und was die Anzeigen „Insel zu verkaufen“ wirklich anbieten."
 heroImage: "/img/banco-arena-san-blas.webp"
 publishedAt: 2026-10-13

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Do You Need Cash in San Blas? Money for Day Trips, Stays and Sailing"
+tour: day_tour_basico
 excerpt: "There are no ATMs anywhere in Guna Yala and no card terminals on the islands. What you pay in cash on a day trip, an island stay or a sailing trip, and where to get it."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-29

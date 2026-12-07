@@ -7,13 +7,14 @@
  * /tours/classic-day-tour, el botón de reservar quedaba a 4.351 px, unas cinco
  * pantallas, y arriba no había ni una prueba de que otros ya habían ido.
  *
- * Esto pone, solo por debajo de `lg`, la nota (4,9 sobre las valoraciones de
- * Google y TripAdvisor, la misma que declara el schema; +5.500 viajeros, cifra
- * del dueño) y un botón que baja hasta `#reservar`, el formulario de verdad.
- * El artículo no se mueve: esta web vive del texto que posiciona.
+ * Esto pone, solo por debajo de `lg`, un botón que baja hasta `#reservar`, el
+ * formulario de verdad. El artículo no se mueve: esta web vive del texto que
+ * posiciona.
  *
- * Una sola estrella con la cifra, no cinco: de cada reseña suelta no consta la
- * puntuación (ver Reviews.astro), y cinco estrellas aquí lo sugerirían.
+ * Hasta el 07/12/2026 llevaba encima «★ 4,9 · +5.500 viajeros». Salía del
+ * perfil de Google, eliminado el 27/11/2026: una cifra que ya no se puede
+ * comprobar no se enseña. La prueba de que otros ya fueron son ahora las
+ * reseñas con nombre junto al formulario (ver `ResenasTour.astro`).
  */
 import { useTranslations } from '../i18n/ui';
 
@@ -27,12 +28,9 @@ const { lang, precio } = Astro.props;
 const t = useTranslations(lang);
 ---
 <div class="mt-5 lg:hidden">
-  <p class="text-sm font-semibold text-deep">
-    <span class="text-amber" aria-hidden="true">★</span> {t('reservar.prueba')}
-  </p>
   <a
     href="#reservar"
-    class="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-coral px-5 py-3.5 text-base font-semibold text-white no-underline shadow-lg shadow-coral/25 hover:bg-coraldark"
+    class="flex w-full items-center justify-center gap-2 rounded-xl bg-coral px-5 py-3.5 text-base font-semibold text-white no-underline shadow-lg shadow-coral/25 hover:bg-coraldark"
     data-gtm="pana_reservar_arriba"
   >
     {t('reservar.saltar')}

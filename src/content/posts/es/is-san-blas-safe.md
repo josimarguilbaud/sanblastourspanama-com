@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "¿Es Seguro San Blas? Una Respuesta Honesta sobre Mar, Salud y Delincuencia"
+tour: day_tour_basico
 excerpt: "Los delitos contra visitantes son raros en Guna Yala. Los riesgos reales son el sol, el mar y la distancia a un hospital. Qué significa cada uno y cómo manejarlo."
 heroImage: "/img/palmera-inclinada-playa-san-blas.webp"
 publishedAt: 2026-07-04

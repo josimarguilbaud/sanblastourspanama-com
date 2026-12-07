@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Chitras, Medusas y Otras Molestias en San Blas"
+tour: day_tour_basico
 excerpt: "Las pequeñas cosas que pueden estropear un día en San Blas: las chitras que pican al atardecer, alguna picadura en el agua, los erizos bajo los pies y el sol. Qué son, cuándo molestan más y qué hacer con cada una."
 heroImage: "/img/atardecer-palmeras-san-blas.webp"
 publishedAt: 2026-10-13

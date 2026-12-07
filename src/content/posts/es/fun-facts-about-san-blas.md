@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "15 datos curiosos y sorprendentes sobre San Blas"
+tour: day_tour_basico
 excerpt: "Una revolución por una blusa, una veda de langosta más antigua que la de Panamá, una isla que su gente tuvo que dejar y un rodaje de La Casa de Papel: 15 datos sobre San Blas, cada uno con su fuente."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-04-13

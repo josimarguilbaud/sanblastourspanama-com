@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas vs Bocas del Toro: Wie Sich Panamas Zwei Karibik-Archipele Wirklich Unterscheiden"
+tour: day_tour_basico
 excerpt: "Das eine ist ein selbstverwaltetes Guna-Gebiet ohne Ortschaften, das andere eine Inselprovinz mit Flughafen, Surf und Bars. Anreise, Unterkunft, Kultur, Kosten und Zeitbedarf ehrlich verglichen."
 heroImage: "/img/islote-cayuco-san-blas.webp"
 publishedAt: 2026-04-17

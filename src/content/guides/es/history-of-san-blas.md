@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Historia de San Blas: la Revolución Dule de 1925 y la Autonomía de Guna Yala"
+tour: day_tour_vip
 heroImage: "/img/mujer-guna-cabana-tradicional.webp"
 relatedGuideSlugs: ["guna-culture", "about-san-blas"]
 relatedIslandSlugs: ["el-porvenir"]

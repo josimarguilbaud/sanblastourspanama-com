@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "5 Coisas que Ninguém Te Conta Antes de Visitar San Blas"
+tour: day_tour_basico
 excerpt: "As listas de bagagem falam de protetor solar e roupa de banho. Quase nunca explicam que você entra num território autogovernado, que verá só uma pequena parte dele e por que tudo é rústico de propósito."
 heroImage: "/img/islote-cayuco-san-blas.webp"
 publishedAt: 2026-06-30

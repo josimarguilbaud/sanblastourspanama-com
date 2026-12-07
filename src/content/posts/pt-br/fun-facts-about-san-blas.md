@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "15 fatos curiosos e surpreendentes sobre San Blas"
+tour: day_tour_basico
 excerpt: "Uma revolução por causa de uma blusa, um defeso da lagosta mais antigo que o do Panamá, uma ilha que seus moradores tiveram de deixar e uma gravação de La Casa de Papel — 15 fatos sobre San Blas, cada um com sua fonte."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-04-13

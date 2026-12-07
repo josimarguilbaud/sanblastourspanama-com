@@ -6,7 +6,7 @@ gallery:
   - "/img/turistas-piscina-natural-san-blas.webp"
 bestFor: ["snorkel", "pasadia", "fotografia", "familias"]
 isInhabited: true
-relatedTourKeys: ["day_tour_basico"]
+relatedTourKeys: []
 seoTitle: "Isla Chichime, San Blas: Cruza a Pie Entre 2 Cayos"
 seoDescription: "Chichime son dos cayos de palmeras separados por un canal que se cruza a pie en marea baja, con comunidad Guna y arrecife ideal para principiantes."
 ---
@@ -27,7 +27,7 @@ El arrecife empieza justo frente a la orilla y se mantiene poco profundo, que es
 
 ## Cómo llegar a Chichime
 
-Chichime está hacia el extremo occidental del archipiélago y se llega como a cualquier otra isla de aquí: recogida en Ciudad de Panamá entre las 5:00 y las 5:45 AM, unas dos horas y media en 4x4 hasta el punto de embarque de Cartí y después lancha rápida. La mayoría de los itinerarios del pasadía Clásico desde Cartí incluyen parada en Chichime, normalmente combinada con otro cayo cercano para comparar dos islas muy distintas el mismo día.
+Chichime está hacia el extremo occidental del archipiélago y se llega como a cualquier otra isla de aquí: recogida en Ciudad de Panamá entre las 5:00 y las 5:45 AM, unas dos horas y media en 4x4 hasta el punto de embarque de Cartí y después lancha rápida. Eso sí: ninguno de los tres tours de un día que se reservan en esta web para aquí. Chichime se visita en su propio tour de un día dedicado, que vende nuestra web hermana y que enlazamos al final de esta página.
 
 ## Bueno saberlo
 
@@ -47,7 +47,7 @@ Es uno de los lugares más amables de San Blas para empezar. El arrecife está c
 A la isla no, pero todo visitante de Guna Yala paga un impuesto de entrada a la comarca —22 dólares los extranjeros y 7 los residentes con pasaporte o carné vigente— aparte del precio del tour, en efectivo o con tarjeta a nuestro conductor. Va directo a la comunidad Guna. Si pagas en efectivo, llévalo contigo, porque en la comarca no hay cajeros.
 
 ### ¿Se puede dormir en Chichime?
-Las estadías en San Blas se reservan por tipo de cabaña, no por una isla con nombre, y la isla se confirma cerca de la fecha según disponibilidad, así que Chichime no se puede prometer por nombre. Chichime aparece en cambio como parada dentro de los itinerarios de pasadía y de varios días que salen de Cartí.
+Las estadías en San Blas se reservan por tipo de cabaña, no por una isla con nombre, y la isla se confirma cerca de la fecha según disponibilidad, así que Chichime no se puede prometer por nombre. Para pasar el día en Chichime, la vía es el tour dedicado a Chichime desde Cartí, enlazado más abajo; no es parada de nuestros tours Clásico, VIP ni Isla Diablo.
 
 ### ¿Qué llevar para un día en Chichime?
 Protector solar biodegradable, gorra y gafas de sol, toalla, bolsa seca, tu pasaporte o cédula original —una fotocopia no se acepta en el control de la comarca— y efectivo para el impuesto de entrada, salvo que lo pagues con tarjeta a nuestro conductor. En el cayo no hay tienda ni agua potable para visitantes, así que todo lo que necesites tiene que llegar contigo en la lancha.

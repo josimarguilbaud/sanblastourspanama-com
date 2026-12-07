@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas Health, Safety & Vaccination Info"
+tour: day_tour_basico
 heroImage: "/img/almuerzo-tipico-isla-san-blas.webp"
 relatedGuideSlugs: ["what-to-pack", "best-time-to-visit"]
 relatedIslandSlugs: []

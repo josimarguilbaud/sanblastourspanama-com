@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Histoire de San Blas : la Révolution dule de 1925 et l'Autonomie"
+tour: day_tour_vip
 heroImage: "/img/mujer-guna-cabana-tradicional.webp"
 relatedGuideSlugs: ["guna-culture", "about-san-blas"]
 relatedIslandSlugs: ["el-porvenir"]

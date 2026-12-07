@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Wie Viele Inseln Hat San Blas Wirklich?"
+tour: day_tour_basico
 excerpt: "365 ist die Zahl, die alle wiederholen, der Guna-Generalkongress spricht von über 400 Inseln und Eilanden, und rund 50 sind bewohnt. Was jede Zahl zählt und wie viele Sie wirklich sehen werden."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-01

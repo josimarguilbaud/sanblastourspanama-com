@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Are the San Blas Islands Sinking? Sea-Level Rise in Guna Yala, Explained"
+tour: day_tour_vip
 excerpt: "The islands are low, the sea is rising and one Guna community has already moved to the mainland. What the measurements say, why coral islands are so exposed, what it means for a trip and what visitors can do."
 heroImage: "/img/muelle-isla-san-blas.webp"
 publishedAt: 2026-10-13
@@ -57,7 +58,7 @@ These decisions are taken by the communities and their congresses, not by outsid
 
 ## Will the islands on a tour disappear?
 
-Not on any timeline that affects a trip you are planning. The uninhabited cays visited on tours, such as [Chichime](/islands/chichime) or the sandbars around the Piscina Natural, are low too, and they will change over decades. But no one has published island-by-island predictions we could responsibly repeat, and you should be wary of anyone who sells San Blas as a "see it before it disappears" destination. The honest picture is slower and more serious: whole communities adapting, at great cost, over the coming generations.
+Not on any timeline that affects a trip you are planning. The uninhabited cays visited on tours, such as [Perro Chico](/islands/perro-chico) or the sandbars around the Piscina Natural, are low too, and they will change over decades. But no one has published island-by-island predictions we could responsibly repeat, and you should be wary of anyone who sells San Blas as a "see it before it disappears" destination. The honest picture is slower and more serious: whole communities adapting, at great cost, over the coming generations.
 
 If you want the bigger picture of how many islands there are and how many are inhabited, start with [how many islands San Blas really has](/blog/how-many-islands-does-san-blas-have).
 

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Os Melhores Lugares para Fotografar San Blas, por Tema e por Luz"
+tour: day_tour_isla_diablo
 excerpt: "Chichime para as palmeiras, a Piscina Natural para o horizonte, os cayos mais afastados para a transparência, Perro Chico debaixo d'água e uma noite na ilha para a hora dourada e as estrelas. Onde fotografar San Blas, e quando a luz permite."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-05-27
@@ -14,9 +15,9 @@ seoDescription: "Onde fotografar San Blas: Chichime, a Piscina Natural, Cayos Ho
 
 | Lugar | Melhor tema | Melhor luz | Cuidado com | Como chegar |
 |---|---|---|---|---|
-| Chichime | Palmeiras inclinadas, o canal entre dois cayos | Maré baixa, sol cedo ou no fim do dia | Moradores no enquadramento; pergunte antes | A maioria dos roteiros Classic e VIP |
+| Chichime | Palmeiras inclinadas, o canal entre dois cayos | Maré baixa, sol cedo ou no fim do dia | Moradores no enquadramento; pergunte antes | Passeio de um dia dedicado a Chichime (site parceiro) |
 | Piscina Natural | Horizonte rente à água, estrelas-do-mar | Sol alto para a cor da água | Reflexos; nenhuma sombra | Classic, VIP e estadias |
-| Cayos Limones | Vários cayos pequenos num só quadro, águas rasas claras | Meio da manhã | Paradas curtas, câmera pronta já no barco | Passeio VIP; dia 2 das estadias |
+| Cayos Limones | Vários cayos pequenos num só quadro, águas rasas claras | Meio da manhã | Paradas curtas, câmera pronta já no barco | Dia 2 das estadias |
 | Cayos Holandeses | Recife, lagoa, horizontes vazios | Qualquer hora; o que conta é a transparência | Travessia mais longa em mar aberto para o equipamento | Passeio próprio, com saída cedo |
 | Isla Pelícano | Água clara, uma ilha com poucos barcos | Do fim da manhã em diante | Só em roteiro privado | Passeio Super VIP privativo |
 | Perro Chico | O naufrágio, debaixo d'água | De manhã, antes de os barcos chegarem | Movimento a partir do meio da manhã | Passeio VIP; dia 2 das estadias |

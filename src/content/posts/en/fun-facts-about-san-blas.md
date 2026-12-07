@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "15 Fun and Surprising Facts About San Blas"
+tour: day_tour_basico
 excerpt: "A revolution over a blouse, a lobster closed season older than Panama's, an island its people had to leave and a Money Heist shoot — 15 facts about San Blas, each one with its source."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-04-13

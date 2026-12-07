@@ -1,7 +1,9 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import BookingCta from '../../../components/BookingCta.astro';
+import ArticuloReservable from '../../../components/ArticuloReservable.astro';
+import ReservaFinalArticulo from '../../../components/ReservaFinalArticulo.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import { localesForSlug } from '../../../i18n/content';
 import { useTranslations } from '../../../i18n/ui';
@@ -20,7 +22,6 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
 const { title, excerpt, heroImage, publishedAt, updatedAt, seoTitle, seoDescription } = entry.data;
 const slug = entry.id.replace(/^fr\//, '');
 const t = useTranslations('fr');
@@ -76,14 +77,20 @@ const faqLd = faqJsonLd(entry.body ?? '');
     </p>
     <h1 class="mt-2 font-display text-4xl font-semibold text-deep sm:text-5xl">{title}</h1>
 
-    <div class="prose prose-headings:font-heading prose-headings:text-deep prose-a:text-teal mt-8 max-w-none">
-      <Content />
-    </div>
+    <ArticuloReservable entry={entry} lang="fr">
+      3685
+    </ArticuloReservable>
 
-    <div class="mt-12 rounded-3xl bg-deep p-8 text-center">
-      <p class="font-heading text-xl font-bold text-white">Prêt à le voir par vous-même ?</p>
-      <p class="mt-2 text-sand/70">Écrivez-nous sur WhatsApp — une vraie personne vous aide à planifier.</p>
-      <BookingCta label={t('cta.book')} class="mt-5 !bg-lime !shadow-lime/30 hover:!bg-limedark" />
-    </div>
+    {/* Sin tour que vender, la caja de WhatsApp de siempre. Con tour, el
+        widget de reserva va tras el artículo (ReservaFinalArticulo). */}
+    {!entry.data.tour && (
+      <div class="mt-12 rounded-3xl bg-deep p-8 text-center">
+        <p class="font-heading text-xl font-bold text-white">Prêt à le voir par vous-même ?</p>
+        <p class="mt-2 text-sand/70">Écrivez-nous sur WhatsApp — une vraie personne vous aide à planifier.</p>
+        <BookingCta label={t('cta.book')} class="mt-5 !bg-lime !shadow-lime/30 hover:!bg-limedark" />
+      </div>
+    )}
   </article>
+
+  <ReservaFinalArticulo tour={entry.data.tour} lang="fr" />
 </Layout>

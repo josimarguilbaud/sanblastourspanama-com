@@ -8,13 +8,12 @@
 import Layout from '../../layouts/Layout.astro';
 import HomeGuia from '../../components/home/HomeGuia.astro';
 import { faqJsonLd } from '../../components/home/datos';
-import { AGGREGATE, reviewsJsonLd } from '../../lib/reviews';
+import { reviewsJsonLd } from '../../lib/reviews';
 
 /* Las reseñas que esta portada muestra, para declararlas dentro del negocio.
- * El agregado va con ellas y NUNCA sin ellas: un aggregateRating sin reseñas
- * a la vista es incumplimiento directo. */
+ * Sin `aggregateRating` desde el 07/12/2026: salía del perfil de Google, que
+ * se eliminó el 27/11, y ya no hay de dónde comprobarlo. */
 const resenasHome = reviewsJsonLd('es', 'https://sanblastourspanama.com').slice(0, 6);
-const agregadoHome = { '@type': 'AggregateRating', ...AGGREGATE };
 ---
 
 <Layout
@@ -23,7 +22,6 @@ const agregadoHome = { '@type': 'AggregateRating', ...AGGREGATE };
   path="/"
   jsonld={faqJsonLd('es')}
   reviews={resenasHome}
-  aggregateRating={agregadoHome}
 >
   <HomeGuia lang="es" />
 </Layout>

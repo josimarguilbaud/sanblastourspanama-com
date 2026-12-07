@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Culture Guna : Ce qu'il Faut Savoir Avant de Venir"
+tour: day_tour_vip
 heroImage: "/img/mujeres-guna-molas-celebracion.webp"
 relatedGuideSlugs: ["history-of-san-blas", "about-san-blas", "eco-tourism"]
 relatedIslandSlugs: ["nugnudub", "el-porvenir"]

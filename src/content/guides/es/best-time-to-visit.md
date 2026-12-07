@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-28
 title: "Mejor Época para Visitar San Blas"
+tour: day_tour_basico
 heroImage: "/img/atardecer-mar-san-blas.webp"
 relatedGuideSlugs: ["what-to-pack", "how-to-get-to-san-blas"]
 relatedIslandSlugs: ["piscina-natural", "chichime"]

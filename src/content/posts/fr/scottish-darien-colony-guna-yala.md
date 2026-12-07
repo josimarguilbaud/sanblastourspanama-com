@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "La colonie écossaise du Darién : la colonie perdue de l'Écosse à Guna Yala"
+tour: day_tour_vip
 excerpt: "En 1698, l'Écosse a tenté d'implanter une colonie commerciale sur la côte guna. Elle a duré moins de deux ans, coûté des milliers de vies et poussé l'Écosse vers l'union avec l'Angleterre. Où elle se trouvait, la place des Guna et ce qu'il en reste."
 heroImage: "/img/veleros-atardecer-san-blas.webp"
 publishedAt: 2026-10-13

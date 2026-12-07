@@ -31,6 +31,8 @@ const guides = defineCollection({
     // Última revisión real (último commit). Las guías no tenían ninguna fecha.
     updatedAt: z.date().optional(),
     relatedIslandSlugs: z.array(z.string()).default([]),
+    // El tour que vende esta guía, igual que en `posts` (ver allí).
+    tour: z.string().optional(),
     seoTitle: z.string().optional(),
     seoDescription: z.string().optional(),
   }),
@@ -46,6 +48,13 @@ const posts = defineCollection({
     // Última revisión real del texto (fecha del último commit que lo tocó).
     updatedAt: z.date().optional(),
     draft: z.boolean().default(false),
+    // El tour que vende este artículo: el `tour_key` del motor de reservas
+    // (`day_tour_vip`, no el slug `vip-day-tour`). Con él la plantilla pinta la
+    // tarjeta de reserva tras la entradilla, el widget al final y la barra del
+    // móvil (ver `src/components/ArticuloReservable.astro`).
+    // `scripts/verificar-tour-articulos.mjs` rompe el build si la clave no es
+    // una que esta web cobre en línea, o si los idiomas no coinciden.
+    tour: z.string().optional(),
     seoTitle: z.string().optional(),
     seoDescription: z.string().optional(),
   }),

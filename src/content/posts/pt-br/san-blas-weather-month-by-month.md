@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Clima em San Blas mês a mês: chuva, mar e movimento"
+tour: day_tour_basico
 excerpt: "Uma tabela mês a mês de San Blas: quando a estação seca começa e termina de verdade, como é a chuva da estação verde sobre a água, quando os feriados do Panamá lotam os barcos e o que o calendário muda no seu prato."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-15

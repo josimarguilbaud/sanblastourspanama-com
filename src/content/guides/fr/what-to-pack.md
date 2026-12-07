@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Que Mettre dans sa Valise pour San Blas"
+tour: day_tour_basico
 heroImage: "/img/viajera-playa-arena-blanca.webp"
 relatedGuideSlugs: ["best-time-to-visit", "health-safety-vaccinations"]
 relatedIslandSlugs: []

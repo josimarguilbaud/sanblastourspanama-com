@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-09-02
 title: "Snorkel y Buceo en San Blas"
+tour: day_tour_vip
 heroImage: "/img/snorkel-aereo-arrecife-san-blas.webp"
 relatedGuideSlugs: ["marine-wildlife", "top-beaches"]
 relatedIslandSlugs: ["perro-chico", "cayos-holandeses", "piscina-natural"]

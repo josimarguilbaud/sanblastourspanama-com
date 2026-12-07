@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Was man in San Blas isst: die Esskultur der Guna erklärt"
+tour: overnight_stay
 excerpt: "Kochbananen von Feldern auf dem Festland, Fisch aus dem Fang des Morgens, Kokosnüsse aus Familienhainen und Reis von den Handelsbooten. Was die Guna essen, was auf welcher Art von Ausflug auf den Teller eines Besuchers kommt und welche Langustenregeln die Speisekarte verändern."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-04-09

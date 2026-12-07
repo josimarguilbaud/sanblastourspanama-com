@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Die Besten Fotospots in San Blas, nach Motiv und nach Licht"
+tour: day_tour_isla_diablo
 excerpt: "Chichime für Palmen, die Piscina Natural für Horizonte, die äußeren Cayos für Klarheit, Perro Chico unter Wasser und eine Nacht auf der Insel für goldene Stunde und Sterne. Wo Sie San Blas fotografieren und wann das Licht es zulässt."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-05-27
@@ -14,9 +15,9 @@ seoDescription: "Wo Sie San Blas fotografieren: Chichime, die Piscina Natural, C
 
 | Ort | Bestes Motiv | Bestes Licht | Achtung | So kommen Sie hin |
 |---|---|---|---|---|
-| Chichime | Schräge Palmen, der Kanal zwischen zwei Cayos | Ebbe, frühe oder späte Sonne | Bewohner im Bild; vorher fragen | Die meisten Classic- und VIP-Routen |
+| Chichime | Schräge Palmen, der Kanal zwischen zwei Cayos | Ebbe, frühe oder späte Sonne | Bewohner im Bild; vorher fragen | Eigene Chichime-Tagestour (Partnerseite) |
 | Piscina Natural | Horizont auf Wasserhöhe, Seesterne | Hohe Sonne für Farbe im Wasser | Spiegelungen; keinerlei Schatten | Classic, VIP und Übernachtungen |
-| Cayos Limones | Mehrere kleine Cayos in einem Bild, klares Flachwasser | Vormittag | Kurze Stopps, Kamera schon im Boot bereithalten | VIP-Tour; 2. Tag bei Übernachtungen |
+| Cayos Limones | Mehrere kleine Cayos in einem Bild, klares Flachwasser | Vormittag | Kurze Stopps, Kamera schon im Boot bereithalten | 2. Tag bei Übernachtungen |
 | Cayos Holandeses | Riff, Lagune, leere Horizonte | Jederzeit; es geht um die Klarheit | Längere Überfahrt im offenen Meer für die Ausrüstung | Eigene Tour mit frühem Start |
 | Isla Pelícano | Klares Wasser, eine Insel mit wenigen Booten | Ab dem späten Vormittag | Nur mit privater Route | Super VIP Privattour |
 | Perro Chico | Das Wrack, unter Wasser | Morgens, bevor sich die Boote sammeln | Andrang ab dem Vormittag | VIP-Tour; 2. Tag bei Übernachtungen |

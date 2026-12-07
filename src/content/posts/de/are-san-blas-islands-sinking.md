@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Versinken die Inseln von San Blas? Der Meeresspiegelanstieg in Guna Yala erklärt"
+tour: day_tour_vip
 excerpt: "Die Inseln sind niedrig, das Meer steigt, und eine Guna-Gemeinde ist bereits aufs Festland gezogen. Was die Messungen sagen, warum Koralleninseln so verwundbar sind, was das für eine Reise bedeutet und was Besucher tun können."
 heroImage: "/img/muelle-isla-san-blas.webp"
 publishedAt: 2026-10-13
@@ -57,7 +58,7 @@ Diese Entscheidungen treffen die Gemeinden und ihre Kongresse, nicht Außenstehe
 
 ## Verschwinden die Inseln, die man auf Touren besucht?
 
-Nicht in einem Zeitraum, der Ihre geplante Reise betrifft. Die unbewohnten Cayos der Touren, etwa [Chichime](/de/islands/chichime) oder die Sandbänke rund um die Piscina Natural, sind ebenfalls niedrig und werden sich über Jahrzehnte verändern. Doch niemand hat Vorhersagen Insel für Insel veröffentlicht, die wir verantwortungsvoll wiederholen könnten, und man sollte jedem misstrauen, der San Blas als Ziel verkauft, das man „sehen muss, bevor es verschwindet“. Das ehrliche Bild ist langsamer und ernster: ganze Gemeinden, die sich mit enormem Aufwand über die kommenden Generationen anpassen.
+Nicht in einem Zeitraum, der Ihre geplante Reise betrifft. Die unbewohnten Cayos der Touren, etwa [Perro Chico](/de/islands/perro-chico) oder die Sandbänke rund um die Piscina Natural, sind ebenfalls niedrig und werden sich über Jahrzehnte verändern. Doch niemand hat Vorhersagen Insel für Insel veröffentlicht, die wir verantwortungsvoll wiederholen könnten, und man sollte jedem misstrauen, der San Blas als Ziel verkauft, das man „sehen muss, bevor es verschwindet“. Das ehrliche Bild ist langsamer und ernster: ganze Gemeinden, die sich mit enormem Aufwand über die kommenden Generationen anpassen.
 
 Wer das große Bild sucht, wie viele Inseln es gibt und wie viele bewohnt sind, beginnt mit [wie viele Inseln San Blas wirklich hat](/de/blog/how-many-islands-does-san-blas-have).
 

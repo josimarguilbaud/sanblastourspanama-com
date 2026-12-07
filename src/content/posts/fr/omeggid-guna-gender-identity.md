@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Omeggid : Comment la Société Guna Reconnaît Celles Qui Vivent en Femmes"
+tour: day_tour_vip
 excerpt: "Omeggid est le mot guna désignant les personnes identifiées comme garçons à la naissance qui grandissent et vivent en femmes. Ce que signifie le mot, ce que disent l'anthropologie et les militantes guna de leur place dans la communauté, et quels mots employer en tant que visiteur."
 heroImage: "/img/aldea-guna-atardecer.webp"
 publishedAt: 2026-10-13

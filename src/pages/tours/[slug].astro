@@ -6,6 +6,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import EnlaceHermana from '../../components/EnlaceHermana.astro';
 import RelatedCards from '../../components/RelatedCards.astro';
 import WidgetReserva from '../../components/WidgetReserva.astro';
+import ResenasTour from '../../components/ResenasTour.astro';
 import ReservarArriba from '../../components/ReservarArriba.astro';
 import ReservaPrivada from '../../components/ReservaPrivada.astro';
 import BarraReservar from '../../components/BarraReservar.astro';
@@ -154,6 +155,7 @@ const faqLd = faqJsonLd(entry.body ?? '');
           nota={category === 'overnight' ? "Pick your dates and pay a deposit by card. You choose the cabin type inside the booking form." : "Pick your date, check availability and pay a deposit by card. Prefer to talk it through? WhatsApp is below."}
           compact
         />
+        <ResenasTour slug={slug} lang="en" />
       </aside>
     )}
   </div>

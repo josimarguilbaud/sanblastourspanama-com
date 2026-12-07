@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "La météo de San Blas mois par mois : pluie, mer et affluence"
+tour: day_tour_basico
 excerpt: "Un tableau mois par mois pour San Blas : quand la saison sèche commence et se termine vraiment, à quoi ressemble la pluie de la saison verte sur l'eau, quand les jours fériés panaméens remplissent les bateaux, et ce que le calendrier change dans votre assiette."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-15

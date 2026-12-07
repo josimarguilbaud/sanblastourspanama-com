@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Quantas Ilhas San Blas Realmente Tem?"
+tour: day_tour_basico
 excerpt: "365 é o número que todo mundo repete, o Congresso Geral Guna fala em mais de 400 ilhas e ilhotas e cerca de 50 são habitadas. O que cada número conta e quantas você vai ver de verdade."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-01

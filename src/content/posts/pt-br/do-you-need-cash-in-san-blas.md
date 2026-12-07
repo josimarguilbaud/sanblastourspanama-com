@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Precisa de Dinheiro em Espécie em San Blas? Para Passeios, Estadias e Veleiro"
+tour: day_tour_basico
 excerpt: "Não há caixas eletrônicos em nenhum ponto de Guna Yala nem maquininhas nas ilhas. O que se paga em espécie num passeio de um dia, numa estadia na ilha ou numa viagem de veleiro, e onde sacar."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-29

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Ce que l'on mange à San Blas : la culture culinaire guna expliquée"
+tour: overnight_stay
 excerpt: "Des plantains cultivés sur des parcelles du continent, le poisson pêché le matin, des noix de coco issues des cocoteraies familiales et du riz arrivé par les bateaux de commerce. Ce que mangent les Guna, ce qui arrive dans l'assiette du visiteur selon le type d'excursion, et les règles sur la langouste qui changent le menu."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-04-09

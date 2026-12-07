@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "15 unterhaltsame und überraschende Fakten über San Blas"
+tour: day_tour_basico
 excerpt: "Eine Revolution wegen einer Bluse, eine Langusten-Schonzeit, die älter ist als die Panamas, eine Insel, die ihre Bewohner verlassen mussten, und ein Dreh von Haus des Geldes — 15 Fakten über San Blas, jeder mit seiner Quelle."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-04-13

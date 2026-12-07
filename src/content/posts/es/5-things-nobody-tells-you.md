@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "5 Cosas Que Nadie Te Dice Antes de Visitar San Blas"
+tour: day_tour_basico
 excerpt: "Las listas de equipaje hablan de bloqueador y traje de baño. Casi nunca explican que entras a un territorio autogobernado, que verás una pequeña parte y por qué todo es rústico a propósito."
 heroImage: "/img/islote-cayuco-san-blas.webp"
 publishedAt: 2026-06-30

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Der Guna-Generalkongress: Wie Guna Yala Sich Tatsächlich Selbst Regiert"
+tour: day_tour_vip
 excerpt: "Zwei Generalkongresse, ein Sagla in jeder Gemeinschaft und ein eigenes Grundgesetz. Wer in Guna Yala was entscheidet, welche panamaischen Gesetze das anerkennen und was es für Sie als Besucher ändert."
 heroImage: "/img/calle-aldea-guna-yala.webp"
 publishedAt: 2026-05-11

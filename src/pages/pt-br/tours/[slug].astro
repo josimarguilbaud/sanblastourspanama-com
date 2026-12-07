@@ -5,6 +5,7 @@ import BookingCta from '../../../components/BookingCta.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import EnlaceHermana from '../../../components/EnlaceHermana.astro';
 import WidgetReserva from '../../../components/WidgetReserva.astro';
+import ResenasTour from '../../../components/ResenasTour.astro';
 import ReservarArriba from '../../../components/ReservarArriba.astro';
 import ReservaPrivada from '../../../components/ReservaPrivada.astro';
 import BarraReservar from '../../../components/BarraReservar.astro';
@@ -141,6 +142,7 @@ const faqLd = faqJsonLd(entry.body ?? '');
           nota={category === 'overnight' ? "Escolha as datas e pague o sinal com cartão. O tipo de cabana você escolhe dentro do formulário." : "Escolha a data, veja a disponibilidade e pague o sinal com cartão. Prefere conversar? O WhatsApp está logo abaixo."}
           compact
         />
+        <ResenasTour slug={slug} lang="pt-br" />
       </aside>
     )}
   </div>

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Where Does the Guna Yala Community Tax Actually Go?"
+tour: day_tour_vip
 excerpt: "The $22 you pay on the road into San Blas is not a national tourism fee. Who charges it, what the Guna General Congress uses it for, and why collecting it is part of Guna autonomy."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-23

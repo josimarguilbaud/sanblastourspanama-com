@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Écotourisme à San Blas : Ce que Votre Visite Change"
+tour: day_tour_vip
 heroImage: "/img/agua-esmeralda-palmeras-san-blas.webp"
 relatedGuideSlugs: ["guna-culture", "marine-wildlife"]
 relatedIslandSlugs: ["nugnudub"]

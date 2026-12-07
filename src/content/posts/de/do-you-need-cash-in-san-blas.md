@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Braucht Man Bargeld in San Blas? Geld für Tagestouren, Aufenthalte und Segeltörns"
+tour: day_tour_basico
 excerpt: "Nirgendwo in Guna Yala gibt es Geldautomaten, auf den Inseln keine Kartenterminals. Was Sie bei einer Tagestour, einem Inselaufenthalt oder einem Segeltörn bar bezahlen und wo Sie es abheben."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-29

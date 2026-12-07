@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Best San Blas Photography Spots, by Subject and by Light"
+tour: day_tour_isla_diablo
 excerpt: "Chichime for palms, the Piscina Natural for horizon shots, the outer cays for clarity, Perro Chico underwater, and an overnight for golden hour and stars. Where to shoot San Blas, and when the light allows it."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-05-27
@@ -14,9 +15,9 @@ seoDescription: "Where to photograph San Blas: Chichime, the Piscina Natural, Ca
 
 | Spot | Best subject | Best light | Watch out for | How to get there |
 |---|---|---|---|---|
-| Chichime | Leaning palms, the channel between two cays | Low tide, early or late sun | Residents in frame; ask first | Most Classic and VIP itineraries |
+| Chichime | Leaning palms, the channel between two cays | Low tide, early or late sun | Residents in frame; ask first | Dedicated Chichime day tour (sister site) |
 | Piscina Natural | Water-level horizon, starfish | High sun for colour in the water | Glare; no shade at all | Classic, VIP and overnight stays |
-| Cayos Limones | Several small cays in one frame, clear shallows | Mid-morning | Short stops, so be ready on the boat | VIP tour; Day 2 of overnight stays |
+| Cayos Limones | Several small cays in one frame, clear shallows | Mid-morning | Short stops, so be ready on the boat | Day 2 of overnight stays |
 | Cayos Holandeses | Reef, lagoon, empty horizons | Any time; clarity is the point | Longer open-water crossing for gear | Its own early-departure tour |
 | Isla Pelícano | Clear water, an island with few boats | Late morning onward | Private itinerary only | Super VIP private day tour |
 | Perro Chico | The wreck, underwater | Morning, before the boats gather | Crowds by mid-morning | VIP tour; Day 2 of overnight stays |

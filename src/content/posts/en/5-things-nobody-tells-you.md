@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "5 Things Nobody Tells You Before Visiting San Blas"
+tour: day_tour_basico
 excerpt: "Packing lists cover sunscreen and swimsuits. They rarely explain that you are entering a self-governed territory, that you will see a sliver of it, and why it is rustic on purpose."
 heroImage: "/img/islote-cayuco-san-blas.webp"
 publishedAt: 2026-06-30
