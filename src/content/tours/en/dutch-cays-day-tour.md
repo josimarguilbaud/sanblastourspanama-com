@@ -21,7 +21,7 @@ The crossing out to the Cayos Holandeses is the longest in the archipelago, and 
 - **No minimum to reach** — the boat goes with you, whether you are two or six.
 - **Nobody on board you didn't bring** — the guide's attention, the stops and the time in the water belong to your group.
 - **One price for the whole boat** — it does not change with ages, so there is no child rate to work out.
-- **Earlier pickup** — around 4:30 AM instead of the 5:00–5:45 AM standard, because the crossing is longer.
+- **Earlier pickup** — around 4:30 AM instead of the 5:00–5:45 AM standard, because the crossing is longer. Since the boat is yours alone, you can ask for a later pickup, such as 6 or 7 AM, in exchange for less time on the reef.
 
 ## The route
 
@@ -55,7 +55,7 @@ Up to six. The price is the same whether you are two or six, so a full boat is t
 
 ### Why is pickup so much earlier than the other tours?
 
-The boat crossing to the Cayos Holandeses is considerably longer than to the closer island groups, and the sea is calmer earlier in the day. Starting at around 4:30 AM is what makes it possible to get out there, spend real time in the water, and still be back the same evening.
+The boat crossing to the Cayos Holandeses is considerably longer than to the closer island groups, and the sea is calmer earlier in the day. Starting at around 4:30 AM is what makes it possible to get out there, spend real time in the water, and still be back the same evening. If you would rather sleep in, you can leave at 6 or 7 AM instead: the Guna border still closes at 6:00 PM, so the extra sleep comes out of your time in the water.
 
 ### Will the boat ride make me seasick?
 

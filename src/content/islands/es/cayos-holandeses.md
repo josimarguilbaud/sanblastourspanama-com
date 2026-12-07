@@ -20,7 +20,7 @@ Lo que protege este arrecife es exactamente lo que lo hace incómodo de alcanzar
 
 Por la distancia extra, Cayos Holandeses funciona con sus propias reglas, y conviene conocer las tres antes de comprometerte:
 
-- **Recogida hacia las 4:30 AM**, más temprano que el estándar de 5:00–5:45 AM de los demás pasadías, porque la travesía en lancha es más larga.
+- **Recogida hacia las 4:30 AM**, más temprano que el estándar de 5:00–5:45 AM de los demás pasadías, porque la travesía en lancha es más larga. En lancha privada puedes pedir otra hora, por ejemplo las 6 o las 7 AM, a cambio de menos tiempo en el agua.
 - **Solo en lancha privada.** No hay salida compartida: la [lancha se reserva entera](/es/tours/dutch-cays-day-tour) para tu grupo, a un solo precio sean dos o seis.
 - **Sin mínimo ni tarifa de niño que calcular**, justamente porque el precio es por lancha y no por asiento.
 
@@ -41,7 +41,7 @@ Sé honesto con tu prioridad. Si la calidad del arrecife es el motivo entero de 
 ## Preguntas frecuentes
 
 ### ¿Por qué el tour a Cayos Holandeses sale tan temprano?
-La recogida es hacia las 4:30 AM porque la travesía en lancha desde Cartí hasta Cayos Holandeses es bastante más larga que la de las islas cercanas al continente. Salir antes es lo que permite llegar al arrecife, pasar tiempo real en el agua y aun así volver a Ciudad de Panamá esa misma noche.
+La recogida es hacia las 4:30 AM porque la travesía en lancha desde Cartí hasta Cayos Holandeses es bastante más larga que la de las islas cercanas al continente. Salir antes es lo que permite llegar al arrecife, pasar tiempo real en el agua y aun así volver a Ciudad de Panamá esa misma noche. Como la lancha es solo para tu grupo, se puede salir a las 6 o a las 7 AM si lo piden: la frontera Guna cierra igual a las 6:00 PM, así que se gana sueño y se pierde tiempo en el arrecife.
 
 ### ¿Puedo ir a Cayos Holandeses en una lancha compartida?
 No. Por la distancia extra, Cayos Holandeses solo sale en lancha privada, reservada entera para tu grupo. No hay salida compartida que esperar ni mínimo que alcanzar. Si son de una a tres personas, el pasadía VIP es la opción compartida, con precio por persona.

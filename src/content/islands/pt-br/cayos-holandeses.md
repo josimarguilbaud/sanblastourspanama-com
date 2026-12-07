@@ -20,7 +20,7 @@ O que protege esse recife é exatamente o que o torna incômodo de alcançar. Me
 
 Por causa da distância extra, os Cayos Holandeses funcionam com regras próprias, e vale conhecer as três antes de fechar:
 
-- **Embarque por volta das 4h30**, mais cedo que o padrão de 5h00–5h45 de todos os outros passeios de um dia, porque a travessia de lancha é mais longa.
+- **Embarque por volta das 4h30**, mais cedo que o padrão de 5h00–5h45 de todos os outros passeios de um dia, porque a travessia de lancha é mais longa. Na lancha privativa dá para pedir outro horário, por exemplo 6h ou 7h, em troca de menos tempo na água.
 - **Só em lancha privativa.** Não há saída compartilhada: a [lancha é reservada inteira](/pt-br/tours/dutch-cays-day-tour) para o seu grupo, por um só preço, sejam dois ou seis.
 - **Sem mínimo nem tarifa infantil para calcular**, justamente porque o preço é por lancha e não por assento.
 
@@ -41,7 +41,7 @@ Seja honesto sobre a sua prioridade. Se a qualidade do recife é o motivo inteir
 ## Perguntas frequentes
 
 ### Por que o passeio aos Cayos Holandeses sai tão cedo?
-O embarque é por volta das 4h30 porque a travessia de lancha de Cartí até os Cayos Holandeses é bem mais longa do que até as ilhas próximas ao continente. Sair mais cedo é o que permite chegar ao recife, passar tempo de verdade na água e ainda assim voltar à Cidade do Panamá na mesma noite.
+O embarque é por volta das 4h30 porque a travessia de lancha de Cartí até os Cayos Holandeses é bem mais longa do que até as ilhas próximas ao continente. Sair mais cedo é o que permite chegar ao recife, passar tempo de verdade na água e ainda assim voltar à Cidade do Panamá na mesma noite. Como a lancha é só do seu grupo, dá para sair às 6h ou 7h se vocês pedirem: a fronteira guna fecha do mesmo jeito às 18h, então se ganha sono e se perde tempo no recife.
 
 ### Dá para ir aos Cayos Holandeses numa lancha compartilhada?
 Não. Pela distância extra, os Cayos Holandeses só saem em lancha privativa, reservada inteira para o seu grupo. Não há saída compartilhada para esperar nem mínimo para alcançar. Se vocês são de uma a três pessoas, o passeio VIP é a opção compartilhada, com preço por pessoa.

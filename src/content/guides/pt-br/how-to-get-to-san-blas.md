@@ -21,7 +21,7 @@ O tempo total de porta a porta de um passeio de um dia gira em torno de **14 hor
 
 ## A que horas você precisa estar pronto
 
-Esteja embaixo e pronto a partir das **5h00**. Se você reservou a rota dos Cayos Holandeses, isso se antecipa para cerca de **4h30**, porque o trecho de barco é bem mais longo. O comboio não consegue esperar um passageiro atrasado sem empurrar o dia de todos os outros, então perder a busca é perder o passeio mesmo.
+Esteja embaixo e pronto a partir das **5h00**. Se você reservou a rota dos Cayos Holandeses, isso se antecipa para cerca de **4h30**, porque o trecho de barco é bem mais longo; como essa lancha é privativa, dá para pedir outro horário, por exemplo 6h ou 7h. O comboio não consegue esperar um passageiro atrasado sem empurrar o dia de todos os outros, então perder a busca é perder o passeio mesmo.
 
 ## Zonas de busca
 
@@ -49,7 +49,7 @@ Cerca de 2h30 de 4x4 até o embarcadouro de Carti, mais a travessia de barco at�
 
 ### Que horas é a busca?
 
-Entre 5h00 e 5h45 nos passeios de um dia e nas pernoites padrão, e por volta das 4h30 na rota mais longa dos Cayos Holandeses. Fique pronto no começo da janela, não no fim.
+Entre 5h00 e 5h45 nos passeios de um dia e nas pernoites padrão, e por volta das 4h30 na rota mais longa dos Cayos Holandeses, que é feita em lancha privativa e pode sair às 6h ou 7h se você pedir. Fique pronto no começo da janela, não no fim.
 
 ### Preciso do passaporte para entrar em San Blas?
 

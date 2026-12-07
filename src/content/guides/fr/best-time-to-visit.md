@@ -29,7 +29,7 @@ Pour qui préfère avoir un cayo presque à soi plutôt qu'un ciel parfait, ces 
 - **Le trafic de bateaux sur les cayos les plus courus** — maximal en saison sèche, minimal au milieu de l'année.
 - **La pression sur les réservations** — les dates de saison sèche partent en premier, surtout les week-ends et les jours fériés.
 - **La température de l'eau et la verdure des îles** — pratiquement identiques toute l'année.
-- **Les horaires de départ** — identiques dans les deux saisons : prise en charge entre 5h00 et 5h45, et vers 4h30 pour la route plus longue des Cayos Holandeses.
+- **Les horaires de départ** — identiques dans les deux saisons : prise en charge entre 5h00 et 5h45, et vers 4h30 pour la route plus longue des Cayos Holandeses, qui est privée et peut partir plus tard si vous le demandez.
 
 ## Composer avec la météo plutôt que la craindre
 

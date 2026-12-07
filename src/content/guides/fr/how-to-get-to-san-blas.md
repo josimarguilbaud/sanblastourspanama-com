@@ -21,7 +21,7 @@ La durée totale de porte à porte d'une journée avoisine les **14 heures** : c
 
 ## À quelle heure faut-il être prêt
 
-Soyez en bas et prêt dès **5h00**. Si vous avez réservé la route des Cayos Holandeses, cela avance à environ **4h30**, car le segment en bateau est nettement plus long. Le convoi ne peut pas attendre un passager en retard sans décaler la journée de tous les autres : manquer la prise en charge revient donc réellement à manquer l'excursion.
+Soyez en bas et prêt dès **5h00**. Si vous avez réservé la route des Cayos Holandeses, cela avance à environ **4h30**, car le segment en bateau est nettement plus long ; ce bateau étant privé, vous pouvez demander un autre horaire, par exemple 6h ou 7h. Le convoi ne peut pas attendre un passager en retard sans décaler la journée de tous les autres : manquer la prise en charge revient donc réellement à manquer l'excursion.
 
 ## Zones de ramassage
 
@@ -49,7 +49,7 @@ Environ 2h30 en 4x4 jusqu'à l'embarcadère de Carti, plus la traversée en bate
 
 ### À quelle heure a lieu la prise en charge ?
 
-Entre 5h00 et 5h45 pour les excursions et les nuitées standard, et vers 4h30 pour la route plus longue des Cayos Holandeses. Soyez prêt dès le début de la fenêtre plutôt qu'à la fin.
+Entre 5h00 et 5h45 pour les excursions et les nuitées standard, et vers 4h30 pour la route plus longue des Cayos Holandeses, qui se fait en bateau privé et peut partir à 6h ou 7h si vous le demandez. Soyez prêt dès le début de la fenêtre plutôt qu'à la fin.
 
 ### Faut-il son passeport pour entrer à San Blas ?
 

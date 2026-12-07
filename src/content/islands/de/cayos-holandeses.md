@@ -20,7 +20,7 @@ Was dieses Riff schützt, ist genau das, was es unbequem erreichbar macht. Wenig
 
 Wegen der zusätzlichen Distanz folgen die Cayos Holandeses eigenen Regeln, und alle drei sollte man vorher kennen:
 
-- **Abholung gegen 4:30 Uhr**, früher als die 5:00–5:45 Uhr aller anderen Tagestouren, weil die Bootsüberfahrt länger dauert.
+- **Abholung gegen 4:30 Uhr**, früher als die 5:00–5:45 Uhr aller anderen Tagestouren, weil die Bootsüberfahrt länger dauert. Im Privatboot können Sie eine andere Zeit wünschen, etwa 6 oder 7 Uhr – dafür bleibt weniger Zeit im Wasser.
 - **Nur im Privatboot.** Eine geteilte Abfahrt gibt es nicht: Das [Boot wird als Ganzes gebucht](/de/tours/dutch-cays-day-tour), für Ihre Gruppe, zu einem Preis, ob Sie zu zweit oder zu sechst sind.
 - **Keine Mindestzahl und kein Kinderpreis auszurechnen**, gerade weil der Preis pro Boot gilt und nicht pro Sitzplatz.
 
@@ -41,7 +41,7 @@ Seien Sie ehrlich zu Ihrer Priorität. Wenn die Riffqualität der ganze Grund Ih
 ## Häufige Fragen
 
 ### Warum startet die Tour zu den Cayos Holandeses so früh?
-Die Abholung erfolgt gegen 4:30 Uhr, weil die Bootsüberfahrt von Cartí hinaus zu den Cayos Holandeses erheblich länger dauert als zu den Inseln nahe dem Festland. Nur der frühere Start macht es möglich, das Riff zu erreichen, wirklich Zeit im Wasser zu verbringen und trotzdem am selben Abend zurück in Panama-Stadt zu sein.
+Die Abholung erfolgt gegen 4:30 Uhr, weil die Bootsüberfahrt von Cartí hinaus zu den Cayos Holandeses erheblich länger dauert als zu den Inseln nahe dem Festland. Nur der frühere Start macht es möglich, das Riff zu erreichen, wirklich Zeit im Wasser zu verbringen und trotzdem am selben Abend zurück in Panama-Stadt zu sein. Weil das Boot nur Ihrer Gruppe gehört, kann es auf Wunsch auch um 6 oder 7 Uhr losgehen: Die Grenze der Guna schließt trotzdem um 18:00 Uhr, Sie gewinnen also Schlaf und verlieren Zeit am Riff.
 
 ### Kann ich in einem geteilten Boot zu den Cayos Holandeses fahren?
 Nein. Wegen der zusätzlichen Distanz fahren die Cayos Holandeses nur als Privatboot, als Ganzes für Ihre Gruppe gebucht. Es gibt keine geteilte Abfahrt, auf die man warten müsste, und keine Mindestzahl. Sind Sie zu dritt oder weniger, ist die VIP-Tagestour die geteilte Option, mit einem Preis pro Person.

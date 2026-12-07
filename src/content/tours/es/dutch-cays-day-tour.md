@@ -21,7 +21,7 @@ La travesía hasta los Cayos Holandeses es la más larga del archipiélago, y ga
 - **Sin mínimo que alcanzar** — la lancha sale con ustedes, sean dos o seis.
 - **Nadie a bordo que no hayas traído tú** — la atención del guía, las paradas y el tiempo en el agua son de tu grupo.
 - **Un solo precio por la lancha** — no cambia con las edades, así que no hay tarifa de niño que calcular.
-- **Recogida más temprana** — alrededor de las 4:30 AM en vez del estándar de 5:00–5:45 AM, porque la travesía es más larga.
+- **Recogida más temprana** — alrededor de las 4:30 AM en vez del estándar de 5:00–5:45 AM, porque la travesía es más larga. Como la lancha es solo para tu grupo, puedes pedir otra hora, por ejemplo las 6 o las 7 AM, a cambio de menos tiempo en el arrecife.
 
 ## La ruta
 
@@ -55,7 +55,7 @@ Hasta seis. El precio es el mismo sean dos o seis, así que la lancha llena es l
 
 ### ¿Por qué la recogida es tanto más temprana que en los otros tours?
 
-El cruce en lancha hasta los Cayos Holandeses es bastante más largo que hacia los grupos de islas cercanos, y el mar está más calmo temprano. Salir cerca de las 4:30 AM es lo que permite llegar hasta allá, pasar tiempo real en el agua y volver esa misma noche.
+El cruce en lancha hasta los Cayos Holandeses es bastante más largo que hacia los grupos de islas cercanos, y el mar está más calmo temprano. Salir cerca de las 4:30 AM es lo que permite llegar hasta allá, pasar tiempo real en el agua y volver esa misma noche. Si prefieren dormir más, pueden salir a las 6 o a las 7 AM: la frontera Guna cierra igual a las 6:00 PM, así que esa hora de sueño se descuenta del tiempo en el agua.
 
 ### ¿El trayecto en lancha me va a marear?
 

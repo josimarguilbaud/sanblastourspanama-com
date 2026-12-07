@@ -29,7 +29,7 @@ Wer lieber ein Cay fast für sich allein hat als einen makellosen Himmel, fährt
 - **Der Bootsverkehr an den beliebten Cays** — am stärksten in der Trockenzeit, am dünnsten zur Jahresmitte.
 - **Der Buchungsdruck** — Termine der Trockenzeit sind zuerst weg, vor allem Wochenenden und Feiertage.
 - **Wassertemperatur und Inselgrün** — praktisch unverändert das ganze Jahr.
-- **Die Abfahrtszeiten** — in beiden Saisons identisch: Abholung zwischen 5:00 und 5:45 Uhr, auf der längeren Route zu den Cayos Holandeses gegen 4:30 Uhr.
+- **Die Abfahrtszeiten** — in beiden Saisons identisch: Abholung zwischen 5:00 und 5:45 Uhr, auf der längeren Route zu den Cayos Holandeses gegen 4:30 Uhr – sie ist privat und kann auf Wunsch später starten.
 
 ## Mit dem Wetter planen statt es zu fürchten
 
