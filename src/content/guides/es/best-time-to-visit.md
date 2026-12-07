@@ -29,7 +29,7 @@ Para quien valora más tener un cayo casi para sí que un cielo perfecto, estos 
 - **El tráfico de lanchas en los cayos populares** — máximo en la seca, mínimo a mitad de año.
 - **La presión de reservas** — las fechas de temporada seca se agotan primero, sobre todo fines de semana y feriados.
 - **La temperatura del agua y el verde de las islas** — prácticamente iguales todo el año.
-- **Las horas de salida** — idénticas en ambas temporadas: la recogida va de 5:00 a 5:45 AM, y hacia las 4:30 AM en la ruta larga de Cayos Holandeses.
+- **Las horas de salida** — idénticas en ambas temporadas: la recogida va de 5:00 a 5:45 AM, y hacia las 4:30 AM en la ruta larga de Cayos Holandeses, que por ser privada puede salir más tarde si lo pides.
 
 ## Planificar con el clima en vez de temerlo
 

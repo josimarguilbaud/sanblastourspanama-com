@@ -21,7 +21,7 @@ El tiempo total puerta a puerta de un pasadía ronda las **14 horas**, y por eso
 
 ## A qué hora tienes que estar listo
 
-Baja y espera listo desde las **5:00 AM**. Si reservaste la ruta de Cayos Holandeses, se adelanta a alrededor de las **4:30 AM**, porque el tramo en lancha es bastante más largo. El convoy no puede esperar a un pasajero que se retrasa sin atrasar el día de todos los demás, así que perder la recogida es perder el tour de verdad.
+Baja y espera listo desde las **5:00 AM**. Si reservaste la ruta de Cayos Holandeses, se adelanta a alrededor de las **4:30 AM**, porque el tramo en lancha es bastante más largo; como esa lancha es privada, puedes pedir otra hora, por ejemplo las 6 o las 7 AM. El convoy no puede esperar a un pasajero que se retrasa sin atrasar el día de todos los demás, así que perder la recogida es perder el tour de verdad.
 
 ## Zonas de recogida
 
@@ -49,7 +49,7 @@ Unas 2.5 horas en 4x4 hasta el embarcadero de Cartí, más el cruce en lancha ha
 
 ### ¿A qué hora es la recogida?
 
-Entre las 5:00 y las 5:45 AM para los pasadías y las estadías estándar, y alrededor de las 4:30 AM para la ruta larga de Cayos Holandeses. Conviene estar listo desde el inicio de la ventana y no al final.
+Entre las 5:00 y las 5:45 AM para los pasadías y las estadías estándar, y alrededor de las 4:30 AM para la ruta larga de Cayos Holandeses, que por ser en lancha privada puede salir a las 6 o a las 7 AM si lo pides. Conviene estar listo desde el inicio de la ventana y no al final.
 
 ### ¿Necesito el pasaporte para entrar a San Blas?
 

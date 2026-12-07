@@ -21,7 +21,7 @@ Die Überfahrt zu den Cayos Holandeses ist die längste im Archipel, und sie kos
 - **Keine Mindestzahl** — das Boot fährt mit Ihnen, ob Sie zu zweit oder zu sechst sind.
 - **Niemand an Bord, den Sie nicht mitgebracht haben** — die Aufmerksamkeit des Guides, die Stopps und die Zeit im Wasser gehören Ihrer Gruppe.
 - **Ein Preis für das ganze Boot** — er ändert sich nicht mit dem Alter, es gibt also keinen Kinderpreis auszurechnen.
-- **Frühere Abholung** — gegen 4:30 Uhr statt der üblichen 5:00–5:45 Uhr, weil die Überfahrt länger dauert.
+- **Frühere Abholung** — gegen 4:30 Uhr statt der üblichen 5:00–5:45 Uhr, weil die Überfahrt länger dauert. Da das Boot nur Ihrer Gruppe gehört, können Sie eine spätere Abholung wünschen, etwa um 6 oder 7 Uhr – dafür bleibt weniger Zeit am Riff.
 
 ## Die Route
 
@@ -55,7 +55,7 @@ Bis zu sechs. Der Preis ist derselbe, ob Sie zu zweit oder zu sechst sind, ein v
 
 ### Warum ist die Abholung so viel früher als bei den anderen Touren?
 
-Die Bootsüberfahrt zu den Cayos Holandeses ist deutlich länger als zu den näheren Inselgruppen, und das Meer ist früh am Tag ruhiger. Der Start gegen 4:30 Uhr ist das, was es möglich macht, so weit hinauszufahren, wirklich Zeit im Wasser zu verbringen und am selben Abend zurück zu sein.
+Die Bootsüberfahrt zu den Cayos Holandeses ist deutlich länger als zu den näheren Inselgruppen, und das Meer ist früh am Tag ruhiger. Der Start gegen 4:30 Uhr ist das, was es möglich macht, so weit hinauszufahren, wirklich Zeit im Wasser zu verbringen und am selben Abend zurück zu sein. Wer lieber länger schläft, kann auch um 6 oder 7 Uhr losfahren: Die Grenze der Guna schließt trotzdem um 18:00 Uhr, also geht der zusätzliche Schlaf von der Zeit im Wasser ab.
 
 ### Wird mir auf der Bootsfahrt schlecht?
 

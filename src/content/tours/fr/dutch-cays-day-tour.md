@@ -21,7 +21,7 @@ La traversée jusqu'aux Cayos Holandeses est la plus longue de l'archipel, et el
 - **Aucun minimum à atteindre** — le bateau part avec vous, que vous soyez deux ou six.
 - **Personne à bord que vous n'ayez amené** — l'attention du guide, les arrêts et le temps dans l'eau appartiennent à votre groupe.
 - **Un seul prix pour le bateau entier** — il ne change pas selon l'âge, donc pas de tarif enfant à calculer.
-- **Prise en charge plus matinale** — vers 4h30 au lieu de la fourchette habituelle de 5h00–5h45, parce que la traversée est plus longue.
+- **Prise en charge plus matinale** — vers 4h30 au lieu de la fourchette habituelle de 5h00–5h45, parce que la traversée est plus longue. Comme le bateau est réservé à votre groupe, vous pouvez demander un autre horaire, par exemple 6h ou 7h, en échange de moins de temps sur le récif.
 
 ## L'itinéraire
 
@@ -55,7 +55,7 @@ Jusqu'à six. Le prix est le même que vous soyez deux ou six, un bateau plein e
 
 ### Pourquoi la prise en charge est-elle tellement plus tôt ?
 
-La traversée en bateau jusqu'aux Cayos Holandeses est nettement plus longue que vers les groupes d'îles proches, et la mer est plus calme en début de journée. Partir vers 4h30 est ce qui permet d'aller jusque-là, de passer un vrai temps dans l'eau et d'être rentré le soir même.
+La traversée en bateau jusqu'aux Cayos Holandeses est nettement plus longue que vers les groupes d'îles proches, et la mer est plus calme en début de journée. Partir vers 4h30 est ce qui permet d'aller jusque-là, de passer un vrai temps dans l'eau et d'être rentré le soir même. Si vous préférez dormir davantage, vous pouvez partir à 6h ou 7h : la frontière guna ferme quand même à 18h00, donc ce sommeil en plus se prend sur le temps dans l'eau.
 
 ### Vais-je avoir le mal de mer ?
 

@@ -20,7 +20,7 @@ Ce qui protège ce récif est exactement ce qui le rend malcommode à atteindre.
 
 En raison de la distance supplémentaire, les Cayos Holandeses suivent leurs propres règles, et les trois méritent d'être connues avant de s'engager :
 
-- **Prise en charge vers 4h30**, plus tôt que la fourchette 5h00–5h45 de toutes les autres journées, parce que la traversée en bateau est plus longue.
+- **Prise en charge vers 4h30**, plus tôt que la fourchette 5h00–5h45 de toutes les autres journées, parce que la traversée en bateau est plus longue. En bateau privé, vous pouvez demander un autre horaire, par exemple 6h ou 7h, en échange de moins de temps dans l'eau.
 - **Uniquement en bateau privé.** Il n'y a pas de départ partagé : le [bateau se réserve entier](/fr/tours/dutch-cays-day-tour) pour votre groupe, à un seul prix que vous soyez deux ou six.
 - **Ni minimum ni tarif enfant à calculer**, précisément parce que le prix est par bateau et non par place.
 
@@ -41,7 +41,7 @@ Soyez honnête sur votre priorité. Si la qualité du récif est la raison même
 ## Questions fréquentes
 
 ### Pourquoi l'excursion aux Cayos Holandeses part-elle si tôt ?
-La prise en charge a lieu vers 4h30 parce que la traversée en bateau depuis Cartí jusqu'aux Cayos Holandeses est bien plus longue que vers les îles proches du continent. C'est ce départ avancé qui permet d'atteindre le récif, de passer un vrai temps dans l'eau et d'être malgré tout rentré à Panama City le soir même.
+La prise en charge a lieu vers 4h30 parce que la traversée en bateau depuis Cartí jusqu'aux Cayos Holandeses est bien plus longue que vers les îles proches du continent. C'est ce départ avancé qui permet d'atteindre le récif, de passer un vrai temps dans l'eau et d'être malgré tout rentré à Panama City le soir même. Comme le bateau est réservé à votre groupe, vous pouvez partir à 6h ou 7h si vous le demandez : la frontière guna ferme quand même à 18h00, vous gagnez donc du sommeil et perdez du temps sur le récif.
 
 ### Peut-on aller aux Cayos Holandeses en bateau partagé ?
 Non. En raison de la distance, les Cayos Holandeses ne se font qu'en bateau privé, réservé entier pour votre groupe. Il n'y a pas de départ partagé à attendre ni de minimum à atteindre. Si vous êtes une à trois personnes, la journée VIP est l'option partagée, avec un prix par personne.

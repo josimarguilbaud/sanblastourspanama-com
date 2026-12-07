@@ -29,7 +29,7 @@ Para quem valoriza mais ter um cayo quase só para si do que um céu perfeito, e
 - **O movimento de barcos nos cayos populares** — máximo na seca, mínimo no meio do ano.
 - **A pressão sobre as reservas** — as datas da seca somem primeiro, sobretudo fins de semana e feriados.
 - **A temperatura da água e o verde das ilhas** — praticamente iguais o ano todo.
-- **Os horários de saída** — idênticos nas duas estações: a busca no hotel acontece entre 5h00 e 5h45, e por volta das 4h30 na rota mais longa dos Cayos Holandeses.
+- **Os horários de saída** — idênticos nas duas estações: a busca no hotel acontece entre 5h00 e 5h45, e por volta das 4h30 na rota mais longa dos Cayos Holandeses, que é privativa e pode sair mais tarde se você pedir.
 
 ## Planejar com o clima em vez de temê-lo
 

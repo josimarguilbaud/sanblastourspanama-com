@@ -20,7 +20,7 @@ What protects this reef is exactly what makes it awkward to reach. Fewer boats m
 
 Because of the extra distance, the Cayos Holandeses run on their own rules, and all three are worth knowing before you commit:
 
-- **Pickup around 4:30 AM**, earlier than the 5:00–5:45 AM standard for every other day tour, because the boat crossing is longer.
+- **Pickup around 4:30 AM**, earlier than the 5:00–5:45 AM standard for every other day tour, because the boat crossing is longer. On a private boat you can ask for another time, such as 6 or 7 AM, in exchange for less time in the water.
 - **Private boat only.** There is no shared departure: the [boat is booked whole](/tours/dutch-cays-day-tour) for your group, at one price whether you are two or six.
 - **No minimum and no child rate to work out**, precisely because the price is per boat rather than per seat.
 
@@ -41,7 +41,7 @@ Be honest about your priority. If reef quality is the whole reason you are going
 ## Frequently asked questions
 
 ### Why does the Cayos Holandeses tour leave so early?
-Pickup is around 4:30 AM because the boat crossing from Carti out to Cayos Holandeses is considerably longer than to the islands nearer the mainland. Starting earlier is what makes it possible to reach the reef, spend real time in the water, and still be back in Panama City the same night.
+Pickup is around 4:30 AM because the boat crossing from Carti out to Cayos Holandeses is considerably longer than to the islands nearer the mainland. Starting earlier is what makes it possible to reach the reef, spend real time in the water, and still be back in Panama City the same night. Because the boat is yours alone, you can leave at 6 or 7 AM if you ask: the Guna border still closes at 6:00 PM, so you gain sleep and lose time on the reef.
 
 ### Can I join a shared boat to Cayos Holandeses?
 No. Because of the extra distance, the Cayos Holandeses only sail as a private boat, booked whole for your group. There is no shared departure to wait for, and no minimum to reach. If you are one to three people, the VIP day tour is the shared option, with a per-person price.

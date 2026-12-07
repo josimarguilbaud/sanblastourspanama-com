@@ -21,7 +21,7 @@ Die Gesamtdauer einer Tagestour von Tür zu Tür liegt bei etwa **14 Stunden** �
 
 ## Wann Sie bereitstehen müssen
 
-Stehen Sie ab **5:00 Uhr** unten und fertig bereit. Für die Route zu den Cayos Holandeses verschiebt sich das nach vorn, auf etwa **4:30 Uhr**, weil die Bootsetappe deutlich länger ist. Der Konvoi kann nicht auf einen verspäteten Gast warten, ohne den Tag aller anderen nach hinten zu schieben — eine verpasste Abholung ist deshalb tatsächlich eine verpasste Tour.
+Stehen Sie ab **5:00 Uhr** unten und fertig bereit. Für die Route zu den Cayos Holandeses verschiebt sich das nach vorn, auf etwa **4:30 Uhr**, weil die Bootsetappe deutlich länger ist; da dieses Boot privat ist, können Sie auch eine andere Zeit wünschen, etwa 6 oder 7 Uhr. Der Konvoi kann nicht auf einen verspäteten Gast warten, ohne den Tag aller anderen nach hinten zu schieben — eine verpasste Abholung ist deshalb tatsächlich eine verpasste Tour.
 
 ## Abholzonen
 
@@ -49,7 +49,7 @@ Etwa 2,5 Stunden im 4x4 bis zum Anleger in Carti, dazu die Bootsüberfahrt zu de
 
 ### Wann ist die Abholung?
 
-Zwischen 5:00 und 5:45 Uhr bei Standard-Tagestouren und Übernachtungen, gegen 4:30 Uhr bei der längeren Route zu den Cayos Holandeses. Seien Sie zu Beginn des Zeitfensters bereit, nicht erst am Ende.
+Zwischen 5:00 und 5:45 Uhr bei Standard-Tagestouren und Übernachtungen, gegen 4:30 Uhr bei der längeren Route zu den Cayos Holandeses, die als Privatboot fährt und auf Wunsch auch um 6 oder 7 Uhr starten kann. Seien Sie zu Beginn des Zeitfensters bereit, nicht erst am Ende.
 
 ### Brauche ich meinen Reisepass für San Blas?
 

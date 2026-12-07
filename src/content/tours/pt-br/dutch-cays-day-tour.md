@@ -21,7 +21,7 @@ A travessia até os Cayos Holandeses é a mais longa do arquipélago, e gasta o 
 - **Sem mínimo a alcançar** — a lancha sai com vocês, sejam dois ou seis.
 - **Ninguém a bordo que você não tenha trazido** — a atenção do guia, as paradas e o tempo na água são do seu grupo.
 - **Um só preço pela lancha** — não muda com a idade, então não há tarifa infantil para calcular.
-- **Busca mais cedo** — por volta das 4h30 em vez do padrão de 5h00–5h45, porque a travessia é mais longa.
+- **Busca mais cedo** — por volta das 4h30 em vez do padrão de 5h00–5h45, porque a travessia é mais longa. Como a lancha é só do seu grupo, dá para pedir outro horário, por exemplo 6h ou 7h, em troca de menos tempo no recife.
 
 ## O roteiro
 
@@ -55,7 +55,7 @@ Até seis. O preço é o mesmo sejam dois ou seis, então a lancha cheia é o je
 
 ### Por que a busca é tão mais cedo que nos outros passeios?
 
-A travessia de barco até os Cayos Holandeses é bem mais longa do que até os grupos de ilhas próximos, e o mar está mais calmo no começo do dia. Sair por volta das 4h30 é o que permite chegar até lá, passar tempo de verdade na água e voltar na mesma noite.
+A travessia de barco até os Cayos Holandeses é bem mais longa do que até os grupos de ilhas próximos, e o mar está mais calmo no começo do dia. Sair por volta das 4h30 é o que permite chegar até lá, passar tempo de verdade na água e voltar na mesma noite. Se preferirem dormir mais, dá para sair às 6h ou 7h: a fronteira guna fecha do mesmo jeito às 18h, então o sono a mais sai do tempo na água.
 
 ### A travessia vai me deixar enjoado?
 
