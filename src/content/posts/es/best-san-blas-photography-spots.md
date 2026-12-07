@@ -18,7 +18,7 @@ seoDescription: "Dónde fotografiar San Blas: Chichime, la Piscina Natural, Cayo
 | Chichime | Palmeras inclinadas, el canal entre dos cayos | Marea baja, sol temprano o tardío | Residentes en el encuadre; pregunta antes | Tour de un día dedicado a Chichime (web hermana) |
 | Piscina Natural | Horizonte a ras de agua, estrellas de mar | Sol alto para el color del agua | Reflejos; no hay ninguna sombra | Clásico, VIP y estadías |
 | Cayos Limones | Varios cayos pequeños en un mismo encuadre, bajíos claros | Media mañana | Paradas cortas: ten la cámara lista en el bote | Día 2 de las estadías |
-| Cayos Holandeses | Arrecife, laguna, horizontes vacíos | Cualquier hora; lo que cuenta es la transparencia | Travesía larga en mar abierto para el equipo | Su propio tour, con salida temprana |
+| Cayos Holandeses | Arrecife, laguna, horizontes vacíos | Cualquier hora; lo que cuenta es la transparencia | Travesía larga en mar abierto para el equipo | Solo en lancha privada |
 | Isla Pelícano | Agua clara, una isla con pocos botes | De media mañana en adelante | Solo en itinerario privado | Tour Super VIP privado |
 | Perro Chico | El naufragio, bajo el agua | Mañana, antes de que se junten los botes | Gente a partir de media mañana | Tour VIP; día 2 de las estadías |
 | Cualquier isla con estadía | Amanecer, atardecer, la Vía Láctea | Alba, ocaso, noches sin luna | Electricidad limitada para cargar | Cualquier estadía en cabaña |
