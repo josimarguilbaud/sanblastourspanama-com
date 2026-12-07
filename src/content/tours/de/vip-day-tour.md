@@ -21,7 +21,7 @@ Nicht jeder Anbieter sagt das offen, wir schon: VIP ist eine **andere Route**, k
 - ✅ Alles aus der [Classic-Tagestour](/de/tours/classic-day-tour) — Transport, Naturpool, Mittagessen mit Getränk
 - ✅ **Geführtes Riff-Schnorcheln**, meist über dem Schiffswrack bei [Perro Chico](/de/islands/perro-chico)
 - ✅ Ein Stopp in einer **Guna-Gemeinde**, wo Molas von den Kunsthandwerkerinnen selbst gefertigt und verkauft werden
-- ✅ Insgesamt mehr Stopps als die Classic-Route
+- ✅ Die Route: Isla Hierva, das Wrack von Perro Chico, der Naturpool und eine Guna-Gemeinde
 - ✅ Schnorchelausrüstung inklusive (bringen Sie Ihre eigene Maske mit, wenn Ihnen die Passform wichtig ist)
 - ⛔ Guna-Yala-Gemeinschaftssteuer (separat, bar oder mit Karte beim Fahrer — der Betrag steht in unseren [häufigen Fragen](/de/faq))
 

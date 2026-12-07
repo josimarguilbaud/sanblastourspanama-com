@@ -21,7 +21,7 @@ Tous les prestataires ne le disent pas franchement ; nous, si : la VIP est un **
 - ✅ Tout ce que contient l'[excursion Classic](/fr/tours/classic-day-tour) — transport, Piscine Naturelle, déjeuner avec boisson
 - ✅ **Snorkeling guidé sur récif**, en général au-dessus de l'épave de [Perro Chico](/fr/islands/perro-chico)
 - ✅ Un arrêt dans une **communauté Guna**, où les molas sont fabriquées et vendues par les artisanes elles-mêmes
-- ✅ Davantage d'arrêts au total que l'itinéraire Classic
+- ✅ L'itinéraire : Isla Hierva, l'épave de Perro Chico, la Piscine Naturelle et une communauté Guna
 - ✅ Matériel de snorkeling inclus (apportez votre masque si la taille compte pour vous)
 - ⛔ Taxe communautaire de Guna Yala (payée séparément, en espèces ou par carte au chauffeur — montant dans nos [questions fréquentes](/fr/faq))
 

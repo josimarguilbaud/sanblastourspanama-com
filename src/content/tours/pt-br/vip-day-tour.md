@@ -21,7 +21,7 @@ Nem todo operador diz isso com clareza; nós dizemos: o VIP é um **roteiro dife
 - ✅ Tudo o que há no [passeio Classic](/pt-br/tours/classic-day-tour) — transporte, Piscina Natural, almoço com bebida
 - ✅ **Snorkel guiado no recife**, normalmente sobre o naufrágio de [Perro Chico](/pt-br/islands/perro-chico)
 - ✅ Uma parada em **comunidade Guna**, onde as molas são feitas e vendidas pelas próprias artesãs
-- ✅ Mais paradas no total do que o roteiro Classic
+- ✅ O roteiro: Isla Hierva, o naufrágio de Perro Chico, a Piscina Natural e uma comunidade Guna
 - ✅ Equipamento de snorkel incluído (leve sua máscara se faz questão do caimento)
 - ⛔ Taxa comunitária de Guna Yala (paga separadamente, em dinheiro ou com cartão ao motorista — o valor está nas nossas [perguntas frequentes](/pt-br/faq))
 

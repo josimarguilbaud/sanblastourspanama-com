@@ -23,7 +23,7 @@ Vendemos los dos formatos, así que esto no es un argumento a favor de uno. Los 
 | Comidas | Almuerzo con una bebida | Desayuno, almuerzo y cena |
 | Dónde duermes | Tu hotel en la ciudad | Una cabaña en la isla, elegida por tipo |
 | Electricidad y wifi | De vuelta en el hotel por la noche | Poca o ninguna electricidad, sin wifi |
-| Regreso a la ciudad | Entre las 6:00 y las 7:30 PM | Hacia la 1:00–1:30 PM del último día |
+| Regreso a la ciudad | Entre las 6:30 y las 7:30 PM | Hacia la 1:00–1:30 PM del último día |
 
 Los precios de cada excursión y de cada tipo de cabaña están en nuestra [página de precios](/es/prices); cambian, así que los mantenemos allí y no aquí.
 

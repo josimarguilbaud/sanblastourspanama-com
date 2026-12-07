@@ -6,7 +6,7 @@ gallery:
   - "/img/turistas-piscina-natural-san-blas.webp"
 bestFor: ["schnorcheln", "tagesausflug", "fotografie", "familien"]
 isInhabited: true
-relatedTourKeys: ["day_tour_basico", "day_tour_vip"]
+relatedTourKeys: ["day_tour_basico"]
 seoTitle: "Chichime, San Blas — Zwei Inseln, ein Wattkanal"
 seoDescription: "Chichime sind zwei palmenbewachsene Inselchen, getrennt durch einen bei Ebbe durchwatbaren Kanal, mit Guna-Fischerdorf und flachem Riff für Anfänger."
 ---
@@ -27,7 +27,7 @@ Das Riff beginnt direkt vor dem Ufer und bleibt flach — genau das, was jemand 
 
 ## Die Anreise nach Chichime
 
-Chichime liegt am westlichen Rand des Archipels und wird erreicht wie jede andere Insel hier: Abholung in Panama-Stadt zwischen 5:00 und 5:45 Uhr, rund zweieinhalb Stunden im 4x4 bis zum Einschiffungspunkt Cartí, dann per Schnellboot hinaus. Die meisten Klassik- und VIP-Tagestouren ab Cartí halten in Chichime, meist kombiniert mit einer zweiten nahen Insel, damit Sie am selben Tag zwei sehr unterschiedliche Inseln vergleichen können.
+Chichime liegt am westlichen Rand des Archipels und wird erreicht wie jede andere Insel hier: Abholung in Panama-Stadt zwischen 5:00 und 5:45 Uhr, rund zweieinhalb Stunden im 4x4 bis zum Einschiffungspunkt Cartí, dann per Schnellboot hinaus. Die meisten Klassik-Tagestouren ab Cartí halten in Chichime, meist kombiniert mit einer zweiten nahen Insel, damit Sie am selben Tag zwei sehr unterschiedliche Inseln vergleichen können.
 
 ## Gut zu wissen
 

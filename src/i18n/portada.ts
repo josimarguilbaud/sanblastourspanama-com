@@ -146,7 +146,7 @@ export const portada: Record<Locale, TextoPortada> = {
     },
     tours: {
       clasico: { nombre: 'Classic Day Tour', linea: 'Two islands and the Natural Pool, lunch on the beach.' },
-      vip: { nombre: 'VIP Day Tour', linea: 'Two islands, a guided reef snorkel and a Guna community.' },
+      vip: { nombre: 'VIP Day Tour', linea: 'Isla Hierva, the Perro Chico wreck snorkel, the Natural Pool and a Guna community.' },
       diablo: { nombre: 'Isla Diablo Tour', linea: 'Isla Diablo, Isla Hierva, the starfish pool and a Guna village.' },
     },
     confianza: {
@@ -161,7 +161,7 @@ export const portada: Record<Locale, TextoPortada> = {
       h2: 'Pick your day',
       sub: 'Every day tour picks you up at your hotel in Panama City, crosses the jungle road to Cartí and takes you out by speedboat. You choose what happens on the water.',
       porPersona: 'per person',
-      duracion: 'Full day · back in the evening',
+      duracion: 'Full day · back 6:30–7:30 PM',
       reservar: 'See dates',
       privadoNombre: 'Cayos Holandeses, private boat',
       privadoLinea: 'The farthest, clearest reef in San Blas, on a boat that is only yours.',
@@ -190,7 +190,7 @@ export const portada: Record<Locale, TextoPortada> = {
       leyendaGuia: 'Island guide',
       leyendaPuerto: 'Every boat leaves from Cartí',
       rutaTitulo: "How the day goes",
-      ruta: [["5:00 AM", "Pickup at your hotel in Panama City"], ["≈ 2.5 h", "4x4 over the jungle road to Cartí"], ["By boat", "Speedboat out to the islands"], ["Evening", "Back at your hotel, islands and lunch done"]],
+      ruta: [["5:00 AM", "Pickup at your hotel in Panama City"], ["≈ 2.5 h", "4x4 over the jungle road to Cartí"], ["By boat", "Speedboat out to the islands"], ["6:30–7:30 PM", "Back at your hotel, islands and lunch done"]],
     },
     guia: {
       kicker: 'Plan it like a local',
@@ -273,7 +273,7 @@ export const portada: Record<Locale, TextoPortada> = {
     },
     tours: {
       clasico: { nombre: 'Tour Clásico de un Día', linea: 'Dos islas y la Piscina Natural, con almuerzo en la playa.' },
-      vip: { nombre: 'Tour VIP de un Día', linea: 'Dos islas, snorkel guiado en el arrecife y una comunidad Guna.' },
+      vip: { nombre: 'Tour VIP de un Día', linea: 'Isla Hierva, snorkel en el barco hundido de Perro Chico, la Piscina Natural y una comunidad Guna.' },
       diablo: { nombre: 'Tour a Isla Diablo', linea: 'Isla Diablo, Isla Hierva, la piscina de estrellas y una aldea Guna.' },
     },
     confianza: {
@@ -288,7 +288,7 @@ export const portada: Record<Locale, TextoPortada> = {
       h2: 'Elige tu día',
       sub: 'Todos te recogen en tu hotel de Ciudad de Panamá, cruzan la carretera de la selva hasta Cartí y te llevan en lancha rápida. Lo que pasa en el agua lo eliges tú.',
       porPersona: 'por persona',
-      duracion: 'Día completo · regreso al anochecer',
+      duracion: 'Día completo · regreso 6:30–7:30 PM',
       reservar: 'Ver fechas',
       privadoNombre: 'Cayos Holandeses en lancha privada',
       privadoLinea: 'El arrecife más lejano y más claro de San Blas, en una lancha solo para ustedes.',
@@ -317,7 +317,7 @@ export const portada: Record<Locale, TextoPortada> = {
       leyendaGuia: 'Guía de la isla',
       leyendaPuerto: 'Todas las lanchas salen de Cartí',
       rutaTitulo: "Así es el día",
-      ruta: [["5:00 AM", "Recogida en tu hotel de Ciudad de Panamá"], ["≈ 2,5 h", "En 4x4 por la carretera de selva hasta Cartí"], ["En lancha", "Lancha rápida hasta las islas"], ["Al anochecer", "De vuelta en tu hotel, con islas y almuerzo"]],
+      ruta: [["5:00 AM", "Recogida en tu hotel de Ciudad de Panamá"], ["≈ 2,5 h", "En 4x4 por la carretera de selva hasta Cartí"], ["En lancha", "Lancha rápida hasta las islas"], ["6:30–7:30 PM", "De vuelta en tu hotel, con islas y almuerzo"]],
     },
     guia: {
       kicker: 'Planéalo como un local',
@@ -400,7 +400,7 @@ export const portada: Record<Locale, TextoPortada> = {
     },
     tours: {
       clasico: { nombre: 'Klassische Tagestour', linea: 'Zwei Inseln und die Piscina Natural, Mittagessen am Strand.' },
-      vip: { nombre: 'VIP-Tagestour', linea: 'Zwei Inseln, geführtes Schnorcheln am Riff und eine Guna-Gemeinde.' },
+      vip: { nombre: 'VIP-Tagestour', linea: 'Isla Hierva, Schnorcheln am Wrack von Perro Chico, der Naturpool und eine Guna-Gemeinde.' },
       diablo: { nombre: 'Tour nach Isla Diablo', linea: 'Isla Diablo, Isla Hierva, der Seesternpool und ein Guna-Dorf.' },
     },
     confianza: {
@@ -415,7 +415,7 @@ export const portada: Record<Locale, TextoPortada> = {
       h2: 'Wähle deinen Tag',
       sub: 'Jede Tagestour holt dich am Hotel in Panama-Stadt ab, fährt über die Dschungelstraße nach Cartí und bringt dich per Schnellboot hinaus. Was auf dem Wasser passiert, entscheidest du.',
       porPersona: 'pro Person',
-      duracion: 'Ganzer Tag · zurück am Abend',
+      duracion: 'Ganzer Tag · zurück 18:30–19:30 Uhr',
       reservar: 'Termine sehen',
       privadoNombre: 'Cayos Holandeses im Privatboot',
       privadoLinea: 'Das entlegenste, klarste Riff von San Blas, in einem Boot nur für euch.',
@@ -444,7 +444,7 @@ export const portada: Record<Locale, TextoPortada> = {
       leyendaGuia: 'Insel-Guide',
       leyendaPuerto: 'Alle Boote starten in Cartí',
       rutaTitulo: "So läuft der Tag",
-      ruta: [["5:00 Uhr", "Abholung an Ihrem Hotel in Panama-Stadt"], ["≈ 2,5 Std.", "Im 4x4 über die Dschungelstraße nach Cartí"], ["Per Boot", "Mit dem Schnellboot zu den Inseln"], ["Am Abend", "Zurück im Hotel, mit Inseln und Mittagessen"]],
+      ruta: [["5:00 Uhr", "Abholung an Ihrem Hotel in Panama-Stadt"], ["≈ 2,5 Std.", "Im 4x4 über die Dschungelstraße nach Cartí"], ["Per Boot", "Mit dem Schnellboot zu den Inseln"], ["18:30–19:30 Uhr", "Zurück im Hotel, mit Inseln und Mittagessen"]],
     },
     guia: {
       kicker: 'Planen wie Einheimische',
@@ -527,7 +527,7 @@ export const portada: Record<Locale, TextoPortada> = {
     },
     tours: {
       clasico: { nombre: 'Excursion classique d’une journée', linea: 'Deux îles et la Piscina Natural, déjeuner sur la plage.' },
-      vip: { nombre: 'Excursion VIP d’une journée', linea: 'Deux îles, snorkeling guidé sur le récif et une communauté guna.' },
+      vip: { nombre: 'Excursion VIP d’une journée', linea: 'Isla Hierva, snorkeling sur l’épave de Perro Chico, la Piscine Naturelle et une communauté guna.' },
       diablo: { nombre: 'Excursion à Isla Diablo', linea: 'Isla Diablo, Isla Hierva, la piscine aux étoiles de mer et un village guna.' },
     },
     confianza: {
@@ -542,7 +542,7 @@ export const portada: Record<Locale, TextoPortada> = {
       h2: 'Choisissez votre journée',
       sub: 'Chaque excursion vient vous chercher à votre hôtel de Panama, traverse la route de la jungle jusqu’à Cartí et vous emmène en bateau rapide. Ce qui se passe sur l’eau, c’est vous qui choisissez.',
       porPersona: 'par personne',
-      duracion: 'Journée complète · retour le soir',
+      duracion: 'Journée complète · retour 18h30–19h30',
       reservar: 'Voir les dates',
       privadoNombre: 'Cayos Holandeses en bateau privé',
       privadoLinea: 'Le récif le plus lointain et le plus clair de San Blas, sur un bateau rien que pour vous.',
@@ -571,7 +571,7 @@ export const portada: Record<Locale, TextoPortada> = {
       leyendaGuia: 'Guide de l’île',
       leyendaPuerto: 'Tous les bateaux partent de Cartí',
       rutaTitulo: "Le déroulé de la journée",
-      ruta: [["5h00", "Prise en charge à votre hôtel à Panama City"], ["≈ 2h30", "En 4x4 par la route de la jungle jusqu’à Cartí"], ["En bateau", "Hors-bord jusqu’aux îles"], ["Le soir", "Retour à l’hôtel, îles et déjeuner compris"]],
+      ruta: [["5h00", "Prise en charge à votre hôtel à Panama City"], ["≈ 2h30", "En 4x4 par la route de la jungle jusqu’à Cartí"], ["En bateau", "Hors-bord jusqu’aux îles"], ["18h30–19h30", "Retour à l’hôtel, îles et déjeuner compris"]],
     },
     guia: {
       kicker: 'Préparez-le comme un local',
@@ -654,7 +654,7 @@ export const portada: Record<Locale, TextoPortada> = {
     },
     tours: {
       clasico: { nombre: 'Passeio Clássico de um Dia', linea: 'Duas ilhas e a Piscina Natural, com almoço na praia.' },
-      vip: { nombre: 'Passeio VIP de um Dia', linea: 'Duas ilhas, snorkel guiado no recife e uma comunidade Guna.' },
+      vip: { nombre: 'Passeio VIP de um Dia', linea: 'Isla Hierva, snorkel no naufrágio de Perro Chico, a Piscina Natural e uma comunidade Guna.' },
       diablo: { nombre: 'Passeio à Isla Diablo', linea: 'Isla Diablo, Isla Hierva, a piscina de estrelas-do-mar e uma aldeia Guna.' },
     },
     confianza: {
@@ -669,7 +669,7 @@ export const portada: Record<Locale, TextoPortada> = {
       h2: 'Escolha o seu dia',
       sub: 'Todos buscam você no hotel na Cidade do Panamá, atravessam a estrada da selva até Cartí e levam você de lancha rápida. O que acontece na água, você escolhe.',
       porPersona: 'por pessoa',
-      duracion: 'Dia inteiro · volta à noite',
+      duracion: 'Dia inteiro · volta 18h30–19h30',
       reservar: 'Ver datas',
       privadoNombre: 'Cayos Holandeses de lancha privada',
       privadoLinea: 'O recife mais distante e mais cristalino de San Blas, numa lancha só de vocês.',
@@ -698,7 +698,7 @@ export const portada: Record<Locale, TextoPortada> = {
       leyendaGuia: 'Guia da ilha',
       leyendaPuerto: 'Todas as lanchas saem de Cartí',
       rutaTitulo: "Como é o dia",
-      ruta: [["5h00", "Busca no seu hotel na Cidade do Panamá"], ["≈ 2h30", "De 4x4 pela estrada da selva até Cartí"], ["De lancha", "Lancha rápida até as ilhas"], ["À noite", "De volta ao hotel, com ilhas e almoço"]],
+      ruta: [["5h00", "Busca no seu hotel na Cidade do Panamá"], ["≈ 2h30", "De 4x4 pela estrada da selva até Cartí"], ["De lancha", "Lancha rápida até as ilhas"], ["18h30–19h30", "De volta ao hotel, com ilhas e almoço"]],
     },
     guia: {
       kicker: 'Planeje como quem é de lá',
