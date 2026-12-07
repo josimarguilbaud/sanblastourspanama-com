@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Segeltörn, Tour ab Panama-Stadt oder Yacht-Charter? Drei Wege nach San Blas im Vergleich"
+tour: day_tour_basico
 excerpt: "Die Segelüberfahrt ab Cartagena, die Tour ab Panama-Stadt und der private Charter mit Crew enden im selben Wasser, dienen aber unterschiedlichen Zielen. Eine Tabelle und ein ehrlicher Blick auf jede Option."
 heroImage: "/img/catamaran-atardecer-san-blas.webp"
 publishedAt: 2026-05-19

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Can You Scuba Dive in San Blas? The Honest Answer"
+tour: day_tour_vip
 excerpt: "No, and it is not a gap in the market. Guna Yala restricts scuba diving for outsiders. Why the rule exists, what you can do in the water instead, and where in Panama to take your tanks."
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 publishedAt: 2026-04-25
@@ -43,7 +44,7 @@ The signature site makes the point. The [Perro Chico shipwreck](/islands/perro-c
 |---|---|---|---|
 | Perro Chico | Coral-covered wreck, reef fish | Complete beginner | VIP day tour; Day 2 island tour on overnight stays |
 | Cayos Holandeses | The comarca's best-preserved coral | Confident in open water | Its own tour, with an earlier pickup and a minimum group |
-| Chichime | Shallow reef just off the sand | Beginner | Most Classic and VIP itineraries |
+| Chichime | Shallow reef just off the sand | Beginner | Dedicated Chichime day tour (sister site) |
 | Piscina Natural | Sandbar with starfish, waist-deep | Non-swimmers | Classic, VIP and every overnight stay |
 | Isla Diablo | Sand flats, parrotfish, the odd ray | Easy, unguided | The Isla Diablo day tour |
 

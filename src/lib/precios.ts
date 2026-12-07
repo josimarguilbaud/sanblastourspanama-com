@@ -154,6 +154,17 @@ export const IMPUESTO_COMARCA = { extranjero: 22, residente: 7 };
  */
 export const RECARGO_TARJETA_PCT = 7;
 
+/**
+ * El abono de una estadía, en porcentaje del total.
+ *
+ * Los tours de un día cobran un abono FIJO por persona (`abono` de `TOURS_DIA`);
+ * las estadías cobran un porcentaje: `deposit_percentage` del producto
+ * `overnight_stay` en la API (50 el 07/12/2026). El resto se paga el día del
+ * viaje. Lo pinta la tarjeta de reserva de los artículos
+ * (`src/components/ReservaTarjetaArticulo.astro`).
+ */
+export const ABONO_ESTADIA_PCT = 50;
+
 /** Suplemento por recogida en la zona de Playa Bonita, por persona (extra `playa_bonita`). */
 export const RECOGIDA_PLAYA_BONITA = 15;
 

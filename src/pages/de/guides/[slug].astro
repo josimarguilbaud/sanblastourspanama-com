@@ -1,7 +1,9 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import BookingCta from '../../../components/BookingCta.astro';
+import ArticuloReservable from '../../../components/ArticuloReservable.astro';
+import ReservaFinalArticulo from '../../../components/ReservaFinalArticulo.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import RelatedCards from '../../../components/RelatedCards.astro';
 import EnlaceHermana from '../../../components/EnlaceHermana.astro';
@@ -22,7 +24,6 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
 const { title, heroImage, relatedGuideSlugs, relatedIslandSlugs, seoTitle, seoDescription, updatedAt } = entry.data;
 const slug = entry.id.replace(/^de\//, '');
 const t = useTranslations('de');
@@ -90,17 +91,22 @@ const jsonLd = {
   <article class="mx-auto max-w-3xl px-4 pb-12 pt-4 sm:px-6 lg:px-8">
     <h1 class="font-display text-4xl font-semibold text-deep sm:text-5xl">{title}</h1>
 
-    <div class="prose prose-headings:font-heading prose-headings:text-deep prose-a:text-teal mt-8 max-w-none">
-      <Content />
+    <ArticuloReservable entry={entry} lang="de">
       <EnlaceHermana tipo="guide" slug={slug} lang="de" />
-    </div>
+    </ArticuloReservable>
 
-    <div class="mt-12 rounded-3xl bg-deep p-8 text-center">
-      <p class="font-heading text-xl font-bold text-white">Bereit, Ihre Reise zu planen?</p>
-      <p class="mt-2 text-sand/70">Schreiben Sie uns auf WhatsApp — eine echte Person hilft Ihnen.</p>
-      <BookingCta label={t('cta.book')} class="mt-5 !bg-lime !shadow-lime/30 hover:!bg-limedark" />
-    </div>
+    {/* Sin tour que vender, la caja de WhatsApp de siempre. Con tour, el
+        widget de reserva va tras el artículo (ReservaFinalArticulo). */}
+    {!entry.data.tour && (
+      <div class="mt-12 rounded-3xl bg-deep p-8 text-center">
+        <p class="font-heading text-xl font-bold text-white">Bereit, Ihre Reise zu planen?</p>
+        <p class="mt-2 text-sand/70">Schreiben Sie uns auf WhatsApp — eine echte Person hilft Ihnen.</p>
+        <BookingCta label={t('cta.book')} class="mt-5 !bg-lime !shadow-lime/30 hover:!bg-limedark" />
+      </div>
+    )}
   </article>
+
+  <ReservaFinalArticulo tour={entry.data.tour} lang="de" />
 
   <RelatedCards title="Passende Inseln" items={relatedIslands} />
   <RelatedCards title="Verwandte Reiseführer" items={relatedGuides} />

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Los Mejores Lugares para Fotografiar San Blas, por Tema y por Luz"
+tour: day_tour_isla_diablo
 excerpt: "Chichime para las palmeras, la Piscina Natural para el horizonte, los cayos exteriores para la transparencia, Perro Chico bajo el agua y una noche en la isla para la hora dorada y las estrellas. Dónde fotografiar San Blas y cuándo lo permite la luz."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-05-27
@@ -14,10 +15,10 @@ seoDescription: "Dónde fotografiar San Blas: Chichime, la Piscina Natural, Cayo
 
 | Lugar | Mejor tema | Mejor luz | Ojo con | Cómo llegar |
 |---|---|---|---|---|
-| Chichime | Palmeras inclinadas, el canal entre dos cayos | Marea baja, sol temprano o tardío | Residentes en el encuadre; pregunta antes | La mayoría de los itinerarios Clásico y VIP |
+| Chichime | Palmeras inclinadas, el canal entre dos cayos | Marea baja, sol temprano o tardío | Residentes en el encuadre; pregunta antes | Tour de un día dedicado a Chichime (web hermana) |
 | Piscina Natural | Horizonte a ras de agua, estrellas de mar | Sol alto para el color del agua | Reflejos; no hay ninguna sombra | Clásico, VIP y estadías |
-| Cayos Limones | Varios cayos pequeños en un mismo encuadre, bajíos claros | Media mañana | Paradas cortas: ten la cámara lista en el bote | Tour VIP; día 2 de las estadías |
-| Cayos Holandeses | Arrecife, laguna, horizontes vacíos | Cualquier hora; lo que cuenta es la transparencia | Travesía larga en mar abierto para el equipo | Su propio tour, con salida temprana |
+| Cayos Limones | Varios cayos pequeños en un mismo encuadre, bajíos claros | Media mañana | Paradas cortas: ten la cámara lista en el bote | Día 2 de las estadías |
+| Cayos Holandeses | Arrecife, laguna, horizontes vacíos | Cualquier hora; lo que cuenta es la transparencia | Travesía larga en mar abierto para el equipo | Solo en lancha privada |
 | Isla Pelícano | Agua clara, una isla con pocos botes | De media mañana en adelante | Solo en itinerario privado | Tour Super VIP privado |
 | Perro Chico | El naufragio, bajo el agua | Mañana, antes de que se junten los botes | Gente a partir de media mañana | Tour VIP; día 2 de las estadías |
 | Cualquier isla con estadía | Amanecer, atardecer, la Vía Láctea | Alba, ocaso, noches sin luna | Electricidad limitada para cargar | Cualquier estadía en cabaña |

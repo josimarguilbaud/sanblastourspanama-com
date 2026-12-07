@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "How to Get to San Blas From Panama City"
+tour: day_tour_basico
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 relatedGuideSlugs: ["flights-to-san-blas", "sailing-cartagena-to-san-blas", "what-to-pack"]
 relatedIslandSlugs: ["el-porvenir"]

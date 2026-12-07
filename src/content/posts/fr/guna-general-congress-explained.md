@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Le Congrès Général Guna : Comment Guna Yala se Gouverne Réellement"
+tour: day_tour_vip
 excerpt: "Deux congrès généraux, un sagla dans chaque communauté et une Loi fondamentale propre. Qui décide quoi à Guna Yala, quelles lois panaméennes le reconnaissent et ce que cela change pour vous, visiteur."
 heroImage: "/img/calle-aldea-guna-yala.webp"
 publishedAt: 2026-05-11

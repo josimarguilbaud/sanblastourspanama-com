@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Die schottische Darién-Kolonie: Schottlands verlorene Siedlung in Guna Yala"
+tour: day_tour_vip
 excerpt: "1698 versuchte Schottland, an der Küste der Guna eine Handelskolonie zu gründen. Sie hielt keine zwei Jahre, kostete Tausende Leben und trieb Schottland in die Union mit England. Wo sie lag, welche Rolle die Guna spielten und was davon übrig ist."
 heroImage: "/img/veleros-atardecer-san-blas.webp"
 publishedAt: 2026-10-13

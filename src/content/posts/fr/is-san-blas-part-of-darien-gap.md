@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas fait-il partie du Bouchon du Darién ? Où se situe vraiment Guna Yala sur la carte"
+tour: day_tour_basico
 excerpt: "Non. Les îles San Blas se trouvent sur la côte caraïbe du Panama, à environ 200 km de Yaviza, là où la route s'arrête et où commence le Bouchon du Darién. Voici comment les deux régions sont liées, et la seule zone frontalière qui appelle à la prudence."
 heroImage: "/img/palmera-inclinada-playa-san-blas.webp"
 publishedAt: 2026-04-21

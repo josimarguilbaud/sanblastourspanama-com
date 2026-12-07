@@ -12,15 +12,15 @@ import Layout from '../../layouts/Layout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Reviews from '../../components/Reviews.astro';
 import BookingCta from '../../components/BookingCta.astro';
-import { AGGREGATE, reviewsJsonLd } from '../../lib/reviews';
+import { reviewsJsonLd } from '../../lib/reviews';
 
 const LANG = "de";
 const SITIO = 'https://sanblastourspanama.com';
 
-/* Las reseñas van dentro del TravelAgency, y el agregado con ellas: esta
- * página SÍ las muestra, que es lo que Google exige para aceptarlo. */
+/* Las reseñas van dentro del TravelAgency: esta página SÍ las muestra, que es
+ * lo que Google exige. Sin `aggregateRating` desde el 07/12/2026 (el perfil de
+ * Google del que salía se eliminó el 27/11). */
 const resenas = reviewsJsonLd(LANG, SITIO);
-const agregado = { '@type': 'AggregateRating', ...AGGREGATE };
 
 const migas = {
   '@context': 'https://schema.org',
@@ -38,7 +38,6 @@ const migas = {
   path="/reviews"
   jsonld={migas}
   reviews={resenas}
-  aggregateRating={agregado}
 >
   <section class="bg-teal/5 py-14">
     <div class="mx-auto max-w-6xl px-4">

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Combien d'Îles San Blas a-t-il Vraiment ?"
+tour: day_tour_basico
 excerpt: "365 est le chiffre que tout le monde répète, le Congrès général guna parle de plus de 400 îles et îlots, et une cinquantaine sont habitées. Ce que compte chaque chiffre, et combien vous en verrez vraiment."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-01

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Peut-on Faire de la Plongée Sous-Marine à San Blas ? La Réponse Honnête"
+tour: day_tour_vip
 excerpt: "Non, et ce n'est pas un manque de l'offre. Guna Yala restreint la plongée bouteille pour les personnes extérieures. Pourquoi la règle existe, ce que vous pouvez faire dans l'eau à la place et où plonger au Panama."
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 publishedAt: 2026-04-25
@@ -43,7 +44,7 @@ Le site emblématique le démontre. L'[épave de Perro Chico](/fr/islands/perro-
 |---|---|---|---|
 | Perro Chico | Épave couverte de corail, poissons de récif | Grand débutant | Excursion VIP ; tour des îles du jour 2 lors des séjours |
 | Cayos Holandeses | Le corail le mieux préservé de la comarca | À l'aise en pleine mer | Sa propre excursion, avec prise en charge plus tôt et groupe minimum |
-| Chichime | Récif peu profond juste au bord du sable | Débutant | La plupart des itinéraires Classic et VIP |
+| Chichime | Récif peu profond juste au bord du sable | Débutant | Excursion d'une journée consacrée à Chichime (site partenaire) |
 | Piscina Natural | Banc de sable avec étoiles de mer, eau à la taille | Non-nageurs | Classic, VIP et chaque séjour |
 | Isla Diablo | Fonds sableux, poissons-perroquets, parfois une raie | Facile, sans guide | L'excursion Isla Diablo |
 

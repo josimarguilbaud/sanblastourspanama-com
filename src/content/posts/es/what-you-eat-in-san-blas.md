@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Qué se come en San Blas: la cultura gastronómica guna explicada"
+tour: overnight_stay
 excerpt: "Plátanos de las parcelas en tierra firme, pescado de la faena de la mañana, cocos de los cocales familiares y arroz de los barcos de comercio. Qué comen los guna, qué llega al plato del visitante en cada tipo de viaje y las normas de la langosta que cambian el menú."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-04-09

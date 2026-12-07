@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Maruins (Chitras), Águas-Vivas e Outros Incômodos em San Blas"
+tour: day_tour_basico
 excerpt: "As pequenas coisas que podem estragar um dia em San Blas: as chitras que picam ao entardecer, uma queimadura ocasional na água, ouriços sob os pés e o sol. O que são, quando pioram e o que fazer com cada um."
 heroImage: "/img/atardecer-palmeras-san-blas.webp"
 publishedAt: 2026-10-13

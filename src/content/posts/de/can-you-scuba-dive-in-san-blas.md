@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Kann Man in San Blas Gerätetauchen? Die Ehrliche Antwort"
+tour: day_tour_vip
 excerpt: "Nein, und das ist keine Marktlücke. Guna Yala beschränkt das Gerätetauchen für Auswärtige. Warum es die Regel gibt, was Sie stattdessen im Wasser tun können und wo Sie in Panama mit Flasche tauchen."
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 publishedAt: 2026-04-25
@@ -43,7 +44,7 @@ Der bekannteste Ort beweist es. Das [Wrack von Perro Chico](/de/islands/perro-ch
 |---|---|---|---|
 | Perro Chico | Mit Korallen bewachsenes Wrack, Rifffische | Absolute Anfänger | VIP-Tagestour; Inseltour am 2. Tag bei Übernachtungen |
 | Cayos Holandeses | Die am besten erhaltenen Korallen der Comarca | Sicher im offenen Wasser | Eigene Tour mit früherer Abholung und Mindestgruppe |
-| Chichime | Flaches Riff direkt vor dem Sand | Anfänger | Die meisten Classic- und VIP-Routen |
+| Chichime | Flaches Riff direkt vor dem Sand | Anfänger | Eigene Chichime-Tagestour (Partnerseite) |
 | Piscina Natural | Sandbank mit Seesternen, hüfttief | Nichtschwimmer | Classic, VIP und jeder Übernachtungsaufenthalt |
 | Isla Diablo | Sandflächen, Papageifische, gelegentlich ein Rochen | Einfach, ohne Guide | Die Tagestour Isla Diablo |
 

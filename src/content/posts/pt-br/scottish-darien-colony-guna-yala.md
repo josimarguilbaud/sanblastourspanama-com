@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "A Colônia Escocesa do Darién: o Assentamento Perdido da Escócia em Guna Yala"
+tour: day_tour_vip
 excerpt: "Em 1698 a Escócia tentou fundar uma colônia comercial no litoral guna. Ela durou menos de dois anos, custou milhares de vidas e empurrou a Escócia para a união com a Inglaterra. Onde ficava, qual foi o papel dos guna e o que restou."
 heroImage: "/img/veleros-atardecer-san-blas.webp"
 publishedAt: 2026-10-13

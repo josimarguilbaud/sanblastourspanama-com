@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Peut-on acheter une île à San Blas ? Ce que dit la loi guna"
+tour: day_tour_basico
 excerpt: "Personne de l'extérieur ne peut acheter, posséder ni louer durablement une île à San Blas. À qui appartiennent les îles, quelles lois le fixent et ce que proposent vraiment les annonces « île à vendre »."
 heroImage: "/img/banco-arena-san-blas.webp"
 publishedAt: 2026-10-13

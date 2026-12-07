@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "5 Dinge, Die Ihnen Niemand Vor Ihrem Besuch in San Blas Sagt"
+tour: day_tour_basico
 excerpt: "Packlisten nennen Sonnencreme und Badesachen. Sie erklären selten, dass Sie ein selbstverwaltetes Gebiet betreten, nur einen kleinen Teil davon sehen und warum alles bewusst schlicht ist."
 heroImage: "/img/islote-cayuco-san-blas.webp"
 publishedAt: 2026-06-30

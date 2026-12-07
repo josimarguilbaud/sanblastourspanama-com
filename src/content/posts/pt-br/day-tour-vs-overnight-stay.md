@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-28
 title: "Passeio de Um Dia ou Estadia Noturna em San Blas? Como Escolher"
+tour: overnight_stay
 excerpt: "Um passeio de um dia mostra as ilhas em cerca de catorze horas; uma estadia deixa você lá quando as lanchas do dia vão embora. O que realmente muda, o que custa em conforto e tempo, e para quem cada um serve."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-07-08

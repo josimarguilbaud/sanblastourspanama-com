@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Ecoturismo en San Blas: Cómo Ayuda tu Visita"
+tour: day_tour_vip
 heroImage: "/img/agua-esmeralda-palmeras-san-blas.webp"
 relatedGuideSlugs: ["guna-culture", "marine-wildlife"]
 relatedIslandSlugs: ["nugnudub"]

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Les molas expliquées : comment les femmes guna les fabriquent, ce qu'elles signifient et comment en acheter une"
+tour: day_tour_vip
 excerpt: "Une mola n'est pas un motif de souvenir : c'est le panneau avant ou arrière de la blouse d'une femme guna, découpé et cousu main en couches superposées. Comment fonctionne la technique, pourquoi elle est devenue politique en 1925 et comment bien en acheter une."
 heroImage: "/img/calle-aldea-guna-yala.webp"
 publishedAt: 2026-04-05

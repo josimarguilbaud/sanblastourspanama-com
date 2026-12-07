@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Voilier, Excursion depuis Panama City ou Croisière Privée ? Trois Façons d'Aller à San Blas"
+tour: day_tour_basico
 excerpt: "La traversée à la voile depuis Carthagène, l'excursion depuis Panama City et la croisière privée avec équipage finissent dans la même eau, mais répondent à des objectifs différents. Un tableau et un regard honnête sur chacune."
 heroImage: "/img/catamaran-atardecer-san-blas.webp"
 publishedAt: 2026-05-19

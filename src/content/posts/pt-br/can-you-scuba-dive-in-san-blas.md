@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Dá Para Mergulhar com Cilindro em San Blas? A Resposta Honesta"
+tour: day_tour_vip
 excerpt: "Não, e não é uma lacuna do mercado. Guna Yala restringe o mergulho com cilindro para quem é de fora. Por que a regra existe, o que fazer na água em vez disso e onde mergulhar no Panamá."
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 publishedAt: 2026-04-25
@@ -43,7 +44,7 @@ O ponto mais famoso prova isso. O [naufrágio de Perro Chico](/pt-br/islands/per
 |---|---|---|---|
 | Perro Chico | Naufrágio coberto de corais, peixes de recife | Iniciante absoluto | Passeio VIP; passeio pelas ilhas do dia 2 nas estadias |
 | Cayos Holandeses | O coral mais bem preservado da comarca | À vontade em mar aberto | Passeio próprio, com busca mais cedo e grupo mínimo |
-| Chichime | Recife raso logo junto à areia | Iniciante | A maioria dos roteiros Classic e VIP |
+| Chichime | Recife raso logo junto à areia | Iniciante | Passeio de um dia dedicado a Chichime (site parceiro) |
 | Piscina Natural | Banco de areia com estrelas-do-mar, água na cintura | Quem não nada | Classic, VIP e todas as estadias |
 | Isla Diablo | Fundos de areia, peixes-papagaio, uma ou outra raia | Fácil, sem guia | O passeio Isla Diablo |
 

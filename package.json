@@ -10,10 +10,11 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "prebuild": "node scripts/verificar-snippets.mjs && node scripts/verificar-contenido.mjs && node scripts/verificar-canibalizacion.mjs",
+    "prebuild": "node scripts/verificar-snippets.mjs && node scripts/verificar-contenido.mjs && node scripts/verificar-canibalizacion.mjs && node scripts/verificar-tour-articulos.mjs",
     "postbuild": "node scripts/rebajar-css-legacy.mjs && node scripts/verificar-hreflang.mjs"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "0.4.2",
     "@astrojs/sitemap": "^3.7.3",
     "@fontsource-variable/newsreader": "^5.3.1",
     "@fontsource-variable/schibsted-grotesk": "^5.3.1",

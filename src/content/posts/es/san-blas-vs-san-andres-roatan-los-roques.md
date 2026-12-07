@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas vs San Andrés vs Roatán vs Los Roques: ¿Qué Islas del Caribe Van Contigo?"
+tour: day_tour_basico
 excerpt: "Cuatro destinos de islas del Caribe que suelen acabar en la misma lista, comparados con honestidad: cómo se llega, qué hay construido, el agua, la cultura y para quién es de verdad cada uno."
 heroImage: "/img/palmeras-playa-virgen-san-blas.webp"
 publishedAt: 2026-10-13

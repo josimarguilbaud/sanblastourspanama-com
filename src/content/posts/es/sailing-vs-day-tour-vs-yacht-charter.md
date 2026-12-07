@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "¿Travesía en Velero, Tour desde Panamá o Charter Privado? Tres Formas de Llegar a San Blas"
+tour: day_tour_basico
 excerpt: "La travesía en velero desde Cartagena, el tour desde Ciudad de Panamá y el charter privado con tripulación terminan en la misma agua, pero sirven a objetivos distintos. Una tabla y una mirada honesta a cada uno."
 heroImage: "/img/catamaran-atardecer-san-blas.webp"
 publishedAt: 2026-05-19

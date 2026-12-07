@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Flights to San Blas: Is Flying an Option?"
+tour: overnight_stay
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 relatedGuideSlugs: ["how-to-get-to-san-blas", "sailing-cartagena-to-san-blas"]
 relatedIslandSlugs: ["el-porvenir"]

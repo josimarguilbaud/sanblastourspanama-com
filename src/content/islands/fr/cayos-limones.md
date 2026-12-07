@@ -5,7 +5,7 @@ heroImage: "/img/paddle-velero-san-blas.webp"
 gallery: []
 bestFor: ["saut-d-ile-en-ile", "plongee-libre", "photographie"]
 isInhabited: false
-relatedTourKeys: ["day_tour_vip"]
+relatedTourKeys: []
 seoTitle: "Cayos Limones, San Blas — D'un Îlot à l'Autre"
 seoDescription: "Les Cayos Limones sont un chapelet d'îlots inhabités assez proches pour en visiter deux ou trois en un après-midi, dans l'eau la plus claire de l'archipel."
 ---
@@ -14,7 +14,7 @@ Les Cayos Limones ne sont pas une île. C'est un chapelet de petits îlots inhab
 
 ## Le saut d'île en île tel qu'il devrait être
 
-Entre la plupart des arrêts de San Blas, il y a une vraie traversée. Pas à Limones : on nage devant un îlot, on remonte à bord, cinq minutes de navigation, on nage devant le suivant. C'est cette géographie qui fait préférer ce groupe aux itinéraires haut de gamme : il fait tenir plusieurs plages vraiment différentes dans une portion de journée qui, ailleurs, n'en offrirait qu'une.
+Entre la plupart des arrêts de San Blas, il y a une vraie traversée. Pas à Limones : on nage devant un îlot, on remonte à bord, cinq minutes de navigation, on nage devant le suivant. C'est cette géographie qui explique que la sortie en îles des nuits sur place commence ici : ce groupe fait tenir plusieurs plages vraiment différentes dans une portion de journée qui, ailleurs, n'en offrirait qu'une.
 
 ## Pourquoi l'eau a cet aspect
 
@@ -22,7 +22,7 @@ L'eau claire ne doit rien au hasard ici. Aucune embouchure de rivière ne pousse
 
 ## Où Limones apparaît dans un itinéraire
 
-À deux endroits. La journée VIP atteint ce groupe dans sa rotation d'îles. Plus régulièrement encore, les Cayos Limones ouvrent la sortie en îles du jour 2 de toute nuit en cabane : le bateau quitte l'île vers 7h45 pour Limones et l'épave, puis poursuit vers la Piscine Naturelle aux alentours de 8h30 avant de repartir vers Cartí.
+Lors des nuits sur place, pas des excursions d'une journée. Aucune des trois excursions d'une journée réservables sur ce site ne s'y arrête : l'itinéraire VIP, par exemple, passe par Isla Hierva, Isla Perro Chico, la Piscina Natural et une communauté guna. En revanche, les Cayos Limones ouvrent la sortie en îles du jour 2 de toute nuit en cabane : le bateau quitte l'île vers 7h45 pour Limones et l'épave, puis poursuit vers la Piscine Naturelle aux alentours de 8h30 avant de repartir vers Cartí.
 
 ## Inhabité veut dire inhabité
 
@@ -40,13 +40,13 @@ Aucune communauté ne vit sur ces îlots, d'où vient à la fois leur charme et 
 Cela dépend de la route du jour et de l'état de la mer, mais le groupe est assez compact pour que deux ou trois arrêts au cours d'une même visite soient la norme et non l'exception. Ces sauts courts sont précisément la raison pour laquelle ce groupe est choisi.
 
 ### Les Cayos Limones relèvent-ils de la journée ou de la nuit sur place ?
-Des deux. La journée VIP intègre ce groupe dans sa rotation d'îles, et toute nuit en cabane y ouvre sa sortie en îles du jour 2, vers 7h45, avant la Piscine Naturelle.
+De la nuit sur place. Aucune de nos excursions d'une journée ne s'arrête à Limones ; toute nuit en cabane y ouvre sa sortie en îles du jour 2, vers 7h45, avant la Piscine Naturelle.
 
 ### Y a-t-il quoi que ce soit sur les îlots — nourriture, eau, toilettes ?
 Non. Ce sont des îlots inhabités, sans aucune infrastructure. Le déjeuner et l'eau potable arrivent avec l'excursion, et il n'y a aucun équipement sur le sable : envisagez l'arrêt comme une plage et une baignade, pas comme une pause avec commodités.
 
 ### Quelle différence avec les Cayos Holandeses ?
-Limones est proche, vite atteint, et tout entier construit autour du passage entre plusieurs petites plages. Cayos Holandeses est loin au large, desservi par sa propre excursion avec départ plus matinal et minimum de participants, et on le choisit pour la qualité du récif, pas pour les plages. Ce sont deux journées différentes, pas deux tarifs de la même.
+Limones est proche, vite atteint, et tout entier construit autour du passage entre plusieurs petites plages. Cayos Holandeses est loin au large, desservi uniquement en bateau privé, avec un départ plus matinal, et on le choisit pour la qualité du récif, pas pour les plages. Ce sont deux journées différentes, pas deux tarifs de la même.
 
 ### Quelqu'un vit-il sur les Cayos Limones ?
 Aucune communauté permanente n'y réside, et c'est pourquoi aucun droit d'entrée communautaire propre n'y est perçu. La taxe d'entrée de la comarca de Guna Yala s'applique néanmoins à vous en tant que visiteur du territoire, et se règle au poste d'entrée, en espèces ou par carte à notre chauffeur, pas sur les îlots.

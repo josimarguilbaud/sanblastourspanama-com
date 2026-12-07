@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Omeggid: Wie die Guna-Gesellschaft Menschen Anerkennt, die als Frauen Leben"
+tour: day_tour_vip
 excerpt: "Omeggid ist das Guna-Wort für Menschen, die bei der Geburt als Jungen eingeordnet werden und als Frauen aufwachsen und leben. Was das Wort bedeutet, was Anthropologie und Guna-Aktivistinnen über ihren Platz in der Gemeinschaft sagen und welche Worte Besucher verwenden sollten."
 heroImage: "/img/aldea-guna-atardecer.webp"
 publishedAt: 2026-10-13

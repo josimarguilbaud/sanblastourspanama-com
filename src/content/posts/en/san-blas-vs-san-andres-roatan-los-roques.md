@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas vs San Andrés vs Roatán vs Los Roques: Which Caribbean Islands Suit You?"
+tour: day_tour_basico
 excerpt: "Four Caribbean island destinations that often end up on the same shortlist, compared honestly: how you get there, what is built on them, the water, the culture and who each one is really for."
 heroImage: "/img/palmeras-playa-virgen-san-blas.webp"
 publishedAt: 2026-10-13

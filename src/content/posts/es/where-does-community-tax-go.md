@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "¿A Dónde Va Realmente el Impuesto Comunitario de Guna Yala?"
+tour: day_tour_vip
 excerpt: "Los $22 que pagas en la carretera de entrada a San Blas no son una tasa turística nacional. Quién los cobra, para qué los usa el Congreso General Guna y por qué cobrarlos es parte de la autonomía guna."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-23

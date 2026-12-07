@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-28
 title: "Excursion d'un Jour ou Séjour Nocturne à San Blas ? Comment Choisir"
+tour: overnight_stay
 excerpt: "Une excursion d'une journée vous montre les îles en quatorze heures environ ; un séjour vous laisse sur place quand les bateaux du jour repartent. Ce qui change vraiment, ce que cela coûte en confort et en temps, et à qui chaque formule convient."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-07-08

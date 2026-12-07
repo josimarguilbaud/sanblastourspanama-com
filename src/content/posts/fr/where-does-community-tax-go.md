@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Où Va Réellement la Taxe Communautaire de Guna Yala ?"
+tour: day_tour_vip
 excerpt: "Les 22 $ payés sur la route de San Blas ne sont pas une taxe touristique nationale. Qui les perçoit, à quoi le Congrès général guna les consacre et pourquoi leur collecte fait partie de l'autonomie guna."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-23

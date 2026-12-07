@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "O que se come em San Blas: a cultura alimentar Guna explicada"
+tour: overnight_stay
 excerpt: "Banana-da-terra das roças no continente, peixe da pesca da manhã, coco dos coqueirais das famílias e arroz trazido pelos barcos de comércio. O que os Guna comem, o que chega ao prato do visitante em cada tipo de viagem e as regras da lagosta que mudam o cardápio."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-04-09

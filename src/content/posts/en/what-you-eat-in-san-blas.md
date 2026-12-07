@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "What You Eat in San Blas: Guna Food Culture Explained"
+tour: overnight_stay
 excerpt: "Plantains from mainland plots, fish from the morning's catch, coconuts from family groves and rice off the trade boats. What the Guna eat, what reaches a visitor's plate on each kind of trip, and the lobster rules that change the menu."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-04-09

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas vs Bocas del Toro : Ce qui Distingue Vraiment les Deux Archipels Caraïbes du Panama"
+tour: day_tour_basico
 excerpt: "L'un est un territoire guna autogouverné sans villes ; l'autre une province insulaire avec aéroport, surf et bars. Accès, hébergement, culture, coût et durée nécessaire, comparés honnêtement."
 heroImage: "/img/islote-cayuco-san-blas.webp"
 publishedAt: 2026-04-17

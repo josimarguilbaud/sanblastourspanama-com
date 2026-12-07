@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Sandfliegen (Chitras), Quallen und Andere Plagegeister in San Blas"
+tour: day_tour_basico
 excerpt: "Die kleinen Dinge, die einen Tag in San Blas verderben können: stechende Chitras in der Dämmerung, ein gelegentliches Nesseln im Wasser, Seeigel unter den Füßen und die Sonne. Was sie sind, wann sie am schlimmsten sind und was dagegen hilft."
 heroImage: "/img/atardecer-palmeras-san-blas.webp"
 publishedAt: 2026-10-13

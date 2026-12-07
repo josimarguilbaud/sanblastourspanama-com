@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Que Signifie Vraiment « Guna Yala » ?"
+tour: day_tour_vip
 excerpt: "Un même lieu, trois noms de trois époques : San Blas, Kuna Yala et Gunayala. Ce que signifie le nom guna mot à mot, pourquoi le K est devenu un G, et quel nom employer pendant votre voyage."
 heroImage: "/img/calle-aldea-guna-yala.webp"
 publishedAt: 2026-05-07

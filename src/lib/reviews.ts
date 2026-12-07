@@ -28,9 +28,10 @@ import type { Locale } from '../i18n/ui';
  * inventarse el dato, así que ningún `Review` declara `reviewRating`. Si algún
  * día se confirman las puntuaciones, se añaden aquí y en el JSON-LD.
  *
- * El `aggregateRating` de 4,9 sobre 2.000 SÍ es real —sale de Google y
- * TripAdvisor, confirmado por el dueño— y por eso convive con estas veinte sin
- * contradecirlas: el agregado y los `Review` sueltos son cosas distintas.
+ * ⚠️ Tampoco hay `aggregateRating` desde el 07/12/2026. El «4,9 sobre 2.000»
+ * salía del perfil de Google del negocio, que se eliminó el 27/11/2026: una
+ * media que ya no se puede comprobar no se declara ni se enseña. Si vuelve a
+ * haber un perfil con valoraciones verificables, se recupera del histórico.
  *
  * ⚠️ El italiano se perdió en la mudanza: esta web sirve 5 idiomas y las
  * hermanas 6. Si algún día se añade `it`, los textos están en el histórico de
@@ -288,15 +289,6 @@ export const REVIEWS: Review[] = [
   },
 ];
 
-/**
- * El agregado que el dueño confirmó como real el 02/09/2026: sale de las
- * valoraciones de Google y TripAdvisor, no de estas veinte.
- *
- * ⚠️ Solo se declara en páginas que MUESTRAN reseñas. Un `aggregateRating` sin
- * reseñas visibles en la misma página es lo que Google marca como incumplimiento
- * — y es exactamente el fallo que tenía la portada de sanblastourspty.
- */
-export const AGGREGATE = { ratingValue: '4.9', reviewCount: '2000', bestRating: '5' };
 
 /** El texto de una reseña en un idioma, con el inglés de respaldo. */
 export function reviewText(r: Review, lang: string): string {

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Les Meilleurs Spots Photo de San Blas, par Sujet et par Lumière"
+tour: day_tour_isla_diablo
 excerpt: "Chichime pour les palmiers, la Piscina Natural pour l'horizon, les cayes extérieures pour la limpidité, Perro Chico sous l'eau et une nuit sur une île pour l'heure dorée et les étoiles. Où photographier San Blas, et quand la lumière le permet."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-05-27
@@ -14,10 +15,10 @@ seoDescription: "Où photographier San Blas : Chichime, la Piscina Natural, Cayo
 
 | Lieu | Meilleur sujet | Meilleure lumière | Attention à | Comment y aller |
 |---|---|---|---|---|
-| Chichime | Palmiers penchés, le chenal entre deux cayes | Marée basse, soleil tôt ou tard | Habitants dans le cadre ; demandez d'abord | La plupart des itinéraires Classic et VIP |
+| Chichime | Palmiers penchés, le chenal entre deux cayes | Marée basse, soleil tôt ou tard | Habitants dans le cadre ; demandez d'abord | Excursion d'une journée consacrée à Chichime (site partenaire) |
 | Piscina Natural | Horizon au ras de l'eau, étoiles de mer | Soleil haut pour la couleur de l'eau | Reflets ; aucune ombre | Classic, VIP et séjours |
-| Cayos Limones | Plusieurs petites cayes dans un cadre, hauts-fonds clairs | Milieu de matinée | Arrêts courts, appareil prêt dès le bateau | Excursion VIP ; jour 2 des séjours |
-| Cayos Holandeses | Récif, lagon, horizons vides | À toute heure ; la limpidité prime | Longue traversée en pleine mer pour le matériel | Sa propre excursion, départ matinal |
+| Cayos Limones | Plusieurs petites cayes dans un cadre, hauts-fonds clairs | Milieu de matinée | Arrêts courts, appareil prêt dès le bateau | Jour 2 des séjours |
+| Cayos Holandeses | Récif, lagon, horizons vides | À toute heure ; la limpidité prime | Longue traversée en pleine mer pour le matériel | Bateau privé uniquement |
 | Isla Pelícano | Eau claire, une île avec peu de bateaux | À partir de la fin de matinée | Itinéraire privé uniquement | Excursion Super VIP privée |
 | Perro Chico | L'épave, sous l'eau | Le matin, avant l'arrivée des bateaux | Affluence dès le milieu de matinée | Excursion VIP ; jour 2 des séjours |
 | Toute île avec nuitée | Lever, coucher de soleil, Voie lactée | Aube, crépuscule, nuits sans lune | Électricité limitée pour recharger | Tout séjour en cabane |

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Isla Perro, Perro Chico ou Perro Grande? Como Diferenciar as Ilhas"
+tour: day_tour_vip
 excerpt: "Isla Perro é um grupo, não uma ilha. Perro Chico tem o naufrágio, Perro Grande tem espaço e cabanas, e outras duas ilhas dividem a vizinhança. Aqui está o mapa em palavras."
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 publishedAt: 2026-05-03

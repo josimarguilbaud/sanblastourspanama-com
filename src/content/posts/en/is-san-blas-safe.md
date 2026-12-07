@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Is San Blas Safe? An Honest Answer on Sea, Health and Crime"
+tour: day_tour_basico
 excerpt: "Crime against visitors is rare in Guna Yala. The real risks are the sun, the sea and the distance to a hospital. What each one means, and how to handle it."
 heroImage: "/img/palmera-inclinada-playa-san-blas.webp"
 publishedAt: 2026-07-04

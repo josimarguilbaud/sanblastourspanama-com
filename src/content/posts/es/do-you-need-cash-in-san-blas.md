@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "¿Necesitas Efectivo en San Blas? Dinero para Tours, Estadías y Velero"
+tour: day_tour_basico
 excerpt: "No hay cajeros en ningún punto de Guna Yala ni datáfonos en las islas. Qué se paga en efectivo en un tour de un día, una estadía en una isla o un viaje en velero, y dónde conseguirlo."
 heroImage: "/img/turistas-piscina-natural-san-blas.webp"
 publishedAt: 2026-04-29

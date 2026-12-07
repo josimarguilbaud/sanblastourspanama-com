@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Sandflies (Chitras), Jellyfish and Other Nuisances in San Blas"
+tour: day_tour_basico
 excerpt: "The small things that can spoil a San Blas day: biting chitras at dusk, the odd sting in the water, sea urchins underfoot and the sun. What they are, when they are worst and what to do about each."
 heroImage: "/img/atardecer-palmeras-san-blas.webp"
 publishedAt: 2026-10-13

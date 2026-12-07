@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "¿Se Puede Bucear con Tanque en San Blas? La Respuesta Honesta"
+tour: day_tour_vip
 excerpt: "No, y no es un hueco del mercado. Guna Yala restringe el buceo con tanque a los visitantes. Por qué existe la regla, qué puedes hacer en el agua y dónde bucear en Panamá."
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 publishedAt: 2026-04-25
@@ -43,7 +44,7 @@ El lugar emblemático lo demuestra. El [naufragio de Perro Chico](/es/islands/pe
 |---|---|---|---|
 | Perro Chico | Naufragio cubierto de coral, peces de arrecife | Principiante absoluto | Tour VIP; tour de islas del día 2 en las estadías |
 | Cayos Holandeses | El coral mejor conservado de la comarca | Con soltura en mar abierto | Su propio tour, con recogida más temprana y grupo mínimo |
-| Chichime | Arrecife somero junto a la arena | Principiante | La mayoría de los itinerarios Clásico y VIP |
+| Chichime | Arrecife somero junto a la arena | Principiante | Tour de un día dedicado a Chichime (web hermana) |
 | Piscina Natural | Banco de arena con estrellas de mar, agua a la cintura | Personas que no nadan | Clásico, VIP y todas las estadías |
 | Isla Diablo | Fondos de arena, peces loro, alguna raya | Fácil, sin guía | El tour de Isla Diablo |
 

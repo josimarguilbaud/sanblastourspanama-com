@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Is San Blas Part of the Darién Gap? Where Guna Yala Really Sits on the Map"
+tour: day_tour_basico
 excerpt: "No. The San Blas islands are on Panama's Caribbean coast, about 200 km from Yaviza, where the road ends and the Darién Gap begins. Here is how the two regions relate, and the one border area that does call for care."
 heroImage: "/img/palmera-inclinada-playa-san-blas.webp"
 publishedAt: 2026-04-21

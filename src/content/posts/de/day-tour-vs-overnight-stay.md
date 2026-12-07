@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-28
 title: "Tagestour oder Übernachtung in San Blas? So Wählen Sie Richtig"
+tour: overnight_stay
 excerpt: "Eine Tagestour zeigt Ihnen die Inseln in rund vierzehn Stunden; eine Übernachtung lässt Sie bleiben, wenn die Tagesboote abfahren. Was sich wirklich ändert, was es an Komfort und Zeit kostet und für wen sich was eignet."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-07-08

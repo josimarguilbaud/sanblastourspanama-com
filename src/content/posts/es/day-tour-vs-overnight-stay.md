@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-28
 title: "¿Excursión de un Día o Noche en una Isla de San Blas? Cómo Elegir"
+tour: overnight_stay
 excerpt: "Una excursión de un día te muestra las islas en unas catorce horas; una estadía te deja estar allí cuando se van las lanchas del día. Qué cambia de verdad, qué cuesta en comodidad y tiempo, y para quién es cada una."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-07-08

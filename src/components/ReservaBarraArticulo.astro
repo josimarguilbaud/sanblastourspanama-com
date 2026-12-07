@@ -1,0 +1,73 @@
+---
+/**
+ * Barra fija de «Reservar» de los posts y las guías, solo en el móvil
+ * (07/12/2026). Es la de la portada (DESIGN.md: «a fixed bottom bar appears
+ * once the card scrolls out of view»), no la coral de las fichas de tour.
+ *
+ * Aparece cuando la tarjeta de reserva ya quedó arriba, fuera de la vista, y se
+ * esconde mientras el widget del final (`#reservar`) está a la vista, porque
+ * lo taparía. Empieza escondida y solo la muestra el script: sin script no
+ * queda una barra rota encima del texto.
+ */
+import type { ReservaArticulo } from '../lib/reserva-articulo';
+import { textoReservaArticulo } from '../i18n/reserva-articulo';
+import type { Locale } from '../i18n/ui';
+
+interface Props {
+  reserva: ReservaArticulo;
+  lang: Locale;
+}
+
+const { reserva, lang } = Astro.props;
+const tx = textoReservaArticulo[lang];
+---
+
+<div class="barra-articulo fixed inset-x-0 bottom-0 z-30 border-t border-deep/10 bg-sand/95 px-4 pt-3 backdrop-blur lg:hidden" data-barra-articulo hidden>
+  <div class="mx-auto flex max-w-md items-center justify-between gap-3">
+    <p class="min-w-0 text-sm leading-tight text-deep/70">
+      <span class="block truncate">{reserva.nombre}</span>
+      {tx.barraDesde} <strong class="font-display text-xl font-semibold tabular-nums text-deep">{reserva.precio}</strong>
+    </p>
+    <a
+      href="#reservar"
+      class="flex-none rounded-full bg-lime px-6 py-3 font-semibold text-white no-underline transition hover:bg-limedark"
+      data-gtm="pana_articulo_barra"
+    >
+      {tx.barraReservar}
+    </a>
+  </div>
+</div>
+
+<style>
+  .barra-articulo {
+    padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+</style>
+
+<style is:global>
+  /* Que la barra no tape el final del pie. */
+  @media (max-width: 1023.98px) {
+    body:has(.barra-articulo) { padding-bottom: 76px; }
+  }
+</style>
+
+<script>
+  const barra = document.querySelector<HTMLElement>('[data-barra-articulo]');
+  const tarjeta = document.querySelector<HTMLElement>('[data-reserva-tarjeta]');
+  const widget = document.getElementById('reservar');
+  if (barra && tarjeta && 'IntersectionObserver' in window) {
+    let pasada = false;
+    let widgetVisible = false;
+    const pintar = () => (barra.hidden = !pasada || widgetVisible);
+    new IntersectionObserver(([e]) => {
+      pasada = !e.isIntersecting && e.boundingClientRect.top < 0;
+      pintar();
+    }).observe(tarjeta);
+    if (widget) {
+      new IntersectionObserver(([e]) => {
+        widgetVisible = e.isIntersecting;
+        pintar();
+      }).observe(widget);
+    }
+  }
+</script>

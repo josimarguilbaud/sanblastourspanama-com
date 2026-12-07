@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Isla Perro, Perro Chico oder Perro Grande? So Unterscheiden Sie die Inseln"
+tour: day_tour_vip
 excerpt: "Isla Perro ist eine Gruppe, keine Insel. Perro Chico hat das Wrack, Perro Grande hat Platz und Hütten, und zwei weitere Inseln teilen sich die Nachbarschaft. Hier die Karte in Worten."
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 publishedAt: 2026-05-03

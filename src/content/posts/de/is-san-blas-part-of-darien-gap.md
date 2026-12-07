@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Gehört San Blas zur Darién-Lücke? Wo Guna Yala wirklich auf der Karte liegt"
+tour: day_tour_basico
 excerpt: "Nein. Die San-Blas-Inseln liegen an Panamas Karibikküste, etwa 200 km von Yaviza entfernt, wo die Straße endet und die Darién-Lücke beginnt. So hängen die beiden Regionen zusammen, und das eine Grenzgebiet, das tatsächlich Vorsicht verlangt."
 heroImage: "/img/palmera-inclinada-playa-san-blas.webp"
 publishedAt: 2026-04-21

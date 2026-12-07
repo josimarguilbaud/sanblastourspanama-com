@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "¿Se Puede Comprar una Isla en San Blas? Lo que Dice la Ley Guna"
+tour: day_tour_basico
 excerpt: "Nadie de fuera puede comprar, poseer ni arrendar de forma permanente una isla en San Blas. Quién es el dueño de las islas, qué leyes lo establecen y qué ofrecen de verdad los anuncios de «isla en venta»."
 heroImage: "/img/banco-arena-san-blas.webp"
 publishedAt: 2026-10-13

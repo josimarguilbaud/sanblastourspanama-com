@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Isla Perro, Perro Chico ou Perro Grande ? Comment les Distinguer"
+tour: day_tour_vip
 excerpt: "Isla Perro est un groupe, pas une île. Perro Chico a l'épave, Perro Grande a l'espace et les cabanes, et deux autres îles partagent le voisinage. Voici la carte, en mots."
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 publishedAt: 2026-05-03

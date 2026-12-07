@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Guna-Kultur: Was Sie vor dem Besuch wissen sollten"
+tour: day_tour_vip
 heroImage: "/img/mujeres-guna-molas-celebracion.webp"
 relatedGuideSlugs: ["history-of-san-blas", "about-san-blas", "eco-tourism"]
 relatedIslandSlugs: ["nugnudub", "el-porvenir"]

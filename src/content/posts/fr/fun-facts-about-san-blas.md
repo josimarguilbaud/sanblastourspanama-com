@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "15 faits amusants et surprenants sur San Blas"
+tour: day_tour_basico
 excerpt: "Une révolution pour une blouse, une fermeture de la pêche à la langouste plus ancienne que celle du Panama, une île que ses habitants ont dû quitter et un tournage de La Casa de Papel : 15 faits sur San Blas, chacun avec sa source."
 heroImage: "/img/isla-aerea-muelle-san-blas.webp"
 publishedAt: 2026-04-13

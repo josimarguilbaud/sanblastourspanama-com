@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "San Blas vs. San Andrés vs. Roatán vs. Los Roques: Welche Karibikinseln Passen zu Ihnen?"
+tour: day_tour_basico
 excerpt: "Vier Inselziele in der Karibik, die oft auf derselben Liste landen, ehrlich verglichen: wie man hinkommt, was dort gebaut ist, das Wasser, die Kultur und für wen sich jedes wirklich eignet."
 heroImage: "/img/palmeras-playa-virgen-san-blas.webp"
 publishedAt: 2026-10-13

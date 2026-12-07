@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Molas Explained: How Guna Women Make Them, What They Mean and How to Buy One"
+tour: day_tour_vip
 excerpt: "A mola is not a souvenir design: it is the front or back panel of a Guna woman's blouse, cut and hand-stitched in layers. How the technique works, why it became political in 1925, and how to buy one well."
 heroImage: "/img/calle-aldea-guna-yala.webp"
 publishedAt: 2026-04-05

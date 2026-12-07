@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Molas erklärt: Wie Guna-Frauen sie nähen, was sie bedeuten und wie man eine kauft"
+tour: day_tour_vip
 excerpt: "Eine Mola ist kein Souvenirmotiv: Sie ist das Vorder- oder Rückenteil der Bluse einer Guna-Frau, in Schichten zugeschnitten und von Hand genäht. Wie die Technik funktioniert, warum sie 1925 politisch wurde und wie man gut eine kauft."
 heroImage: "/img/calle-aldea-guna-yala.webp"
 publishedAt: 2026-04-05

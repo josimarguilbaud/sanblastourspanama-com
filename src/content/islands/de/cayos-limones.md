@@ -5,7 +5,7 @@ heroImage: "/img/paddle-velero-san-blas.webp"
 gallery: []
 bestFor: ["inselhuepfen", "schnorcheln", "fotografie"]
 isInhabited: false
-relatedTourKeys: ["day_tour_vip"]
+relatedTourKeys: []
 seoTitle: "Cayos Limones, San Blas — Inselhüpfen im klaren Wasser"
 seoDescription: "Die Cayos Limones sind eine Gruppe unbewohnter Inselchen, so nah beieinander, dass man an einem Nachmittag zwei oder drei besucht. Sehr klares Wasser."
 ---
@@ -14,7 +14,7 @@ Die Cayos Limones sind keine einzelne Insel. Sie sind eine Gruppe kleiner, unbew
 
 ## Inselhüpfen, wie es gedacht ist
 
-Zwischen den meisten Stopps in San Blas liegt eine echte Überfahrt. Bei Limones nicht: vor einer Insel schwimmen, wieder an Bord, fünf Minuten fahren, vor der nächsten schwimmen. Diese Geografie ist der Grund, warum Premium-Routen diese Gruppe bevorzugen — sie packt mehrere wirklich verschiedene Strände in einen Abschnitt des Tages, der anderswo für einen einzigen reichen würde.
+Zwischen den meisten Stopps in San Blas liegt eine echte Überfahrt. Bei Limones nicht: vor einer Insel schwimmen, wieder an Bord, fünf Minuten fahren, vor der nächsten schwimmen. Diese Geografie ist der Grund, warum die Inseltour der Übernachtungen hier beginnt — sie packt mehrere wirklich verschiedene Strände in einen Abschnitt des Tages, der anderswo für einen einzigen reichen würde.
 
 ## Warum das Wasser so aussieht
 
@@ -22,7 +22,7 @@ Klares Wasser ist hier kein Zufall. In der Nähe drückt keine Flussmündung Sed
 
 ## Wo Limones auf einer Route auftaucht
 
-An zwei Stellen. Die VIP-Tagestour steuert diese Gruppe im Rahmen ihrer Inselrotation an. Verlässlicher noch eröffnen die Cayos Limones die Inseltour an Tag 2 jeder Übernachtung: Gegen 7:45 Uhr verlässt das Boot die Insel Richtung Limones und Wrackschnorcheln, gegen 8:30 Uhr geht es weiter zum Naturpool, bevor es zurück nach Cartí führt.
+Bei den Übernachtungen, nicht bei den Tagestouren. Keine der drei Tagestouren, die Sie auf dieser Website buchen, hält hier: Die VIP-Route etwa führt über Isla Hierva, Isla Perro Chico, die Piscina Natural und eine Guna-Gemeinde. Dafür eröffnen die Cayos Limones die Inseltour an Tag 2 jeder Übernachtung: Gegen 7:45 Uhr verlässt das Boot die Insel Richtung Limones und Wrackschnorcheln, gegen 8:30 Uhr geht es weiter zum Naturpool, bevor es zurück nach Cartí führt.
 
 ## Unbewohnt heißt unbewohnt
 
@@ -40,13 +40,13 @@ Auf diesen Inselchen gibt es keine Gemeinde, und daraus folgen zugleich ihr Reiz
 Das hängt von Tagesroute und Seegang ab, aber die Gruppe liegt kompakt genug, dass zwei oder drei Stopps bei einem Besuch der Normalfall sind und nicht die Ausnahme. Genau diese kurzen Sprünge sind der Grund, warum die Gruppe gewählt wird.
 
 ### Gehören die Cayos Limones zur Tagestour oder zur Übernachtung?
-Zu beidem. Die VIP-Tagestour nimmt diese Gruppe in ihre Inselrotation auf, und jede Übernachtung in einer Hütte beginnt hier ihre Inseltour an Tag 2, gegen 7:45 Uhr, vor dem Naturpool.
+Zur Übernachtung. Keine unserer Tagestouren hält in Limones; jede Übernachtung in einer Hütte beginnt hier ihre Inseltour an Tag 2, gegen 7:45 Uhr, vor dem Naturpool.
 
 ### Gibt es auf den Inselchen etwas — Essen, Wasser, Toiletten?
 Nein. Es sind unbewohnte Eilande ohne jede Infrastruktur. Mittagessen und Trinkwasser kommen mit der Tour, im Sand gibt es keinerlei Einrichtungen. Planen Sie den Stopp als Strand und Bad ein, nicht als Pause mit Komfort.
 
 ### Worin unterscheiden sich die Cayos Limones von den Cayos Holandeses?
-Limones liegt nah, ist schnell erreicht und lebt vom Wechsel zwischen mehreren kleinen Stränden. Cayos Holandeses liegt weit draußen, wird auf einer eigenen Tour mit früherer Abfahrt und Mindestgruppengröße angefahren und wird wegen der Riffqualität gewählt, nicht wegen der Strände. Es sind verschiedene Tage, nicht zwei Preise für denselben Tag.
+Limones liegt nah, ist schnell erreicht und lebt vom Wechsel zwischen mehreren kleinen Stränden. Cayos Holandeses liegt weit draußen, wird nur mit dem Privatboot und früherer Abfahrt angefahren und wird wegen der Riffqualität gewählt, nicht wegen der Strände. Es sind verschiedene Tage, nicht zwei Preise für denselben Tag.
 
 ### Lebt jemand auf den Cayos Limones?
 Es gibt keine dauerhafte Gemeinde, weshalb dort auch keine eigene Gemeindeabgabe erhoben wird. Die Eintrittsabgabe der Comarca Guna Yala gilt trotzdem für Sie als Besucher des Gebiets und wird an der Grenze gezahlt, bar oder mit Karte bei unserem Fahrer, nicht auf den Inselchen.

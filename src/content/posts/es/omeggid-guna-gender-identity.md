@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Omeggid: Cómo Reconoce la Sociedad Guna a Quienes Viven como Mujeres"
+tour: day_tour_vip
 excerpt: "Omeggid es la palabra guna para las personas identificadas como niños al nacer que crecen y viven como mujeres. Qué significa, qué dicen la antropología y las activistas gunas sobre su lugar en la comunidad, y qué palabras debería usar un visitante."
 heroImage: "/img/aldea-guna-atardecer.webp"
 publishedAt: 2026-10-13

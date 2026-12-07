@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "The Guna General Congress: How Guna Yala Actually Governs Itself"
+tour: day_tour_vip
 excerpt: "Two general congresses, a sagla in every community and a Fundamental Law of its own. Who decides what in Guna Yala, which Panamanian laws recognize it, and what it changes for you as a visitor."
 heroImage: "/img/calle-aldea-guna-yala.webp"
 publishedAt: 2026-05-11

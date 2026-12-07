@@ -50,7 +50,7 @@ const PREFIJO_TRAVEL: Record<string, string> = {
 };
 
 /** `texto` elige una frase propia en vez de la genérica del tipo de página. */
-type Destino = { sitio: 'full' | 'pty' | 'travel'; ruta: string; texto?: 'privado' | 'pareja' };
+type Destino = { sitio: 'full' | 'pty' | 'travel'; ruta: string; texto?: 'privado' | 'pareja' | 'chichime' };
 
 const DOMINIO = {
   full: 'https://sanblasfull.com',
@@ -89,12 +89,16 @@ const GUIAS: Record<string, Destino> = {
 /** Isla de esta web → su página comercial en sanblasfull.
  *  ⚠️ Los slugs NO coinciden siempre: aquí es `chichime` y allí `isla-chichime`.
  *  Solo están las islas que tienen página allí; las demás no se enlazan.
- *  ⚠️ Chichime va a la FICHA de isla (`/islas/`), no a `/pasadia/`: desde el
- *  04/12/2026 la recibe un solo tour, así que su página comercial deja de
- *  existir y pasa a ser un 301 a la ficha. Enlazar al 301 regala un salto. */
+ *  ⚠️ Chichime va a su página COMERCIAL (`/pasadia/isla-chichime`), con texto
+ *  propio: ninguno de los tres tours de un día de esta web para allí (decisión
+ *  del dueño, 07/12/2026), y Chichime se vende solo como tour dedicado en las
+ *  hermanas (`tour-oeste-de-san-blas` en sanblasfull). Hasta el 07/12 esto
+ *  apuntaba a la ficha porque se dio por hecho que la comercial iba a ser un
+ *  301; comprobado ese día, responde 200 con canonical propio en los 5
+ *  idiomas. Si algún día pasa a 301, vuelve a la ficha. */
 const ISLAS: Record<string, Destino> = {
   'perro-chico': { sitio: 'full', ruta: '/pasadia/isla-perro-chico' },
-  chichime: { sitio: 'full', ruta: '/islas/isla-chichime' },
+  chichime: { sitio: 'full', ruta: '/pasadia/isla-chichime', texto: 'chichime' },
   'isla-diablo': { sitio: 'full', ruta: '/pasadia/isla-diablo' },
   'isla-aguja': { sitio: 'full', ruta: '/pasadia/isla-aguja' },
   'isla-pelicano': { sitio: 'full', ruta: '/pasadia/isla-pelicano' },
@@ -102,42 +106,47 @@ const ISLAS: Record<string, Destino> = {
 
 /** El texto del enlace, escrito a mano en los 5 idiomas.
  *  Nada de traducción automática: es texto visible (regla 8 del proyecto). */
-const TEXTOS: Record<string, { guia: string; isla: string; pie: string; privado: string; pareja: string; pieTravel: string }> = {
+const TEXTOS: Record<string, { guia: string; isla: string; chichime: string; pie: string; privado: string; pareja: string; pieTravel: string }> = {
   en: {
-    guia: 'Check dates and prices on our booking site',
+    guia: 'Another take on this topic, from our sister site',
     isla: 'See which day tours stop at this island',
+    chichime: 'The day tour dedicated to Chichime',
     pie: 'Opens on our sister site',
     privado: "Book a private boat for your group online with San Blas Travel",
     pareja: "A private boat day for two, bookable online at San Blas Travel",
     pieTravel: "Our private-experiences brand",
   },
   es: {
-    guia: 'Consulta fechas y precios en nuestra web de reservas',
+    guia: 'Otra mirada sobre este tema, en nuestra web hermana',
     isla: 'Mira qué tours de un día paran en esta isla',
+    chichime: 'El tour de un día dedicado a Chichime',
     pie: 'Se abre en nuestra web hermana',
     privado: "Reserva en línea una lancha privada para tu grupo en San Blas Travel",
     pareja: "Un día en lancha privada para dos, con reserva en línea en San Blas Travel",
     pieTravel: "Nuestra marca de experiencias privadas",
   },
   de: {
-    guia: 'Termine und Preise auf unserer Buchungsseite',
+    guia: 'Ein anderer Blick auf dieses Thema, auf unserer Partnerseite',
     isla: 'Sieh, welche Tagestouren diese Insel anlaufen',
+    chichime: 'Die Tagestour, die ganz Chichime gewidmet ist',
     pie: 'Öffnet auf unserer Partnerseite',
     privado: "Ein Privatboot für eure Gruppe online buchen bei San Blas Travel",
     pareja: "Ein privater Bootstag zu zweit, online buchbar bei San Blas Travel",
     pieTravel: "Unsere Marke für private Erlebnisse · Seite auf Englisch",
   },
   fr: {
-    guia: 'Dates et tarifs sur notre site de réservation',
+    guia: 'Un autre regard sur ce sujet, sur notre site partenaire',
     isla: 'Voyez quelles excursions font escale sur cette île',
+    chichime: "L'excursion d'une journée consacrée à Chichime",
     pie: 'Ouvre sur notre site partenaire',
     privado: "Réservez en ligne un bateau privé pour votre groupe chez San Blas Travel",
     pareja: "Une journée en bateau privé à deux, réservable en ligne chez San Blas Travel",
     pieTravel: "Notre marque d'expériences privées · site en anglais",
   },
   'pt-br': {
-    guia: 'Veja datas e preços no nosso site de reservas',
+    guia: 'Outro olhar sobre este tema, no nosso site parceiro',
     isla: 'Veja quais passeios de um dia param nesta ilha',
+    chichime: 'O passeio de um dia dedicado a Chichime',
     pie: 'Abre no nosso site parceiro',
     privado: "Reserve on-line uma lancha privativa para o seu grupo na San Blas Travel",
     pareja: "Um dia de lancha privativa a dois, com reserva on-line na San Blas Travel",

@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Veleiro, Passeio Saindo da Cidade do Panamá ou Charter Privado? Três Jeitos de Chegar a San Blas"
+tour: day_tour_basico
 excerpt: "A travessia de veleiro saindo de Cartagena, o passeio saindo da Cidade do Panamá e o charter privado com tripulação terminam na mesma água, mas servem a objetivos diferentes. Uma tabela e um olhar honesto sobre cada um."
 heroImage: "/img/catamaran-atardecer-san-blas.webp"
 publishedAt: 2026-05-19

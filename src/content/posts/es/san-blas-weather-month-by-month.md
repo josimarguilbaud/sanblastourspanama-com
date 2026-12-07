@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "El clima de San Blas mes a mes: lluvia, mar y afluencia de gente"
+tour: day_tour_basico
 excerpt: "Una tabla mes a mes de San Blas: cuándo empieza y termina de verdad la temporada seca, cómo es la lluvia de la temporada verde sobre el agua, cuándo los feriados de Panamá llenan las lanchas y qué cambia el calendario en tu plato."
 heroImage: "/img/isla-turquesa-lanchas-san-blas.webp"
 publishedAt: 2026-05-15

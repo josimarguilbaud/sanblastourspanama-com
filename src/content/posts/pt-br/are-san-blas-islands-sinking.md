@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "As Ilhas de San Blas Estão Afundando? A Subida do Mar em Guna Yala, Explicada"
+tour: day_tour_vip
 excerpt: "As ilhas são baixas, o mar está subindo e uma comunidade guna já se mudou para o continente. O que as medições dizem, por que as ilhas de coral são tão expostas, o que isso significa para uma viagem e o que o visitante pode fazer."
 heroImage: "/img/muelle-isla-san-blas.webp"
 publishedAt: 2026-10-13
@@ -57,7 +58,7 @@ Essas decisões são tomadas pelas comunidades e seus congressos, não por gente
 
 ## As ilhas dos passeios vão desaparecer?
 
-Não em nenhum prazo que afete a viagem que você está planejando. Os cayos desabitados visitados nos passeios, como [Chichime](/pt-br/islands/chichime) ou os bancos de areia em volta da Piscina Natural, também são baixos e vão mudar ao longo das décadas. Mas ninguém publicou previsões ilha por ilha que possamos repetir com responsabilidade, e convém desconfiar de quem vende San Blas como um destino para "ver antes que desapareça". O quadro honesto é mais lento e mais sério: comunidades inteiras se adaptando, a um custo enorme, ao longo das próximas gerações.
+Não em nenhum prazo que afete a viagem que você está planejando. Os cayos desabitados visitados nos passeios, como [Perro Chico](/pt-br/islands/perro-chico) ou os bancos de areia em volta da Piscina Natural, também são baixos e vão mudar ao longo das décadas. Mas ninguém publicou previsões ilha por ilha que possamos repetir com responsabilidade, e convém desconfiar de quem vende San Blas como um destino para "ver antes que desapareça". O quadro honesto é mais lento e mais sério: comunidades inteiras se adaptando, a um custo enorme, ao longo das próximas gerações.
 
 Para ter o panorama de quantas ilhas existem e quantas são habitadas, comece por [quantas ilhas San Blas tem de verdade](/pt-br/blog/how-many-islands-does-san-blas-have).
 

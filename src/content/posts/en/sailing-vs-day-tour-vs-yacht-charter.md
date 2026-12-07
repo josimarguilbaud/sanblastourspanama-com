@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Sailing Trip, Day Tour or Yacht Charter? Three Ways Into San Blas Compared"
+tour: day_tour_basico
 excerpt: "A Cartagena sailing crossing, a tour from Panama City and a private crewed charter all end up in the same water, but they are built for different goals. One table and an honest look at each."
 heroImage: "/img/catamaran-atardecer-san-blas.webp"
 publishedAt: 2026-05-19

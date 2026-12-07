@@ -5,7 +5,7 @@ heroImage: "/img/paddle-velero-san-blas.webp"
 gallery: []
 bestFor: ["ilha-em-ilha", "mergulho-livre", "fotografia"]
 isInhabited: false
-relatedTourKeys: ["day_tour_vip"]
+relatedTourKeys: []
 seoTitle: "Cayos Limones, San Blas — De Cayo em Cayo"
 seoDescription: "Os Cayos Limones são um punhado de ilhotas desabitadas tão próximas que se visitam duas ou três numa tarde, na água mais clara do arquipélago."
 ---
@@ -14,7 +14,7 @@ Os Cayos Limones não são uma ilha. São um punhado de ilhotas pequenas e desab
 
 ## Ilha em ilha do jeito que deveria ser
 
-Entre a maioria das paradas de San Blas há uma travessia de verdade. Em Limones, não: você nada em frente a um cayo, sobe de volta, cinco minutos de lancha e nada em frente ao seguinte. É essa geografia que faz os roteiros premium preferirem esse grupo — ele encaixa várias praias realmente diferentes num trecho do dia que, em outro lugar, renderia uma só.
+Entre a maioria das paradas de San Blas há uma travessia de verdade. Em Limones, não: você nada em frente a um cayo, sobe de volta, cinco minutos de lancha e nada em frente ao seguinte. É essa geografia que faz o passeio de ilhas das estadias começar aqui — o grupo encaixa várias praias realmente diferentes num trecho do dia que, em outro lugar, renderia uma só.
 
 ## Por que a água tem essa cara
 
@@ -22,7 +22,7 @@ Aqui a água clara não é sorte. Não há foz de rio por perto empurrando sedim
 
 ## Onde Limones entra num roteiro
 
-Em dois lugares. O passeio VIP alcança esse grupo dentro do seu rodízio de ilhas. E, de forma mais constante, os Cayos Limones abrem o passeio de ilhas do Dia 2 de toda estadia em cabana: a lancha sai da ilha por volta das 7h45 rumo a Limones e ao snorkel do naufrágio, e segue para a Piscina Natural por volta das 8h30 antes de voltar para Cartí.
+Nas estadias, não nos passeios de um dia. Nenhum dos três passeios de um dia reservados neste site para aqui: o roteiro do VIP, por exemplo, passa por Isla Hierva, Isla Perro Chico, a Piscina Natural e uma comunidade Guna. Onde Limones aparece é na abertura do passeio de ilhas do Dia 2 de toda estadia em cabana: a lancha sai da ilha por volta das 7h45 rumo a Limones e ao snorkel do naufrágio, e segue para a Piscina Natural por volta das 8h30 antes de voltar para Cartí.
 
 ## Desabitado quer dizer desabitado
 
@@ -40,13 +40,13 @@ Nessas ilhotas não há comunidade, e daí vêm ao mesmo tempo o encanto e os li
 Depende da rota do dia e das condições do mar, mas o grupo é compacto o bastante para que duas ou três paradas numa mesma visita sejam a norma, e não a exceção. Justamente esses saltos curtos são o motivo de o grupo ser escolhido.
 
 ### Os Cayos Limones são do passeio de um dia ou da estadia?
-Dos dois. O passeio VIP inclui esse grupo no seu rodízio de ilhas, e toda estadia em cabana começa aqui o passeio de ilhas do Dia 2, por volta das 7h45, antes da Piscina Natural.
+Da estadia. Nenhum dos nossos passeios de um dia para em Limones; toda estadia em cabana começa aqui o passeio de ilhas do Dia 2, por volta das 7h45, antes da Piscina Natural.
 
 ### Há alguma coisa nas ilhotas — comida, água, banheiro?
 Não. São ilhotas desabitadas, sem infraestrutura de espécie alguma. O almoço e a água potável chegam com o passeio, e na areia não há serviços: encare a parada como praia e banho, não como pausa com comodidades.
 
 ### Qual a diferença entre os Cayos Limones e os Cayos Holandeses?
-Limones fica perto, se alcança rápido e é construído em torno de pular entre várias praias pequenas. Cayos Holandeses fica longe, é visitado no seu próprio passeio com saída mais cedo e grupo mínimo, e se escolhe pela qualidade do recife, não pelas praias. São dias diferentes, não dois preços do mesmo dia.
+Limones fica perto, se alcança rápido e é construído em torno de pular entre várias praias pequenas. Cayos Holandeses fica longe, só é visitado de lancha privada, com saída mais cedo, e se escolhe pela qualidade do recife, não pelas praias. São dias diferentes, não dois preços do mesmo dia.
 
 ### Alguém mora nos Cayos Limones?
 Não há comunidade permanente neles, e por isso não cobram uma entrada comunitária própria. A taxa de entrada da comarca de Guna Yala continua valendo para você como visitante do território, e é paga no controle de entrada, em espécie ou com cartão ao nosso motorista, não nas ilhotas.

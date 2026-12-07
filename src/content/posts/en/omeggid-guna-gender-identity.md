@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Omeggid: How Guna Society Recognises People Who Live as Women"
+tour: day_tour_vip
 excerpt: "Omeggid is the Guna word for people identified as boys at birth who grow up and live as women. What the word means, what anthropology and Guna activists say about their place in the community, and which words a visitor should use."
 heroImage: "/img/aldea-guna-atardecer.webp"
 publishedAt: 2026-10-13

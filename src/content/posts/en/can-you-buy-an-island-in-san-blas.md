@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Can You Buy an Island in San Blas? What Guna Law Actually Says"
+tour: day_tour_basico
 excerpt: "No outsider can buy, own or permanently lease an island in San Blas. Who does own the islands, the laws behind it, and what those 'island for sale' listings are really offering."
 heroImage: "/img/banco-arena-san-blas.webp"
 publishedAt: 2026-10-13

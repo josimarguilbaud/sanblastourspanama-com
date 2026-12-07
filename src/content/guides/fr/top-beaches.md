@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-09-02
 title: "Les Plus Belles Plages de San Blas"
+tour: day_tour_isla_diablo
 heroImage: "/img/playa-caminata-san-blas.webp"
 relatedGuideSlugs: ["snorkeling-diving", "best-time-to-visit"]
 relatedIslandSlugs: ["perro-grande", "isla-aguja", "piscina-natural"]

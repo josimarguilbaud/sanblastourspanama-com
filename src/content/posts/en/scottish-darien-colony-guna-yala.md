@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "The Scottish Darien Colony: Scotland's Lost Settlement in Guna Yala"
+tour: day_tour_vip
 excerpt: "In 1698 Scotland tried to plant a trading colony on the Guna coast. It lasted less than two years, cost thousands of lives and helped push Scotland into union with England. Where it was, how the Guna fit in and what is left."
 heroImage: "/img/veleros-atardecer-san-blas.webp"
 publishedAt: 2026-10-13

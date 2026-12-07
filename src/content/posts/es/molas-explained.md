@@ -1,6 +1,7 @@
 ---
 updatedAt: 2026-10-13
 title: "Las molas explicadas: cómo las hacen las mujeres guna, qué significan y cómo comprar una"
+tour: day_tour_vip
 excerpt: "Una mola no es un diseño de souvenir: es el panel delantero o trasero de la blusa de una mujer guna, cortado y cosido a mano en capas. Cómo funciona la técnica, por qué se volvió política en 1925 y cómo comprar una bien."
 heroImage: "/img/calle-aldea-guna-yala.webp"
 publishedAt: 2026-04-05
