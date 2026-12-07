@@ -23,7 +23,7 @@ Nous vendons les deux formules, ce texte n'est donc pas un plaidoyer pour l'une 
 | Repas | Déjeuner avec une boisson | Petit-déjeuner, déjeuner et dîner |
 | Où vous dormez | Votre hôtel en ville | Une cabane sur l'île, choisie par type |
 | Électricité et wifi | De retour à l'hôtel le soir | Peu ou pas d'électricité, pas de wifi |
-| Retour en ville | Entre 18 h 00 et 19 h 30 | Vers 13 h 00–13 h 30 le dernier jour |
+| Retour en ville | Entre 18 h 30 et 19 h 30 | Vers 13 h 00–13 h 30 le dernier jour |
 
 Les prix de chaque excursion et de chaque type de cabane figurent sur notre [page des prix](/fr/prices) ; ils évoluent, c'est pourquoi nous les tenons là plutôt qu'ici.
 

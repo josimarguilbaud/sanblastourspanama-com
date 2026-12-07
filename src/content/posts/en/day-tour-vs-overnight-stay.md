@@ -23,7 +23,7 @@ We sell both formats, so this is not a pitch for one over the other. Both are go
 | Meals | Lunch with a drink | Breakfast, lunch and dinner |
 | Where you sleep | Your hotel in the city | A cabin on the island, chosen by type |
 | Electricity and wifi | Back at the hotel by evening | Little or no electricity, no wifi |
-| Back in the city | Between 6:00 and 7:30 PM | Around 1:00–1:30 PM on the last day |
+| Back in the city | Between 6:30 and 7:30 PM | Around 1:00–1:30 PM on the last day |
 
 Prices for every day tour and every cabin type are on our [prices page](/prices); they change, so we keep them there rather than here.
 

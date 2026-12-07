@@ -6,7 +6,7 @@ gallery:
   - "/img/turistas-piscina-natural-san-blas.webp"
 bestFor: ["snorkeling", "day-trip", "photography", "families"]
 isInhabited: true
-relatedTourKeys: ["day_tour_basico", "day_tour_vip"]
+relatedTourKeys: ["day_tour_basico"]
 seoTitle: "Chichime Island, San Blas: Walk Between Two Cays"
 seoDescription: "Chichime is two palm-covered cays split by a channel you can wade at low tide, with a Guna village and a shallow reef for first-time snorkelers."
 ---
@@ -27,7 +27,7 @@ The reef starts just off the shore and stays shallow, which is what a first-time
 
 ## Getting to Chichime
 
-Chichime sits toward the western edge of the archipelago and is reached like every other island here: pickup in Panama City between 5:00 and 5:45 AM, roughly two and a half hours by 4x4 to the Carti embarkation point, then a speedboat out. Most Classic and VIP day-tour itineraries from Carti include a Chichime stop, usually paired with a second nearby cay so you can compare two very different islands in one day.
+Chichime sits toward the western edge of the archipelago and is reached like every other island here: pickup in Panama City between 5:00 and 5:45 AM, roughly two and a half hours by 4x4 to the Carti embarkation point, then a speedboat out. Most Classic day-tour itineraries from Carti include a Chichime stop, usually paired with a second nearby cay so you can compare two very different islands in one day.
 
 ## Good to know
 

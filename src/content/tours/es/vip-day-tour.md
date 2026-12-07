@@ -21,7 +21,7 @@ No todos los operadores lo dicen claro, así que lo decimos nosotros: el VIP es 
 - ✅ Todo lo del [Tour Clásico](/es/tours/classic-day-tour) — transporte, la Piscina Natural, almuerzo con bebida
 - ✅ **Snorkel guiado en arrecife**, normalmente sobre el barco hundido de [Perro Chico](/es/islands/perro-chico)
 - ✅ Una parada en **comunidad Guna**, donde las molas se hacen y se venden por las propias artesanas
-- ✅ Más paradas en total que el itinerario Clásico
+- ✅ La ruta: Isla Hierva, el barco hundido de Perro Chico, la Piscina Natural y una comunidad Guna
 - ✅ Equipo de snorkel incluido (lleva tu máscara si te importa que calce bien)
 - ⛔ Impuesto de entrada a Guna Yala (se paga aparte, en efectivo o con tarjeta al conductor — el monto está en nuestras [preguntas frecuentes](/es/faq))
 

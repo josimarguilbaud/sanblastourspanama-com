@@ -21,7 +21,7 @@ Not every operator is upfront about this, so we will be: VIP is a **different ro
 - ✅ Everything in the [Classic Day Tour](/tours/classic-day-tour) — transport, the Natural Pool, lunch with a drink
 - ✅ **Guided reef snorkeling**, usually over the shipwreck at [Perro Chico](/islands/perro-chico)
 - ✅ A stop at a **Guna community**, where molas are made and sold by the artisans themselves
-- ✅ More stops overall than the Classic itinerary
+- ✅ The route: Isla Hierva, the Perro Chico wreck, the Natural Pool and a Guna community
 - ✅ Snorkel gear included (bring your own mask if you're particular about fit)
 - ⛔ Guna Yala community entry tax (paid separately, in cash or by card to the driver — see our [FAQ](/faq) for the amount)
 

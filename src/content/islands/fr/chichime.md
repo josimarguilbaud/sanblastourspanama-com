@@ -6,7 +6,7 @@ gallery:
   - "/img/turistas-piscina-natural-san-blas.webp"
 bestFor: ["plongee-libre", "excursion-journee", "photographie", "familles"]
 isInhabited: true
-relatedTourKeys: ["day_tour_basico", "day_tour_vip"]
+relatedTourKeys: ["day_tour_basico"]
 seoTitle: "Chichime, San Blas — Deux Îlots et un Chenal"
 seoDescription: "Chichime, ce sont deux îlots de cocotiers séparés par un chenal traversable à pied à marée basse, avec un village guna et un récif pour débutants."
 ---
@@ -27,7 +27,7 @@ Le récif commence juste devant le rivage et reste peu profond, exactement ce do
 
 ## Comment rejoindre Chichime
 
-Chichime se trouve vers l'extrémité occidentale de l'archipel et s'atteint comme toutes les îles d'ici : prise en charge à Panama City entre 5h00 et 5h45, environ deux heures et demie de 4x4 jusqu'au point d'embarquement de Cartí, puis un bateau rapide. La plupart des itinéraires de la journée Classique et de la journée VIP au départ de Cartí incluent un arrêt à Chichime, souvent associé à un second îlot voisin pour comparer deux îles très différentes dans la même journée.
+Chichime se trouve vers l'extrémité occidentale de l'archipel et s'atteint comme toutes les îles d'ici : prise en charge à Panama City entre 5h00 et 5h45, environ deux heures et demie de 4x4 jusqu'au point d'embarquement de Cartí, puis un bateau rapide. La plupart des itinéraires de la journée Classique au départ de Cartí incluent un arrêt à Chichime, souvent associé à un second îlot voisin pour comparer deux îles très différentes dans la même journée.
 
 ## Bon à savoir
 

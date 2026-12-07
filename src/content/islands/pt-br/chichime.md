@@ -6,7 +6,7 @@ gallery:
   - "/img/turistas-piscina-natural-san-blas.webp"
 bestFor: ["mergulho-livre", "passeio-de-um-dia", "fotografia", "familias"]
 isInhabited: true
-relatedTourKeys: ["day_tour_basico", "day_tour_vip"]
+relatedTourKeys: ["day_tour_basico"]
 seoTitle: "Chichime, San Blas — Dois Cayos e um Canal"
 seoDescription: "Chichime são dois cayos de coqueiros separados por um canal que se atravessa a pé na maré baixa, com vila Guna e recife raso para iniciantes."
 ---
@@ -27,7 +27,7 @@ O recife começa logo em frente à margem e se mantém raso, que é exatamente o
 
 ## Como chegar a Chichime
 
-Chichime fica na ponta oeste do arquipélago e se alcança como qualquer outra ilha daqui: embarque na Cidade do Panamá entre 5h00 e 5h45, cerca de duas horas e meia de 4x4 até o ponto de embarque de Cartí e depois lancha rápida. A maioria dos roteiros do passeio Clássico e do VIP saindo de Cartí inclui parada em Chichime, quase sempre combinada com outro cayo próximo para comparar duas ilhas bem diferentes no mesmo dia.
+Chichime fica na ponta oeste do arquipélago e se alcança como qualquer outra ilha daqui: embarque na Cidade do Panamá entre 5h00 e 5h45, cerca de duas horas e meia de 4x4 até o ponto de embarque de Cartí e depois lancha rápida. A maioria dos roteiros do passeio Clássico saindo de Cartí inclui parada em Chichime, quase sempre combinada com outro cayo próximo para comparar duas ilhas bem diferentes no mesmo dia.
 
 ## Bom saber
 

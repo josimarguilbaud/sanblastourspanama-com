@@ -23,7 +23,7 @@ Vendemos os dois formatos, então isto não é uma defesa de um deles. Os dois s
 | Refeições | Almoço com uma bebida | Café da manhã, almoço e jantar |
 | Onde você dorme | No seu hotel na cidade | Numa cabana na ilha, escolhida por tipo |
 | Energia e wi-fi | De volta ao hotel à noite | Pouca ou nenhuma energia, sem wi-fi |
-| Volta à cidade | Entre 18:00 e 19:30 | Por volta de 13:00–13:30 no último dia |
+| Volta à cidade | Entre 18:30 e 19:30 | Por volta de 13:00–13:30 no último dia |
 
 Os preços de cada passeio e de cada tipo de cabana estão na nossa [página de preços](/pt-br/prices); eles mudam, por isso ficam lá e não aqui.
 

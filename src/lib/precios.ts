@@ -79,6 +79,8 @@ export const TOURS_DIA: PrecioTourDia[] = [
 
 /**
  * Cayos Holandeses, solo en lancha privada (decisión del dueño, 04/12/2026).
+ * El precio por lancha quedó en $1.450 el 06/12/2026, el mismo que cobra el
+ * catálogo de sanblastravel (`cayos-holandeses-private`).
  *
  * La travesía es la más larga del archipiélago y ya no sale en compartido: se
  * vende la lancha entera, con un precio por grupo de hasta `maxPersonas`. Esta
@@ -98,7 +100,7 @@ export const HOLANDESES_PRIVADO = {
   tourKey: 'day_tour_cayos_holandeses',
   slug: 'dutch-cays-day-tour',
   /** USD por la lancha entera, no por persona. */
-  porGrupo: 1500,
+  porGrupo: 1450,
   maxPersonas: 6,
   /** Hora de recogida en el hotel, antes que el resto por la travesía. */
   recogida: '4:30',

@@ -23,7 +23,7 @@ Wir bieten beide Formate an, das hier ist also kein Plädoyer für eines davon. 
 | Mahlzeiten | Mittagessen mit einem Getränk | Frühstück, Mittag- und Abendessen |
 | Wo Sie schlafen | In Ihrem Hotel in der Stadt | In einer Hütte auf der Insel, nach Typ gebucht |
 | Strom und WLAN | Abends zurück im Hotel | Wenig oder kein Strom, kein WLAN |
-| Zurück in der Stadt | Zwischen 18:00 und 19:30 Uhr | Gegen 13:00–13:30 Uhr am letzten Tag |
+| Zurück in der Stadt | Zwischen 18:30 und 19:30 Uhr | Gegen 13:00–13:30 Uhr am letzten Tag |
 
 Die Preise jeder Tagestour und jedes Hüttentyps stehen auf unserer [Preisseite](/de/prices); sie ändern sich, deshalb führen wir sie dort und nicht hier.
 
