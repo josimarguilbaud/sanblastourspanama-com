@@ -15,7 +15,7 @@ San Blas is built for snorkelling and not for scuba diving, and knowing that bef
 
 - **The Perro Chico shipwreck.** A sunken vessel lying in water shallow enough for complete beginners, now an artificial reef thick with coral growth and reef fish. It is the single most requested stop in the archipelago, and usually a short swim from the boat or the beach.
 - **The Natural Pool.** Less a snorkel site than a wade: a sandbar where the water sits around waist height and the pale bottom makes starfish easy to spot. It suits nervous swimmers and children better than any reef does.
-- **Cayos Holandeses (the Dutch Cays).** The best-preserved reef in San Blas, protected by nothing more sophisticated than distance — fewer boats make the longer crossing. It is included on select tours, which depart earlier to allow for the run out.
+- **Cayos Holandeses.** The best-preserved reef in San Blas, protected by nothing more sophisticated than distance — fewer boats make the longer crossing. It is included on select tours, which depart earlier to allow for the run out.
 
 ## Gear: what to expect and what to bring
 
@@ -29,7 +29,7 @@ The honest answer is that **standard San Blas day tours and overnight stays do n
 
 ## Choosing a tour if the reef is the point
 
-If snorkelling is a pleasant part of a wider day, the VIP itinerary includes guided reef snorkelling at Perro Chico alongside the Natural Pool and a Guna community stop. If reef quality is the *reason* for the trip, the Dutch Cays tour is the one — it costs you an earlier alarm and carries a minimum group size, and it puts you on the least-trafficked coral in Guna Yala. Our [tours page](/tours) sets out which itinerary includes what.
+If snorkelling is a pleasant part of a wider day, the VIP itinerary includes guided reef snorkelling at Perro Chico alongside the Natural Pool and a Guna community stop. If reef quality is the *reason* for the trip, the Cayos Holandeses tour is the one — it costs you an earlier alarm and carries a minimum group size, and it puts you on the least-trafficked coral in Guna Yala. Our [tours page](/tours) sets out which itinerary includes what.
 
 ## Practical tips for the water
 
@@ -58,7 +58,7 @@ Off Perro Chico, in the Isla Perro group. The hull rests in shallow water just o
 
 ### Which tour has the best snorkelling?
 
-The Dutch Cays tour, without much argument — it reaches the most remote and best-preserved reef in San Blas. It requires an earlier departure and a minimum group size. The VIP day tour is the strongest option for guided snorkelling closer to shore.
+The Cayos Holandeses tour, without much argument — it reaches the most remote and best-preserved reef in San Blas. It requires an earlier departure and a minimum group size. The VIP day tour is the strongest option for guided snorkelling closer to shore.
 
 ### Do children snorkel too?
 

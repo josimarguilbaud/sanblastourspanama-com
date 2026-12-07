@@ -38,7 +38,7 @@ Nadar com desenvoltura em mar aberto e experiência suficiente para que máscara
 Se você é exigente com o caimento, sim. Às vezes há equipamento emprestado, mas caimento garantido não, e uma máscara que entra água estraga justamente o que você veio buscar. Coletes salva-vidas são obrigatórios em qualquer lancha, de todo modo.
 
 ### Por que a saída é mais cedo que a dos outros passeios?
-Porque a travessia até os Dutch Cays é bem mais longa. Essa madrugada é o que compra água calma e recife vazio; sair no horário normal deixaria você lá na parte mais cheia e mais agitada do dia.
+Porque a travessia até os Cayos Holandeses é bem mais longa. Essa madrugada é o que compra água calma e recife vazio; sair no horário normal deixaria você lá na parte mais cheia e mais agitada do dia.
 
 ### Alguém do grupo nada mal — pode ir?
 Pode, mas avise antes para montarmos o dia em torno disso. As paradas mais rasas e o banco de areia da Piscina Natural, onde se caminha em vez de nadar, mantêm a pessoa na água enquanto o resto do grupo está sobre o recife.

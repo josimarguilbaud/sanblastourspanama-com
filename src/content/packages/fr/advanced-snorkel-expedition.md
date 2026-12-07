@@ -3,11 +3,11 @@ name: "Expédition Snorkeling & Récif Avancée"
 tagline: "Les récifs les plus éloignés, pour un groupe déjà familier avec les bases"
 duration: "2 jours / 1 nuit"
 heroImage: "/img/snorkel-aereo-arrecife-san-blas.webp"
-highlights: ["Récif reculé des Dutch Cays", "Snorkeling sur l'épave inclus", "Bateau privé jusqu'au récif lointain", "Départ plus matinal pour des conditions plus calmes"]
+highlights: ["Récif reculé des Cayos Holandeses", "Snorkeling sur l'épave inclus", "Bateau privé jusqu'au récif lointain", "Départ plus matinal pour des conditions plus calmes"]
 relatedTourSlugs: ["dutch-cays-day-tour", "overwater-cabin-overnight"]
 relatedIslandSlugs: ["cayos-holandeses", "perro-chico"]
 seoTitle: "San Blas pour Amateurs de Snorkeling Confirmés"
-seoDescription: "Un forfait snorkeling à San Blas pour les groupes qui veulent prioriser le temps dans l'eau : le récif reculé des Dutch Cays, l'épave de Perro Chico."
+seoDescription: "Un forfait snorkeling à San Blas pour les groupes qui veulent prioriser le temps dans l'eau : le récif reculé des Cayos Holandeses, l'épave de Perro Chico."
 ---
 
 Personne ne réserve ceci comme premier voyage dans les Caraïbes. Ceux qui le demandent ont déjà fait du snorkeling ailleurs — Bocas, le Belize, les Keys, ou une excursion classique à San Blas il y a quelques années — et sont rentrés avec la même remarque : trop d'arrêts, pas assez d'eau.
@@ -38,7 +38,7 @@ Nager avec aisance en eau libre, et assez d'expérience pour que masque et tuba 
 Si vous êtes exigeant sur l'ajustement, oui. Du matériel est parfois fourni, un ajustement garanti non, et un masque qui prend l'eau gâche précisément ce pour quoi vous êtes venu. Les gilets de sauvetage sont obligatoires sur tous les bateaux de toute façon.
 
 ### Pourquoi le départ est-il plus matinal ?
-Parce que la traversée vers les Dutch Cays est nettement plus longue. Ce départ tôt vous achète une eau calme et un récif vide ; partir à l'heure habituelle vous y déposerait au moment le plus fréquenté et le plus agité de la journée.
+Parce que la traversée vers les Cayos Holandeses est nettement plus longue. Ce départ tôt vous achète une eau calme et un récif vide ; partir à l'heure habituelle vous y déposerait au moment le plus fréquenté et le plus agité de la journée.
 
 ### Quelqu'un de notre groupe nage mal — peut-il venir ?
 Oui, mais prévenez-nous pour que la journée soit construite autour. Les arrêts moins profonds et le banc de sable de la Piscine Naturelle, où l'on marche au lieu de nager, le gardent dans l'eau pendant que le reste du groupe est sur le récif.
