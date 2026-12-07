@@ -29,7 +29,7 @@ For travelers who care more about having a cay to themselves than about a perfec
 - **Boat traffic on the popular cays** — heaviest in dry season, thinnest around the middle of the year.
 - **Booking pressure** — dry-season dates disappear first, especially weekends and holiday periods.
 - **Water temperature and island greenery** — effectively unchanged all year.
-- **Departure times** — identical in both seasons: pickup runs 5:00–5:45 AM, and around 4:30 AM for the longer Dutch Cays route.
+- **Departure times** — identical in both seasons: pickup runs 5:00–5:45 AM, and around 4:30 AM for the longer Cayos Holandeses route.
 
 ## Planning around the weather rather than fearing it
 

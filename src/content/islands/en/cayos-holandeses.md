@@ -1,5 +1,5 @@
 ---
-name: "Dutch Cays (Cayos Holandeses)"
+name: "Cayos Holandeses"
 sector: "Cayos Holandeses"
 heroImage: "/img/agua-esmeralda-palmeras-san-blas.webp"
 gallery: []
@@ -18,7 +18,7 @@ What protects this reef is exactly what makes it awkward to reach. Fewer boats m
 
 ## How you get out there
 
-Because of the extra distance, the Dutch Cays run on their own rules, and all three are worth knowing before you commit:
+Because of the extra distance, the Cayos Holandeses run on their own rules, and all three are worth knowing before you commit:
 
 - **Pickup around 4:30 AM**, earlier than the 5:00–5:45 AM standard for every other day tour, because the boat crossing is longer.
 - **Private boat only.** There is no shared departure: the [boat is booked whole](/tours/dutch-cays-day-tour) for your group, at one price whether you are two or six.
@@ -40,13 +40,13 @@ Be honest about your priority. If reef quality is the whole reason you are going
 
 ## Frequently asked questions
 
-### Why does the Dutch Cays tour leave so early?
+### Why does the Cayos Holandeses tour leave so early?
 Pickup is around 4:30 AM because the boat crossing from Carti out to Cayos Holandeses is considerably longer than to the islands nearer the mainland. Starting earlier is what makes it possible to reach the reef, spend real time in the water, and still be back in Panama City the same night.
 
 ### Can I join a shared boat to Cayos Holandeses?
-No. Because of the extra distance, the Dutch Cays only sail as a private boat, booked whole for your group. There is no shared departure to wait for, and no minimum to reach. If you are one to three people, the VIP day tour is the shared option, with a per-person price.
+No. Because of the extra distance, the Cayos Holandeses only sail as a private boat, booked whole for your group. There is no shared departure to wait for, and no minimum to reach. If you are one to three people, the VIP day tour is the shared option, with a per-person price.
 
-### How is the Dutch Cays boat priced?
+### How is the Cayos Holandeses boat priced?
 Per boat, not per person: one price for a group of up to six, whatever the ages, so there is no child rate on top. It is priced that way because the cost of the day is driven by the crossing rather than by the number of seats. The current figure is on the [tour page](/tours/dutch-cays-day-tour).
 
 ### Is Cayos Holandeses worth it compared with the VIP day tour?

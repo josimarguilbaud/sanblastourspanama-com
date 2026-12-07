@@ -1,5 +1,5 @@
 ---
-name: "Dutch Cays Private Boat (Cayos Holandeses)"
+name: "Cayos Holandeses Private Boat"
 category: "day-tour"
 tagline: "The farthest, most pristine reef in San Blas — on a boat that is only yours"
 heroImage: "/img/agua-esmeralda-palmeras-san-blas.webp"
@@ -16,7 +16,7 @@ Ask any San Blas guide which trip has the best snorkeling and this is the answer
 
 ## Why it only sails private
 
-The crossing out to the Dutch Cays is the longest in the archipelago, and it burns the same fuel and the same hours whether the boat carries two people or six. As a shared tour, a date only went ahead once enough strangers had booked it. Now the boat is sold whole: one price for your group, on the date you choose.
+The crossing out to the Cayos Holandeses is the longest in the archipelago, and it burns the same fuel and the same hours whether the boat carries two people or six. As a shared tour, a date only went ahead once enough strangers had booked it. Now the boat is sold whole: one price for your group, on the date you choose.
 
 - **No minimum to reach** — the boat goes with you, whether you are two or six.
 - **Nobody on board you didn't bring** — the guide's attention, the stops and the time in the water belong to your group.
@@ -45,7 +45,7 @@ If you are one to three people, the price per head climbs quickly. The [VIP Day 
 
 ## Frequently asked questions
 
-### Can I still join a shared Dutch Cays tour?
+### Can I still join a shared Cayos Holandeses tour?
 
 No. Because the crossing costs the same with two people on board or six, a shared departure depended on strangers booking the same date, and a date could stay unconfirmed until the last moment. The private boat leaves on the date you pick, weather permitting.
 
@@ -55,7 +55,7 @@ Up to six. The price is the same whether you are two or six, so a full boat is t
 
 ### Why is pickup so much earlier than the other tours?
 
-The boat crossing to the Dutch Cays is considerably longer than to the closer island groups, and the sea is calmer earlier in the day. Starting at around 4:30 AM is what makes it possible to get out there, spend real time in the water, and still be back the same evening.
+The boat crossing to the Cayos Holandeses is considerably longer than to the closer island groups, and the sea is calmer earlier in the day. Starting at around 4:30 AM is what makes it possible to get out there, spend real time in the water, and still be back the same evening.
 
 ### Will the boat ride make me seasick?
 

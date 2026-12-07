@@ -33,7 +33,7 @@ Most San Blas cays are tiny. [Perro Grande](/islands/perro-grande) is the genuin
 
 ## Best quiet, premium stop: Isla Pelícano
 
-Set further out toward the Dutch Cays, [Isla Pelícano](/islands/isla-pelicano) sees fewer boats and clearer water than the cays near the mainland, and it carries a small piece of pop-culture fame from its appearance in Netflix's *Money Heist*. The extra boat time means it usually turns up on VIP or private itineraries.
+Set further out toward the Cayos Holandeses, [Isla Pelícano](/islands/isla-pelicano) sees fewer boats and clearer water than the cays near the mainland, and it carries a small piece of pop-culture fame from its appearance in Netflix's *Money Heist*. The extra boat time means it usually turns up on VIP or private itineraries.
 
 ## The one that is not a beach at all
 
@@ -55,7 +55,7 @@ Isla Aguja, for calm shallow water and a short boat transfer, and the Natural Po
 
 ### Which San Blas island appeared in Money Heist?
 
-Isla Pelícano, known by its Guna name Isla Gorgidub, was used as a filming location for the Netflix series. It sits further out toward the Dutch Cays, so reaching it usually means a VIP or private itinerary.
+Isla Pelícano, known by its Guna name Isla Gorgidub, was used as a filming location for the Netflix series. It sits further out toward the Cayos Holandeses, so reaching it usually means a VIP or private itinerary.
 
 ### Are San Blas beaches crowded?
 

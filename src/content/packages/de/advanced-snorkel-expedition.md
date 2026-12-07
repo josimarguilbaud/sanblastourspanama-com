@@ -3,7 +3,7 @@ name: "Fortgeschrittene Schnorchel- & Riff-Expedition"
 tagline: "Die entferntesten Riffe, für eine Gruppe, die die Grundlagen bereits kennt"
 duration: "2 Tage / 1 Nacht"
 heroImage: "/img/snorkel-aereo-arrecife-san-blas.webp"
-highlights: ["Entlegenes Riff der Dutch Cays", "Schiffswrack-Schnorcheln inklusive", "Privatboot zum fernen Riff", "Frühere Abfahrt für ruhigere Bedingungen"]
+highlights: ["Entlegenes Riff der Cayos Holandeses", "Schiffswrack-Schnorcheln inklusive", "Privatboot zum fernen Riff", "Frühere Abfahrt für ruhigere Bedingungen"]
 relatedTourSlugs: ["dutch-cays-day-tour", "overwater-cabin-overnight"]
 relatedIslandSlugs: ["cayos-holandeses", "perro-chico"]
 seoTitle: "San Blas für erfahrene Schnorchler"
@@ -38,7 +38,7 @@ Sicheres Schwimmen im offenen Wasser und genug Erfahrung, dass Maske und Schnorc
 Wenn Ihnen die Passform wichtig ist, ja. Ausrüstung wird manchmal gestellt, eine garantierte Passform nicht, und eine undichte Maske ruiniert genau das, wofür Sie gekommen sind. Schwimmwesten sind auf jedem Boot ohnehin Pflicht.
 
 ### Warum ist die Abholung früher als bei anderen Touren?
-Weil die Überfahrt zu den Dutch Cays deutlich länger ist. Der frühe Start kauft Ihnen ruhiges Wasser und ein leeres Riff; zur normalen Zeit loszufahren hieße, zur vollsten und welligsten Tageszeit dort anzukommen.
+Weil die Überfahrt zu den Cayos Holandeses deutlich länger ist. Der frühe Start kauft Ihnen ruhiges Wasser und ein leeres Riff; zur normalen Zeit loszufahren hieße, zur vollsten und welligsten Tageszeit dort anzukommen.
 
 ### Jemand in unserer Gruppe schwimmt schlecht — kann er trotzdem mit?
 Ja, aber sagen Sie es vorher, damit wir den Tag darum herum bauen. Flachere Stopps und die Sandbank des Natural Pool, wo man watet statt schwimmt, halten die Person im Wasser, während der Rest der Gruppe über dem Riff ist.

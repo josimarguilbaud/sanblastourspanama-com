@@ -23,7 +23,7 @@ export const navShortcuts: Record<Locale, { islands: NavItem[]; tours: NavItem[]
       { href: '/islands/chichime', label: 'Chichime Island' },
       { href: '/islands/isla-diablo', label: 'Isla Diablo' },
       { href: '/islands/perro-chico', label: 'Perro Chico (Shipwreck)' },
-      { href: '/islands/cayos-holandeses', label: 'Dutch Cays' },
+      { href: '/islands/cayos-holandeses', label: 'Cayos Holandeses' },
       { href: '/islands/piscina-natural', label: 'The Natural Pool' },
       { href: '/islands', label: 'View all islands →' },
     ],
@@ -31,7 +31,7 @@ export const navShortcuts: Record<Locale, { islands: NavItem[]; tours: NavItem[]
       { href: '/tours/classic-day-tour', label: 'Classic Day Tour' },
       { href: '/tours/vip-day-tour', label: 'VIP Day Tour' },
       { href: '/tours/isla-diablo-day-tour', label: 'Isla Diablo Tour' },
-      { href: '/tours/dutch-cays-day-tour', label: 'Dutch Cays Private Boat' },
+      { href: '/tours/dutch-cays-day-tour', label: 'Cayos Holandeses Private Boat' },
       { href: '/tours/overwater-cabin-overnight', label: 'Overnight Stays' },
       { href: '/yachts', label: '★ Private Yacht Charters' },
       { href: '/tours', label: 'View all tours →' },
@@ -75,7 +75,7 @@ export const navShortcuts: Record<Locale, { islands: NavItem[]; tours: NavItem[]
   de: {
     islands: [
       { href: '/islands/chichime', label: 'Chichime-Insel' },
-      { href: '/islands/isla-diablo', label: 'Isla Diablo (Teufelsinsel)' },
+      { href: '/islands/isla-diablo', label: 'Isla Diablo' },
       { href: '/islands/perro-chico', label: 'Perro Chico (Schiffswrack)' },
       { href: '/islands/cayos-holandeses', label: 'Cayos Holandeses' },
       { href: '/islands/piscina-natural', label: 'Der Natürliche Pool' },
@@ -129,7 +129,7 @@ export const navShortcuts: Record<Locale, { islands: NavItem[]; tours: NavItem[]
   'pt-br': {
     islands: [
       { href: '/islands/chichime', label: 'Ilha Chichime' },
-      { href: '/islands/isla-diablo', label: 'Isla Diablo (Ilha do Diabo)' },
+      { href: '/islands/isla-diablo', label: 'Isla Diablo' },
       { href: '/islands/perro-chico', label: 'Perro Chico (naufrágio)' },
       { href: '/islands/cayos-holandeses', label: 'Cayos Holandeses' },
       { href: '/islands/piscina-natural', label: 'A Piscina Natural' },

@@ -14,7 +14,7 @@ San Blas is not a big-animal destination, and any page that promises you turtles
 ## What lives in the shallows
 
 - **Reef fish** are the constant. Parrotfish, sergeant majors, angelfish and damselfish turn up on almost any snorkel stop, and are densest around coral patches and the sunken hull at Perro Chico, where structure gives them somewhere to live.
-- **Coral** in San Blas includes both hard and soft formations. The healthiest sections are consistently the ones furthest from the mainland and from daily boat traffic, which is why the Dutch Cays reef has the reputation it does.
+- **Coral** in San Blas includes both hard and soft formations. The healthiest sections are consistently the ones furthest from the mainland and from daily boat traffic, which is why the Cayos Holandeses reef has the reputation it does.
 - **Starfish** are the signature of the sandy shallows, above all at the Natural Pool, where the bottom is pale, the water is waist-deep and they are visible without swimming at all.
 - **Rays** rest on sandy bottoms near reef edges. They are seen most often around Perro Chico and Isla Diablo, but seen is the operative word — they are not a scheduled item.
 

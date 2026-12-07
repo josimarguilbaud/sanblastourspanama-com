@@ -3,7 +3,7 @@ name: "Isla Perro Chico"
 sector: "Isla Perro"
 heroImage: "/img/barco-hundido-snorkel-san-blas.webp"
 gallery: []
-bestFor: ["snorkel", "barco-hundido", "pasadia"]
+bestFor: ["snorkel", "barco-hundido", "tour-de-un-dia"]
 isInhabited: false
 relatedTourKeys: ["day_tour_basico", "day_tour_vip"]
 seoTitle: "Guía de Isla Perro Chico: El Barco Hundido, Explicado"

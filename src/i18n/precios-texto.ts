@@ -142,7 +142,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     },
 
     privado: {
-      nombre: 'Dutch Cays, private boat',
+      nombre: 'Cayos Holandeses, private boat',
       unidad: 'per group of up to {holandesesMax}',
       texto:
         'The farthest reef in San Blas only sails as a private boat: one price for the whole boat, not per person, which is why it sits outside the table above. You book it on WhatsApp.',
@@ -209,7 +209,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       {
         titulo: 'Your group size, in one case only',
         texto:
-          'Every day-tour price is per person, so travelling as a couple costs the same per head as travelling as a group of eight. The one exception is the Dutch Cays: the crossing is so long that it only sails as a private boat, priced per group of up to {holandesesMax}, so a full boat works out far cheaper per head than a half-empty one.',
+          'Every day-tour price is per person, so travelling as a couple costs the same per head as travelling as a group of eight. The one exception is the Cayos Holandeses: the crossing is so long that it only sails as a private boat, priced per group of up to {holandesesMax}, so a full boat works out far cheaper per head than a half-empty one.',
       },
       {
         titulo: 'Which cabin, not which island',
@@ -236,7 +236,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     faq: [
       {
         q: 'How much does a San Blas tour cost per person?',
-        a: 'From ${diaDesde} to ${diaHasta} per person for a full day trip out of Panama City. The Dutch Cays only sail as a private boat, at ${holandesesGrupo} for a group of up to {holandesesMax}. Sleeping on an island starts at ${nocheDesde} per person per night. The Guna Yala comarca tax is paid separately at the border: ${impExtranjero} for foreigners, ${impResidente} for residents.',
+        a: 'From ${diaDesde} to ${diaHasta} per person for a full day trip out of Panama City. The Cayos Holandeses only sail as a private boat, at ${holandesesGrupo} for a group of up to {holandesesMax}. Sleeping on an island starts at ${nocheDesde} per person per night. The Guna Yala comarca tax is paid separately at the border: ${impExtranjero} for foreigners, ${impResidente} for residents.',
       },
       {
         q: 'Is the Guna Yala tax included in the tour price?',

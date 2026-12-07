@@ -21,7 +21,7 @@ Total door-to-door time for a day tour is around **14 hours**, which is why it i
 
 ## What time you need to be ready
 
-Be downstairs and ready from **5:00 AM**. If you have booked the Dutch Cays (Cayos Holandeses) route, that moves earlier — around **4:30 AM** — because the boat leg is considerably longer. The convoy cannot wait for a late passenger without pushing back everyone else's day, so a missed pickup is genuinely a missed tour.
+Be downstairs and ready from **5:00 AM**. If you have booked the Cayos Holandeses route, that moves earlier — around **4:30 AM** — because the boat leg is considerably longer. The convoy cannot wait for a late passenger without pushing back everyone else's day, so a missed pickup is genuinely a missed tour.
 
 ## Pickup zones
 
@@ -49,7 +49,7 @@ About 2.5 hours by 4x4 to the Carti embarkation point, plus a speedboat crossing
 
 ### What time is the pickup?
 
-Between 5:00 and 5:45 AM for standard day tours and overnight stays, and around 4:30 AM for the longer Dutch Cays route. Be ready from the start of the window rather than the end.
+Between 5:00 and 5:45 AM for standard day tours and overnight stays, and around 4:30 AM for the longer Cayos Holandeses route. Be ready from the start of the window rather than the end.
 
 ### Do I need my passport to enter San Blas?
 

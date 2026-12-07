@@ -4,7 +4,7 @@ sector: "Cayos Chichime"
 heroImage: "/img/palmeras-playa-virgen-san-blas.webp"
 gallery:
   - "/img/turistas-piscina-natural-san-blas.webp"
-bestFor: ["snorkel", "pasadia", "fotografia", "familias"]
+bestFor: ["snorkel", "tour-de-un-dia", "fotografia", "familias"]
 isInhabited: true
 relatedTourKeys: []
 seoTitle: "Isla Chichime, San Blas: Cruza a Pie Entre 2 Cayos"
