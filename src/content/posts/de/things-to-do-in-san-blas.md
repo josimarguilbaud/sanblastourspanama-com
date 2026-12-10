@@ -113,7 +113,7 @@ Wer das vorher weiß, erspart sich Enttäuschungen.
 - **Kein Gerätetauchen mit Flaschen.** Schnorcheln von der Oberfläche aus ist der Weg, die Riffe zu sehen.
 - **Keine Resorts, keine Beach Clubs, kein Nachtleben.** Unterkunft heißt hier einfache, von Guna geführte Hütten.
 - **Kein WLAN auf den Inseln**, und Handyempfang, auf den Sie sich nicht verlassen können.
-- **Keine Geldautomaten oder Kartenterminals.** Bargeld für Extras und Souvenirs; die Eintrittssteuer der Comarca kann bar oder mit Karte bei unserem Fahrer bezahlt werden.
+- **Keine Geldautomaten oder Kartenterminals.** Bargeld für Extras und Souvenirs; die Eintrittssteuer der Comarca kann bar oder mit Karte bei unserem Fahrer gegen 7 % Gebühr bezahlt werden.
 - **Keine Garantie für eine bestimmte Insel.** Die Routen hängen vom Wetter und vom Seegang des Tages ab, und Aufenthalte werden nach Hüttentyp bestätigt.
 - **Seesterne nicht anfassen, keine Kokosnüsse pflücken**, und keine Fotos von Menschen, ohne vorher zu fragen.
 
@@ -160,7 +160,7 @@ Alle zwanzig Bewertungen finden Sie auf unserer [Bewertungsseite](/de/reviews).
 
 - **Mitnehmen:** biologisch abbaubare Sonnencreme, einen Hut, ein Handtuch, einen wasserdichten Packsack und Ihre eigene Maske, falls Sie eine haben; unsere [Packliste](/de/guides/what-to-pack) nennt den Rest.
 - **Bargeld:** kleine Scheine für Molas, Kokosnüsse und Getränke; in der Comarca gibt es keine Geldautomaten.
-- **Eintrittssteuer der Comarca:** wird bei der Ankunft in Guna Yala bezahlt, bar oder mit Karte bei unserem Fahrer, getrennt von der Tour.
+- **Eintrittssteuer der Comarca:** wird bei der Ankunft in Guna Yala bezahlt, bar oder mit Karte bei unserem Fahrer gegen 7 % Gebühr, getrennt von der Tour.
 - **Dokumente:** Ihr Reisepass oder Ausweis im Original; eine Fotokopie wird an der Kontrollstelle nicht akzeptiert.
 - **Kinder:** Babys bis vier Jahre sitzen auf dem Schoß eines Elternteils und belegen keinen Platz; auf den Booten tragen alle eine Schwimmweste.
 - **Zeiten:** Abholung ab 5:00 Uhr, Rückkehr zwischen etwa 18:30 und 19:30 Uhr; die Online-Buchung für den nächsten Tag schließt um 19:30 Uhr Ortszeit Panama.

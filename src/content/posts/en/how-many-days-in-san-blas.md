@@ -135,7 +135,7 @@ Three travellers who slept on the islands, in their own words:
 ## Overnight stays in San Blas in practice
 
 - **What is included:** the shared round-trip 4x4 from Panama City, the shared boat transfers, the cabin you choose, breakfast, lunch and dinner, a tour to two more islands, the Piscina Natural, island entry and use of its facilities, and a local guide.
-- **What is not included:** drinks and snacks, snorkel gear, tips, and the comarca entry tax, which you pay in cash or by card to our driver.
+- **What is not included:** drinks and snacks, snorkel gear, tips, and the comarca entry tax, which you pay in cash or by card to our driver with a 7% card fee.
 - **What to bring:** your original passport or residency card, enough cash for the whole stay (there are no ATMs and the islands do not take cards), a swimsuit and towel, light clothes, water sandals, biodegradable sunscreen and insect repellent, a camera or phone with a power bank, and, if you like, a small cooler.
 - **Times:** pickup at 5:00 AM on the first day, arrival at Cartí around 7:30 AM; on the last day, back in Panama City between 11:00 AM and 1:30 PM; late check-out until roughly 3:00 to 3:30 PM for a small per-person fee.
 - **Booking rules:** one to three nights; booked by cabin type, with the island confirmed by availability; at least 60 days' notice; a 50% deposit today and the rest on the day.

@@ -135,7 +135,7 @@ Drei Reisende, die auf den Inseln geschlafen haben, mit ihren eigenen Worten:
 ## Übernachtungen in San Blas in der Praxis
 
 - **Inbegriffen:** der gemeinsame 4x4 hin und zurück ab Panama-Stadt, die gemeinsamen Bootstransfers, die gewählte Hütte, Frühstück, Mittag- und Abendessen, eine Tour zu zwei weiteren Inseln, die Piscina Natural, der Eintritt auf die Insel und die Nutzung ihrer Einrichtungen sowie ein örtlicher Guide.
-- **Nicht inbegriffen:** Getränke und Snacks, Schnorchelausrüstung, Trinkgelder und die Eintrittssteuer der Comarca, die Sie bar oder mit Karte bei unserem Fahrer bezahlen.
+- **Nicht inbegriffen:** Getränke und Snacks, Schnorchelausrüstung, Trinkgelder und die Eintrittssteuer der Comarca, die Sie bar oder mit Karte bei unserem Fahrer gegen 7 % Gebühr bezahlen.
 - **Mitnehmen:** Ihren Originalreisepass oder Ihre Aufenthaltskarte, genug Bargeld für den ganzen Aufenthalt (es gibt keine Geldautomaten, und auf den Inseln werden keine Karten angenommen), Badesachen und Handtuch, leichte Kleidung, Wassersandalen, biologisch abbaubare Sonnencreme und Mückenschutz, eine Kamera oder das Handy mit Powerbank und, wenn Sie möchten, eine kleine Kühlbox.
 - **Zeiten:** Abholung um 5:00 Uhr am ersten Tag, Ankunft in Cartí gegen 7:30 Uhr; am letzten Tag zurück in Panama-Stadt zwischen 11:00 und 13:30 Uhr; später Check-out bis etwa 15:00 oder 15:30 Uhr gegen eine kleine Gebühr pro Person.
 - **Buchungsregeln:** eine bis drei Nächte; gebucht wird nach Hüttentyp, die Insel wird nach Verfügbarkeit bestätigt; mindestens 60 Tage Vorlauf; heute zahlen Sie eine Anzahlung von 50 %, den Rest am Reisetag.

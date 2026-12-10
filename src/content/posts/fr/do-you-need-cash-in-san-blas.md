@@ -9,7 +9,7 @@ seoTitle: "Espèces à San Blas : Ce Que l'On Paie Selon le Voyage"
 seoDescription: "Aucun distributeur à Guna Yala, aucun terminal sur les îles. Ce que l'on paie en espèces en excursion, en séjour ou en voilier, et où retirer avant."
 ---
 
-**Oui. Guna Yala n'a pas de distributeur et les îles n'ont pas de terminal de paiement, donc tout ce que vous dépensez dans la comarca se paie en dollars américains, en espèces. La seule dépense fixe est la taxe d'entrée — 22 $ pour les étrangers, 7 $ pour les résidents du Panama — qui n'est comprise dans aucun prix d'excursion et, sur nos excursions, peut aussi se régler par carte au chauffeur. Le reste dépend de votre venue : pour une journée, quelques nuits ou en voilier.**
+**Oui. Guna Yala n'a pas de distributeur et les îles n'ont pas de terminal de paiement, donc tout ce que vous dépensez dans la comarca se paie en dollars américains, en espèces. La seule dépense fixe est la taxe d'entrée — 22 $ pour les étrangers, 7 $ pour les résidents du Panama — qui n'est comprise dans aucun prix d'excursion et, sur nos excursions, peut aussi se régler par carte au chauffeur, avec des frais de 7 %. Le reste dépend de votre venue : pour une journée, quelques nuits ou en voilier.**
 
 ## Pourquoi il n'y a ni distributeur ni terminal de carte
 
@@ -33,7 +33,7 @@ Deux remarques sur ce tableau. Lors des excursions d'une journée qui incluent d
 
 Chaque visiteur paie la taxe d'entrée de la comarca au poste de contrôle de la route d'accès : **22 $ pour les étrangers et 7 $ pour les résidents du Panama** qui présentent un passeport ou une carte de résident. Les enfants de moins de 10 ans en sont exemptés. Elle se paie par personne, pas par groupe, et s'ajoute à ce que vous avez payé pour l'excursion.
 
-Sur nos excursions, le chauffeur peut aussi l'encaisser par carte, mais considérez cela comme une solution de secours et prévoyez-la en espèces, comptée par personne en petites coupures, pour que l'arrêt au contrôle dure une minute. La taxe va aux autorités guna, pas à l'opérateur ; [où va la taxe communautaire](/fr/blog/where-does-community-tax-go) explique qui la perçoit et ce qu'elle finance.
+Sur nos excursions, le chauffeur peut aussi l'encaisser par carte, avec des frais de 7 %, mais considérez cela comme une solution de secours et prévoyez-la en espèces, comptée par personne en petites coupures, pour que l'arrêt au contrôle dure une minute. La taxe va aux autorités guna, pas à l'opérateur ; [où va la taxe communautaire](/fr/blog/where-does-community-tax-go) explique qui la perçoit et ce qu'elle finance.
 
 ## Excursion d'une journée : à quoi servent vraiment les espèces
 
@@ -69,7 +69,7 @@ Non. Il n'y a aucun distributeur à Guna Yala, ni sur les îles ni le long de la
 
 ### Peut-on payer par carte sur les îles de San Blas ?
 
-Pas sur les îles. Boissons, en-cas, artisanat et pourboires se règlent uniquement en espèces. Sur nos excursions, la taxe d'entrée peut aussi être payée par carte au chauffeur au poste de contrôle, mais l'avoir en espèces reste le plan le plus sûr.
+Pas sur les îles. Boissons, en-cas, artisanat et pourboires se règlent uniquement en espèces. Sur nos excursions, la taxe d'entrée peut aussi être payée par carte au chauffeur au poste de contrôle, avec des frais de 7 %, mais l'avoir en espèces reste le plan le plus sûr.
 
 ### Quelle monnaie utilise-t-on à San Blas ?
 

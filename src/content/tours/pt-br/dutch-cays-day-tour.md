@@ -33,7 +33,7 @@ O dia passa por Isla Tortuga, Banedup e Isla Estrella, com uma parada na Piscina
 - ✅ Guia Guna experiente
 - ✅ Equipamento de snorkel e coletes salva-vidas
 - ✅ Almoço com bebida
-- ⛔ Taxa comunitária de Guna Yala (paga separadamente, em dinheiro ou com cartão ao motorista)
+- ⛔ Taxa comunitária de Guna Yala (paga separadamente, em dinheiro ou com cartão ao motorista, com uma taxa de 7%)
 
 ## Para quem é este passeio
 

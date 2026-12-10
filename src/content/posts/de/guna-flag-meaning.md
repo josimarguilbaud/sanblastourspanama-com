@@ -124,7 +124,7 @@ Drei Reisende darüber, was ihnen geblieben ist:
 - **Wann Sie sie am ehesten sehen.** Am 25. Februar, dem Tag der Dule-Revolution und Feiertag in der Comarca; bei Festen der Gemeinschaften; in Kongresshäusern.
 - **Fotos.** Flaggen, Gebäude und Straßen dürfen Sie fotografieren; Menschen nur mit ihrer Erlaubnis, wie unser [Leitfaden zur Guna-Kultur](/de/guides/guna-culture) erklärt.
 - **Online.** Wenn Sie ein Bild posten, beschriften Sie es mit dem, was es ist – die Guna-Flagge –, damit der Zusammenhang mit dem Bild mitreist.
-- **Bei der VIP-Tagestour.** Inbegriffen: Abholung an Ihrem Hotel in Panama-Stadt um 05:00 Uhr, 4x4 und Boot, Mittagessen mit einem Getränk, Schnorchelausrüstung, ein Guna-Guide und der Halt in der Gemeinschaft. Nicht inbegriffen: die Eintrittssteuer der Comarca, bar oder mit Karte bei unserem Fahrer zu zahlen, sowie alles, was Sie kaufen. Nehmen Sie kleine Scheine für Molas mit. Zurück an Ihrem Hotel sind Sie zwischen 18:30 und 19:30 Uhr.
+- **Bei der VIP-Tagestour.** Inbegriffen: Abholung an Ihrem Hotel in Panama-Stadt um 05:00 Uhr, 4x4 und Boot, Mittagessen mit einem Getränk, Schnorchelausrüstung, ein Guna-Guide und der Halt in der Gemeinschaft. Nicht inbegriffen: die Eintrittssteuer der Comarca, bar oder mit Karte bei unserem Fahrer gegen 7 % Gebühr zu zahlen, sowie alles, was Sie kaufen. Nehmen Sie kleine Scheine für Molas mit. Zurück an Ihrem Hotel sind Sie zwischen 18:30 und 19:30 Uhr.
 
 ## Quellen
 

@@ -113,7 +113,7 @@ Being clear about this saves disappointment.
 - **No scuba diving with tanks.** Snorkelling from the surface is the way to see the reefs.
 - **No resorts, beach clubs or nightlife.** Accommodation means simple, Guna-run cabins.
 - **No Wi-Fi on the islands**, and cell signal you cannot rely on.
-- **No ATMs or card terminals.** Cash for extras and souvenirs; the comarca entry tax can go in cash or by card to our driver.
+- **No ATMs or card terminals.** Cash for extras and souvenirs; the comarca entry tax can go in cash or by card to our driver with a 7% card fee.
 - **No guarantee of a specific island.** Routes depend on the weather and the sea on the day, and stays are confirmed by cabin type.
 - **No touching the starfish, no picking coconuts**, and no photos of people without asking.
 
@@ -160,7 +160,7 @@ All twenty reviews are on our [reviews page](/reviews).
 
 - **Bring:** biodegradable sunscreen, a hat, a towel, a dry bag and your own mask if you have one; our [packing list](/guides/what-to-pack) has the rest.
 - **Cash:** small bills for molas, coconuts and drinks; there are no ATMs in the comarca.
-- **Comarca entry tax:** paid on arrival in Guna Yala, in cash or by card to our driver, separately from the tour.
+- **Comarca entry tax:** paid on arrival in Guna Yala, in cash or by card to our driver with a 7% card fee, separately from the tour.
 - **Documents:** your original passport or ID; a photocopy is not accepted at the checkpoint.
 - **Children:** babies up to four ride on a parent's lap and do not take a seat; life jackets are worn on the boats by everyone.
 - **Timing:** pickup from 5:00 AM, back between about 6:30 and 7:30 PM; online booking for the next day closes at 7:30 PM, Panama time.

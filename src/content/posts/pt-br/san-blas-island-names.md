@@ -136,7 +136,7 @@ Saber se um dia basta, ou se uma noite nas ilhas vale a pena para você, é just
 ## O Passeio VIP de Um Dia na prática
 
 - **O que está incluído:** o 4x4 de ida e volta desde o seu hotel na Cidade do Panamá, a lancha, quatro paradas (Isla Hierva, Isla Perro Chico, Piscina Natural e uma comunidade guna), o snorkel guiado ao longo do naufrágio com equipamento, um almoço típico, um guia guna bilíngue e coletes salva-vidas.
-- **O que não está:** a taxa de entrada da comarca, paga em dinheiro ou com cartão ao nosso motorista; toalhas e tudo o que você comprar nas ilhas.
+- **O que não está:** a taxa de entrada da comarca, paga em dinheiro ou com cartão ao nosso motorista, com uma taxa de 7%; toalhas e tudo o que você comprar nas ilhas.
 - **O que levar:** o seu passaporte original ou carteira de residente (cópias não são aceitas no posto de controle), notas pequenas, protetor solar biodegradável, toalha e uma bolsa estanque. Não há caixa eletrônico na comarca, e as bancas das ilhas não aceitam cartão; [precisa de dinheiro em espécie em San Blas?](/pt-br/blog/do-you-need-cash-in-san-blas) diz quanto levar.
 - **Horários:** busca às 05:00 no seu hotel; volta à cidade entre 18h30 e 19h30.
 - **Reserva:** você pode reservar para o dia seguinte até as 19h30, horário do Panamá. Hoje você paga um sinal fixo por pessoa, e o restante no dia do passeio.

@@ -61,7 +61,7 @@ Martínez Mauri notes that, in practice, the Congress has regulated through fees
 
 - **Amount:** $22 per foreign visitor, $7 for Panamanian residents who show a passport or residency card. Children under 10 are exempt.
 - **When and where:** on the day you travel, at the comarca checkpoint on the road in, before you reach the port of Cartí.
-- **How:** in cash, ideally counted out per person in small bills. On our tours the driver can also take it by card, as our [prices page](/prices) explains.
+- **How:** in cash, ideally counted out per person in small bills. On our tours the driver can also take it by card with a 7% fee, as our [prices page](/prices) explains.
 - **Not in any tour price:** on our tours or anyone else's, because it is not the operator's money.
 
 What else to carry in cash, and for which kind of trip, is covered in [do you need cash in San Blas?](/blog/do-you-need-cash-in-san-blas).

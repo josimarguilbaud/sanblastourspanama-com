@@ -136,7 +136,7 @@ Savoir si une journée suffit, ou si une nuit sur les îles en vaut la peine pou
 ## L'Excursion VIP d'une journée en pratique
 
 - **Ce qui est compris :** le 4x4 aller-retour depuis votre hôtel de Panama City, le bateau, quatre arrêts (Isla Hierva, Isla Perro Chico, Piscina Natural et une communauté guna), le snorkeling guidé le long de l'épave avec l'équipement, un déjeuner typique, un guide guna bilingue et les gilets de sauvetage.
-- **Ce qui ne l'est pas :** la taxe d'entrée de la comarca, payée en espèces ou par carte à notre chauffeur ; les serviettes et tout ce que vous achetez sur les îles.
+- **Ce qui ne l'est pas :** la taxe d'entrée de la comarca, payée en espèces ou par carte à notre chauffeur, avec des frais de 7 % ; les serviettes et tout ce que vous achetez sur les îles.
 - **À emporter :** votre passeport original ou votre carte de résident (les copies sont refusées au poste de contrôle), des petites coupures, une crème solaire biodégradable, une serviette et un sac étanche. Il n'y a pas de distributeur dans la comarca et les étals des îles n'acceptent pas les cartes ; [faut-il des espèces à San Blas ?](/fr/blog/do-you-need-cash-in-san-blas) vous dit combien prévoir.
 - **Horaires :** prise en charge à 05:00 à votre hôtel ; retour en ville entre 18 h 30 et 19 h 30.
 - **Réservation :** vous pouvez réserver pour le lendemain jusqu'à 19 h 30, heure du Panama. Aujourd'hui, vous payez un acompte fixe par personne, et le reste le jour de l'excursion.

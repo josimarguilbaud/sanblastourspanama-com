@@ -32,7 +32,7 @@ Publicamos ele inteiro, porque "quais ilhas eu vou ver" não deveria continuar s
 - ✅ Visita a comunidade Guna
 - ✅ Almoço com bebida
 - ⛔ Snorkel guiado no recife (exclusivo do nosso [passeio VIP](/pt-br/tours/vip-day-tour))
-- ⛔ Taxa comunitária de Guna Yala (paga separadamente, em dinheiro ou com cartão ao motorista)
+- ⛔ Taxa comunitária de Guna Yala (paga separadamente, em dinheiro ou com cartão ao motorista, com uma taxa de 7%)
 
 ## Como se compara ao VIP
 

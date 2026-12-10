@@ -40,7 +40,7 @@ La veille au soir devient donc la vraie échéance. Quelques habitudes aident :
 - **Chargez votre téléphone à 100 % et votre batterie externe aussi.** La route est la première étape d’une longue journée, et le téléphone la passera à chercher un réseau.
 - **Passez en mode avion quand le réseau disparaît.** Un téléphone qui cherche une couverture vide sa batterie bien plus vite qu’un téléphone qui a cessé d’essayer, et cette batterie, vous la voudrez plus tard pour les photos.
 
-Une chose sur la route concerne tout de même un paiement : la taxe d’entrée de la comarca est perçue en chemin, et elle peut se payer en espèces ou par carte à notre chauffeur. Le [guide des espèces](/fr/blog/do-you-need-cash-in-san-blas) explique ce qu’il faut prévoir d’autre ; pour cet article, l’essentiel est que vous n’avez pas besoin d’un téléphone qui capte pour cela.
+Une chose sur la route concerne tout de même un paiement : la taxe d’entrée de la comarca est perçue en chemin, et elle peut se payer en espèces ou par carte à notre chauffeur, avec des frais de 7 %. Le [guide des espèces](/fr/blog/do-you-need-cash-in-san-blas) explique ce qu’il faut prévoir d’autre ; pour cet article, l’essentiel est que vous n’avez pas besoin d’un téléphone qui capte pour cela.
 
 ## Y a-t-il du réseau ou du wifi au port de Cartí ?
 
@@ -155,7 +155,7 @@ Si c’est cette partie qui vous attire, notre formule de [détox numérique](/f
 ## Encadré pratique : un séjour, côté connexion
 
 - **Inclus dans chaque séjour :** transport aller-retour en 4x4 depuis votre hébergement à Panama City, transferts en bateau, votre cabane, petit-déjeuner, déjeuner et dîner, une excursion vers deux autres îles, un arrêt à la Piscina Natural et un guide guna.
-- **Non inclus :** boissons et en-cas, alcool, la taxe de la comarca (en espèces ou par carte à notre chauffeur), équipement de snorkeling et affaires personnelles comme serviettes et savon.
+- **Non inclus :** boissons et en-cas, alcool, la taxe de la comarca (en espèces ou par carte à notre chauffeur, avec des frais de 7 %), équipement de snorkeling et affaires personnelles comme serviettes et savon.
 - **À emporter pour la connexion :** une batterie externe chargée, une lampe frontale, un sac étanche ou une housse étanche, des téléchargements hors ligne et une montre. Des espèces pour les extras, comme l’explique le [guide des espèces](/fr/blog/do-you-need-cash-in-san-blas).
 - **Horaires :** prise en charge de 5 h à 5 h 45, Cartí vers 8 h 30, l’île vers 9 h 30, dîner à 18 h, petit-déjeuner à 7 h et retour à Panama City vers 13 h ou 13 h 30 le dernier jour. Les séjours vont d’une à trois nuits.
 - **Ce qu’il vaut mieux ne pas prévoir :** un appel vidéo, une échéance de travail en direct ou une recharge complète chaque soir.

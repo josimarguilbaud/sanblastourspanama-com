@@ -136,7 +136,7 @@ Ob ein Tag reicht oder ob sich für Sie eine Nacht auf den Inseln lohnt, ist das
 ## Die VIP Tagestour in der Praxis
 
 - **Inklusive:** 4x4 hin und zurück ab Ihrem Hotel in Panama-Stadt, das Boot, vier Halte (Isla Hierva, Isla Perro Chico, Piscina Natural und eine Guna-Gemeinde), das geführte Schnorcheln am Wrack mit Ausrüstung, ein typisches Mittagessen, ein zweisprachiger Guna-Guide und Schwimmwesten.
-- **Nicht inklusive:** die Eintrittssteuer der Comarca, bar oder mit Karte bei unserem Fahrer zu zahlen; Handtücher und alles, was Sie auf den Inseln kaufen.
+- **Nicht inklusive:** die Eintrittssteuer der Comarca, bar oder mit Karte bei unserem Fahrer gegen 7 % Gebühr zu zahlen; Handtücher und alles, was Sie auf den Inseln kaufen.
 - **Mitbringen:** Ihren Originalpass oder Ihre Aufenthaltskarte (Kopien werden am Kontrollpunkt nicht akzeptiert), kleine Scheine, biologisch abbaubare Sonnencreme, ein Handtuch und einen wasserdichten Beutel. In der Comarca gibt es keine Geldautomaten, und die Stände auf den Inseln nehmen keine Karten; [Braucht man Bargeld in San Blas?](/de/blog/do-you-need-cash-in-san-blas) sagt Ihnen, wie viel.
 - **Zeiten:** Abholung um 05:00 Uhr am Hotel; zurück in der Stadt zwischen 18:30 und 19:30 Uhr.
 - **Buchung:** Für den nächsten Tag können Sie bis 19:30 Uhr panamaischer Zeit buchen. Heute zahlen Sie eine feste Anzahlung pro Person, den Rest am Tourtag.

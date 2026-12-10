@@ -124,7 +124,7 @@ Three travelers on what stayed with them:
 - **When you are most likely to see it.** On 25 February, Dule Revolution Day, a public holiday in the comarca; at community celebrations; at congress houses.
 - **Photos.** Flags, buildings and streets are fine to photograph; people only with their permission, as our [Guna culture guide](/guides/guna-culture) explains.
 - **Online.** If you post a picture, caption it as what it is, the Guna flag, so the context travels with the image.
-- **On the VIP Day Tour.** Included: pickup at your Panama City hotel at 05:00, the 4x4 and the boat, lunch with a drink, snorkel gear, a Guna guide and the community stop. Not included: the comarca entry tax, paid in cash or by card to our driver, and anything you buy. Bring small bills for molas. You are back at your hotel between 6:30 and 7:30 PM.
+- **On the VIP Day Tour.** Included: pickup at your Panama City hotel at 05:00, the 4x4 and the boat, lunch with a drink, snorkel gear, a Guna guide and the community stop. Not included: the comarca entry tax, paid in cash or by card to our driver with a 7% card fee, and anything you buy. Bring small bills for molas. You are back at your hotel between 6:30 and 7:30 PM.
 
 ## Sources
 

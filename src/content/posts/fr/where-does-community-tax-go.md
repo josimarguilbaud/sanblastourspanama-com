@@ -61,7 +61,7 @@ Martínez Mauri note qu'en pratique, le Congrès a régulé par les droits et le
 
 - **Montant :** 22 $ par visiteur étranger, 7 $ pour les résidents du Panama qui présentent un passeport ou une carte de résident. Les enfants de moins de 10 ans sont exemptés.
 - **Quand et où :** le jour du voyage, au poste de contrôle de la comarca sur la route d'accès, avant d'arriver au port de Cartí.
-- **Comment :** en espèces, idéalement comptées par personne en petites coupures. Sur nos excursions, le chauffeur peut aussi l'encaisser par carte, comme l'explique notre [page des prix](/fr/prices).
+- **Comment :** en espèces, idéalement comptées par personne en petites coupures. Sur nos excursions, le chauffeur peut aussi l'encaisser par carte, avec des frais de 7 %, comme l'explique notre [page des prix](/fr/prices).
 - **Comprise dans aucun prix d'excursion :** ni chez nous ni ailleurs, car ce n'est pas l'argent de l'opérateur.
 
 Ce qu'il faut emporter d'autre en espèces, et pour quel type de voyage, est traité dans [faut-il des espèces à San Blas ?](/fr/blog/do-you-need-cash-in-san-blas).

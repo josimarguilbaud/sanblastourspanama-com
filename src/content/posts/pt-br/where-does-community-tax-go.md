@@ -61,7 +61,7 @@ Martínez Mauri observa que, na prática, o Congresso regulou por meio de taxas 
 
 - **Valor:** US$ 22 por visitante estrangeiro, US$ 7 para residentes no Panamá que mostrem passaporte ou carteira de residente. Menores de 10 anos são isentos.
 - **Quando e onde:** no dia da viagem, no posto de controle da comarca na estrada de acesso, antes de chegar ao porto de Cartí.
-- **Como:** em espécie, de preferência contado por pessoa em notas pequenas. Nos nossos passeios o motorista também pode cobrá-la no cartão, como explica nossa [página de preços](/pt-br/prices).
+- **Como:** em espécie, de preferência contado por pessoa em notas pequenas. Nos nossos passeios o motorista também pode cobrá-la no cartão, com uma taxa de 7%, como explica nossa [página de preços](/pt-br/prices).
 - **Não está em nenhum preço de passeio:** nem nos nossos nem nos de ninguém, porque não é dinheiro do operador.
 
 O que mais levar em espécie, e para qual tipo de viagem, está em [precisa de dinheiro em espécie em San Blas?](/pt-br/blog/do-you-need-cash-in-san-blas).

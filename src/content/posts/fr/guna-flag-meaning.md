@@ -124,7 +124,7 @@ Trois voyageurs racontent ce qui leur est resté :
 - **Quand vous avez le plus de chances de le voir.** Le 25 février, Jour de la révolution Dule et jour férié dans la comarca ; lors des fêtes communautaires ; dans les maisons du congrès.
 - **Photos.** Vous pouvez photographier les drapeaux, les bâtiments et les rues ; les personnes seulement avec leur accord, comme l’explique notre [guide de la culture guna](/fr/guides/guna-culture).
 - **En ligne.** Si vous publiez une image, légendez-la avec ce qu’elle est, le drapeau guna, pour que le contexte voyage avec la photo.
-- **Avec le tour VIP d’une journée.** Inclus : prise en charge à votre hôtel de Panama City à 05:00, 4x4 et bateau, déjeuner avec une boisson, équipement de snorkeling, un guide guna et l’arrêt dans la communauté. Non inclus : la taxe d’entrée de la comarca, à payer en espèces ou par carte à notre chauffeur, et tout ce que vous achetez. Prévoyez de petites coupures pour les molas. Le retour à votre hôtel se fait entre 18 h 30 et 19 h 30.
+- **Avec le tour VIP d’une journée.** Inclus : prise en charge à votre hôtel de Panama City à 05:00, 4x4 et bateau, déjeuner avec une boisson, équipement de snorkeling, un guide guna et l’arrêt dans la communauté. Non inclus : la taxe d’entrée de la comarca, à payer en espèces ou par carte à notre chauffeur, avec des frais de 7 %, et tout ce que vous achetez. Prévoyez de petites coupures pour les molas. Le retour à votre hôtel se fait entre 18 h 30 et 19 h 30.
 
 ## Sources
 

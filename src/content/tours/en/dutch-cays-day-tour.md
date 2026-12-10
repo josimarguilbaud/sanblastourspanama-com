@@ -33,7 +33,7 @@ The day takes in Isla Tortuga, Banedup and Isla Estrella, plus a stop at the Pis
 - ✅ An experienced Guna guide
 - ✅ Snorkel gear and life jackets
 - ✅ Lunch with a drink
-- ⛔ Guna Yala community entry tax (paid separately, in cash or by card to the driver)
+- ⛔ Guna Yala community entry tax (paid separately, in cash or by card to the driver with a 7% card fee)
 
 ## Who this trip is for
 

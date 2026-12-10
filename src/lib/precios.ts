@@ -136,7 +136,8 @@ export const CABANAS: PrecioCabana[] = [
  * El impuesto de entrada a la comarca de Guna Yala, por persona.
  *
  * ⚠️ **No va incluido en ningún precio** y se paga en la frontera de Guna Yala,
- * en efectivo o con tarjeta al conductor. Es la queja número uno de quien no lo
+ * en efectivo o con tarjeta al conductor con un recargo del 7 %
+ * (`RECARGO_TARJETA_PCT`). Es la queja número uno de quien no lo
  * sabía, así que la página lo dice donde no se pueda pasar por alto.
  *
  * La tarifa de residente exige pasaporte panameño o carné de residencia.

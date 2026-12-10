@@ -149,7 +149,7 @@ Weitere Stimmen, ungekürzt, finden Sie auf unserer [Bewertungsseite](/de/review
 
 - **Ausgangspunkt:** Jede Route startet an der Anlegestelle von Cartí; wie Sie dorthin kommen, erklärt unser Ratgeber [So kommen Sie nach San Blas](/de/guides/how-to-get-to-san-blas).
 - **Abholung und Rückkehr:** ab 5:00 Uhr an Ihrem Hotel in Panama-Stadt; zurück zwischen etwa 18:30 und 19:30 Uhr.
-- **Eintrittssteuer der Comarca:** wird bei der Ankunft in Guna Yala bezahlt, bar oder mit Karte bei unserem Fahrer, getrennt von der Tour.
+- **Eintrittssteuer der Comarca:** wird bei der Ankunft in Guna Yala bezahlt, bar oder mit Karte bei unserem Fahrer gegen 7 % Gebühr, getrennt von der Tour.
 - **Dokumente:** Ihr Reisepass oder Ausweis im Original; eine Fotokopie wird an der Kontrollstelle nicht akzeptiert.
 - **Babys bis vier Jahre** reisen auf dem Schoß eines Elternteils und belegen keinen Sitzplatz.
 - **Buchung für morgen:** Die Online-Buchung für den nächsten Tag schließt um 19:30 Uhr Ortszeit Panama.

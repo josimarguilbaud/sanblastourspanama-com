@@ -40,7 +40,7 @@ That makes the night before the real deadline. A few habits help:
 - **Charge your phone to 100% and your power bank too.** The road is the first stretch of a long day, and the phone will spend it searching for a network.
 - **Switch to airplane mode once the signal goes.** A phone hunting for coverage drains its battery much faster than one that has stopped trying, and you will want that battery later for photos.
 
-One thing on the road does involve payment: the comarca's entry tax is collected on the way in, and it can be paid in cash or by card to our driver. The [cash guide](/blog/do-you-need-cash-in-san-blas) explains what else to bring; for the purposes of this article, the point is that you do not need a working phone for it.
+One thing on the road does involve payment: the comarca's entry tax is collected on the way in, and it can be paid in cash or by card to our driver with a 7% card fee. The [cash guide](/blog/do-you-need-cash-in-san-blas) explains what else to bring; for the purposes of this article, the point is that you do not need a working phone for it.
 
 ## Is there signal or wifi at the port of Cartí?
 
@@ -155,7 +155,7 @@ If that is the part that appeals to you, our [digital detox](/tours/packages/dig
 ## Practical box: an overnight stay, connectivity edition
 
 - **Included in every stay:** round-trip 4x4 transport from your Panama City accommodation, boat transfers, your cabin, breakfast, lunch and dinner, a tour to two more islands, a stop at the Piscina Natural and a Guna guide.
-- **Not included:** drinks and snacks, alcohol, the comarca tax (cash or card to our driver), snorkel gear, and personal items such as towels and soap.
+- **Not included:** drinks and snacks, alcohol, the comarca tax (cash, or card to our driver with a 7% card fee), snorkel gear, and personal items such as towels and soap.
 - **Bring for connectivity:** a charged power bank, a head torch, a dry bag or waterproof case, offline downloads and a watch. Cash for extras, as explained in the [cash guide](/blog/do-you-need-cash-in-san-blas).
 - **Times:** pickup 5:00 to 5:45 AM, Cartí around 8:30 AM, the island around 9:30 AM, dinner at 6:00 PM, breakfast at 7:00 AM, and back in Panama City around 1:00 to 1:30 PM on the last day. Stays run from one to three nights.
 - **What not to plan:** a video call, a live work deadline, or a nightly full charge.

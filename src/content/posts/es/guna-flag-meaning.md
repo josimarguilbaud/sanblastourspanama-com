@@ -124,7 +124,7 @@ Tres viajeros, sobre lo que se llevaron:
 - **Cuándo es más probable verla.** El 25 de febrero, Día de la Revolución Dule y feriado en la comarca; en celebraciones comunitarias; en las casas del congreso.
 - **Fotos.** Las banderas, los edificios y las calles se pueden fotografiar; a las personas, solo con su permiso, como explica nuestra [guía de la cultura guna](/es/guides/guna-culture).
 - **En redes.** Si publicas una foto, ponle el pie que le corresponde, la bandera guna, para que el contexto viaje con la imagen.
-- **En el Tour VIP de un día.** Incluye: recogida en tu hotel de Ciudad de Panamá a las 05:00, el 4x4 y la lancha, almuerzo con una bebida, equipo de snorkel, guía guna y la parada en la comunidad. No incluye: el impuesto de entrada a la comarca, que se paga en efectivo o con tarjeta a nuestro conductor, ni lo que compres. Lleva billetes pequeños para las molas. Vuelves a tu hotel entre las 6:30 y las 7:30 PM.
+- **En el Tour VIP de un día.** Incluye: recogida en tu hotel de Ciudad de Panamá a las 05:00, el 4x4 y la lancha, almuerzo con una bebida, equipo de snorkel, guía guna y la parada en la comunidad. No incluye: el impuesto de entrada a la comarca, que se paga en efectivo o con tarjeta a nuestro conductor con un recargo del 7 %, ni lo que compres. Lleva billetes pequeños para las molas. Vuelves a tu hotel entre las 6:30 y las 7:30 PM.
 
 ## Fuentes
 

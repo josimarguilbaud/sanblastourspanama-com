@@ -9,7 +9,7 @@ seoTitle: "Dinheiro em San Blas: O Que Você Paga em Cada Viagem"
 seoDescription: "Sem caixas eletrônicos em Guna Yala, sem maquininhas nas ilhas. O que se paga em espécie num passeio, numa estadia ou de veleiro, e onde sacar antes."
 ---
 
-**Sim. Guna Yala não tem caixas eletrônicos e as ilhas não têm maquininhas de cartão, então tudo o que você gasta dentro da comarca é pago em dólares americanos, em espécie. O único custo fixo é o imposto de entrada — US$ 22 para estrangeiros, US$ 7 para residentes no Panamá —, que não está no preço de nenhum passeio e, nos nossos passeios, também pode ir no cartão com o motorista. Quanto mais você precisa depende de vir por um dia, por algumas noites ou de veleiro.**
+**Sim. Guna Yala não tem caixas eletrônicos e as ilhas não têm maquininhas de cartão, então tudo o que você gasta dentro da comarca é pago em dólares americanos, em espécie. O único custo fixo é o imposto de entrada — US$ 22 para estrangeiros, US$ 7 para residentes no Panamá —, que não está no preço de nenhum passeio e, nos nossos passeios, também pode ir no cartão com o motorista, com uma taxa de 7%. Quanto mais você precisa depende de vir por um dia, por algumas noites ou de veleiro.**
 
 ## Por que não há caixas eletrônicos nem maquininhas
 
@@ -33,7 +33,7 @@ Duas observações sobre a tabela. Nos passeios de um dia que incluem snorkel, o
 
 Cada visitante paga o imposto de entrada da comarca no posto de controle da estrada de acesso: **US$ 22 para estrangeiros e US$ 7 para residentes no Panamá** que mostrem passaporte ou carteira de residente. Menores de 10 anos são isentos. É cobrado por pessoa, não por grupo, e é separado do que você pagou pelo passeio.
 
-Nos nossos passeios o motorista também pode cobrá-lo no cartão, mas trate isso como reserva e leve em espécie, contado por pessoa e em notas pequenas, para que a parada no controle dure um minuto. O imposto vai para as autoridades guna, não para o operador; [para onde vai o imposto comunitário](/pt-br/blog/where-does-community-tax-go) explica quem o cobra e o que ele financia.
+Nos nossos passeios o motorista também pode cobrá-lo no cartão, com uma taxa de 7%, mas trate isso como reserva e leve em espécie, contado por pessoa e em notas pequenas, para que a parada no controle dure um minuto. O imposto vai para as autoridades guna, não para o operador; [para onde vai o imposto comunitário](/pt-br/blog/where-does-community-tax-go) explica quem o cobra e o que ele financia.
 
 ## Passeio de um dia: para que serve de fato o dinheiro
 
@@ -69,7 +69,7 @@ Não. Não há caixas eletrônicos em nenhum ponto de Guna Yala, nem nas ilhas n
 
 ### Posso pagar com cartão nas ilhas de San Blas?
 
-Nas ilhas, não. Bebidas, lanches, artesanato e gorjetas são só em espécie. Nos nossos passeios, o imposto de entrada também pode ser pago no cartão ao motorista no posto de controle, mas levá-lo em espécie é o plano mais seguro.
+Nas ilhas, não. Bebidas, lanches, artesanato e gorjetas são só em espécie. Nos nossos passeios, o imposto de entrada também pode ser pago no cartão ao motorista no posto de controle, com uma taxa de 7%, mas levá-lo em espécie é o plano mais seguro.
 
 ### Qual moeda se usa em San Blas?
 
