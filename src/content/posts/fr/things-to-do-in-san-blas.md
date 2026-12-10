@@ -113,7 +113,7 @@ Les séjours se vendent par type de cabane, pas par île, et les cabanes sont si
 - **Pas de plongée en bouteille.** Le snorkeling depuis la surface est la façon de voir les récifs.
 - **Pas de complexes hôteliers, de clubs de plage ni de vie nocturne.** L'hébergement, ce sont des cabanes simples tenues par des Guna.
 - **Pas de Wi-Fi sur les îles**, et un réseau mobile sur lequel on ne peut pas compter.
-- **Ni distributeur ni terminal de paiement par carte.** Des espèces pour les extras et les souvenirs ; la taxe d'entrée de la comarca peut se régler en espèces ou par carte à notre chauffeur.
+- **Ni distributeur ni terminal de paiement par carte.** Des espèces pour les extras et les souvenirs ; la taxe d'entrée de la comarca peut se régler en espèces ou par carte à notre chauffeur, avec des frais de 7 %.
 - **Aucune île précise garantie.** Les itinéraires dépendent de la météo et de la mer le jour même, et les séjours sont confirmés par type de cabane.
 - **On ne touche pas aux étoiles de mer, on ne cueille pas de noix de coco**, et on ne photographie personne sans demander.
 
@@ -160,7 +160,7 @@ Les vingt avis sont à lire en entier sur notre [page d'avis](/fr/reviews).
 
 - **À emporter :** crème solaire biodégradable, chapeau, serviette, sac étanche et votre propre masque si vous en avez un ; notre [liste de bagages](/fr/guides/what-to-pack) donne le reste.
 - **Espèces :** des petites coupures pour les molas, les noix de coco et les boissons ; il n'y a pas de distributeur dans la comarca.
-- **Taxe d'entrée de la comarca :** payée à l'arrivée à Guna Yala, en espèces ou par carte à notre chauffeur, en dehors du prix de l'excursion.
+- **Taxe d'entrée de la comarca :** payée à l'arrivée à Guna Yala, en espèces ou par carte à notre chauffeur, avec des frais de 7 %, en dehors du prix de l'excursion.
 - **Documents :** votre passeport ou votre pièce d'identité en original ; une photocopie n'est pas acceptée au poste de contrôle.
 - **Enfants :** les bébés jusqu'à quatre ans voyagent sur les genoux d'un parent et n'occupent pas de siège ; sur les bateaux, tout le monde porte un gilet de sauvetage.
 - **Horaires :** prise en charge à partir de 5 h 00, retour entre 18 h 30 et 19 h 30 environ ; la réservation en ligne pour le lendemain ferme à 19 h 30, heure du Panama.

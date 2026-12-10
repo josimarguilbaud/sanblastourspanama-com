@@ -23,7 +23,7 @@ No todos los operadores lo dicen claro, así que lo decimos nosotros: el VIP es 
 - ✅ Una parada en **comunidad Guna**, donde las molas se hacen y se venden por las propias artesanas
 - ✅ La ruta: Isla Hierva, el barco hundido de Perro Chico, la Piscina Natural y una comunidad Guna
 - ✅ Equipo de snorkel incluido (lleva tu máscara si te importa que calce bien)
-- ⛔ Impuesto de entrada a Guna Yala (se paga aparte, en efectivo o con tarjeta al conductor — el monto está en nuestras [preguntas frecuentes](/es/faq))
+- ⛔ Impuesto de entrada a Guna Yala (se paga aparte, en efectivo o con tarjeta al conductor con un recargo del 7 % — el monto está en nuestras [preguntas frecuentes](/es/faq))
 
 ## El snorkel del barco hundido
 

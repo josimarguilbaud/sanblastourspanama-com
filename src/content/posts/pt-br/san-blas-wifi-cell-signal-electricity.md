@@ -40,7 +40,7 @@ Isso faz da noite anterior o prazo de verdade. Alguns hábitos ajudam:
 - **Carregue o celular até 100 % e o carregador portátil também.** A estrada é o primeiro trecho de um dia longo, e o celular vai passá-lo procurando rede.
 - **Ative o modo avião quando o sinal sumir.** Um celular procurando cobertura gasta a bateria muito mais rápido do que um que parou de tentar, e essa bateria você vai querer depois para as fotos.
 
-Uma coisa na estrada envolve pagamento: a taxa de entrada da comarca é cobrada no caminho e pode ser paga em dinheiro ou com cartão ao nosso motorista. O [guia do dinheiro](/pt-br/blog/do-you-need-cash-in-san-blas) explica o que mais levar; para este artigo, o que importa é que você não precisa de um celular com sinal para isso.
+Uma coisa na estrada envolve pagamento: a taxa de entrada da comarca é cobrada no caminho e pode ser paga em dinheiro ou com cartão ao nosso motorista, com uma taxa de 7%. O [guia do dinheiro](/pt-br/blog/do-you-need-cash-in-san-blas) explica o que mais levar; para este artigo, o que importa é que você não precisa de um celular com sinal para isso.
 
 ## Tem sinal ou wi-fi no porto de Cartí?
 
@@ -155,7 +155,7 @@ Se é essa a parte que atrai você, o nosso pacote de [desintoxicação digital]
 ## Quadro prático: uma estadia, versão conectividade
 
 - **Incluído em todas as estadias:** transporte de ida e volta de 4x4 desde a sua hospedagem na Cidade do Panamá, traslados de barco, a sua cabana, café da manhã, almoço e jantar, um passeio a mais duas ilhas, uma parada na Piscina Natural e um guia guna.
-- **Não incluído:** bebidas e lanches, bebidas alcoólicas, a taxa da comarca (em dinheiro ou com cartão ao nosso motorista), equipamento de snorkel e itens pessoais como toalhas e sabonete.
+- **Não incluído:** bebidas e lanches, bebidas alcoólicas, a taxa da comarca (em dinheiro ou com cartão ao nosso motorista, com uma taxa de 7%), equipamento de snorkel e itens pessoais como toalhas e sabonete.
 - **Para a conectividade, leve:** um carregador portátil carregado, uma lanterna de cabeça, uma bolsa estanque ou capa à prova d’água, downloads off-line e um relógio. Dinheiro para os extras, como explica o [guia do dinheiro](/pt-br/blog/do-you-need-cash-in-san-blas).
 - **Horários:** busca das 5h às 5h45, Cartí por volta das 8h30, a ilha por volta das 9h30, jantar às 18h, café da manhã às 7h e volta à Cidade do Panamá por volta das 13h ou 13h30 do último dia. As estadias vão de uma a três noites.
 - **O que é melhor não planejar:** uma chamada de vídeo, uma entrega de trabalho ao vivo ou uma carga completa toda noite.

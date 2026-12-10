@@ -136,7 +136,7 @@ Whether one day is enough, or whether a night on the islands is worth it for you
 ## The VIP Day Tour in practice
 
 - **What is included:** round-trip 4x4 from your Panama City hotel, the boat, four stops (Isla Hierva, Isla Perro Chico, Piscina Natural and a Guna community), the guided snorkel beside the wreck with gear, a typical lunch, a bilingual Guna guide and life jackets.
-- **What is not included:** the comarca entry tax, paid in cash or by card to our driver; towels and anything you buy on the islands.
+- **What is not included:** the comarca entry tax, paid in cash or by card to our driver with a 7% card fee; towels and anything you buy on the islands.
 - **What to bring:** your original passport or residency card (copies are not accepted at the checkpoint), small cash bills, biodegradable sunscreen, a towel and a dry bag. There are no ATMs in the comarca and island stalls do not take cards; [do you need cash in San Blas?](/blog/do-you-need-cash-in-san-blas) explains how much.
 - **Times:** pickup at 05:00 at your hotel; back in the city between 6:30 and 7:30 PM.
 - **Booking:** you can book for the next day until 19:30 Panama time. Today you pay a fixed deposit per person and the rest on the day of the tour.

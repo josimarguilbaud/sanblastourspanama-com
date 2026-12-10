@@ -136,7 +136,7 @@ Si un día te basta o si te compensa una noche en las islas es justo el tema de 
 ## El Tour VIP, en la práctica
 
 - **Qué incluye:** 4x4 de ida y vuelta desde tu hotel en Ciudad de Panamá, la lancha, cuatro paradas (Isla Hierva, Isla Perro Chico, Piscina Natural y una comunidad guna), el snorkel guiado junto al naufragio con equipo, un almuerzo típico, guía guna bilingüe y chalecos salvavidas.
-- **Qué no incluye:** el impuesto de entrada a la comarca, que se paga en efectivo o con tarjeta a nuestro conductor; toallas y lo que compres en las islas.
+- **Qué no incluye:** el impuesto de entrada a la comarca, que se paga en efectivo o con tarjeta a nuestro conductor con un recargo del 7 %; toallas y lo que compres en las islas.
 - **Qué llevar:** tu pasaporte original o tu carné de residente (en el control no aceptan copias), billetes pequeños, protector solar biodegradable, una toalla y una bolsa seca. En la comarca no hay cajeros y los puestos de las islas no aceptan tarjeta; [¿hace falta efectivo en San Blas?](/es/blog/do-you-need-cash-in-san-blas) te dice cuánto.
 - **Horarios:** recogida a las 05:00 en tu hotel; de vuelta en la ciudad entre las 6:30 y las 7:30 PM.
 - **Reserva:** puedes reservar para el día siguiente hasta las 19:30, hora de Panamá. Hoy pagas un abono fijo por persona y el resto el día del tour.

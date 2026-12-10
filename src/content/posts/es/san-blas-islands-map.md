@@ -149,7 +149,7 @@ Encontrarás más, completas, en nuestra [página de opiniones](/es/reviews).
 
 - **Punto de partida:** todas las rutas salen del embarcadero de Cartí; el trayecto hasta allí se explica en [cómo llegar a San Blas](/es/guides/how-to-get-to-san-blas).
 - **Recogida y regreso:** desde las 5:00 AM en tu hotel de Ciudad de Panamá; de vuelta más o menos entre las 6:30 y las 7:30 PM.
-- **Impuesto de entrada a la comarca:** se paga al llegar a Guna Yala, en efectivo o con tarjeta a nuestro conductor, aparte del tour.
+- **Impuesto de entrada a la comarca:** se paga al llegar a Guna Yala, en efectivo o con tarjeta a nuestro conductor con un recargo del 7 %, aparte del tour.
 - **Documentos:** tu pasaporte o cédula original; en el puesto de control no se acepta una fotocopia.
 - **Los bebés de hasta cuatro años** viajan en el regazo de uno de sus padres y no ocupan asiento.
 - **Reservar para mañana:** la reserva en línea para el día siguiente cierra a las 7:30 PM, hora de Panamá.

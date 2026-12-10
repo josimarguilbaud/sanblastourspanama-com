@@ -9,7 +9,7 @@ seoTitle: "Bargeld in San Blas: Was Sie auf Jeder Reiseart Zahlen"
 seoDescription: "Keine Geldautomaten in Guna Yala, keine Kartenterminals auf den Inseln. Was Sie bei Tagestour, Inselaufenthalt oder Segeltörn bar zahlen und wo abheben."
 ---
 
-**Ja. Guna Yala hat keine Geldautomaten und die Inseln haben keine Kartenterminals, daher wird alles, was Sie in der Comarca ausgeben, in US-Dollar bar bezahlt. Der einzige feste Posten ist die Eintrittssteuer — 22 $ für Ausländer, 7 $ für Einwohner Panamas —, die in keinem Tourpreis enthalten ist und auf unseren Touren auch mit Karte beim Fahrer bezahlt werden kann. Wie viel mehr Sie brauchen, hängt davon ab, ob Sie für einen Tag, einige Nächte oder einen Segeltörn kommen.**
+**Ja. Guna Yala hat keine Geldautomaten und die Inseln haben keine Kartenterminals, daher wird alles, was Sie in der Comarca ausgeben, in US-Dollar bar bezahlt. Der einzige feste Posten ist die Eintrittssteuer — 22 $ für Ausländer, 7 $ für Einwohner Panamas —, die in keinem Tourpreis enthalten ist und auf unseren Touren auch mit Karte beim Fahrer gegen 7 % Gebühr bezahlt werden kann. Wie viel mehr Sie brauchen, hängt davon ab, ob Sie für einen Tag, einige Nächte oder einen Segeltörn kommen.**
 
 ## Warum es keine Geldautomaten und Kartenleser gibt
 
@@ -33,7 +33,7 @@ Zwei Hinweise zur Tabelle. Bei Tagestouren mit Schnorcheln wird die Ausrüstung 
 
 Jeder Besucher zahlt die Eintrittssteuer der Comarca am Kontrollposten an der Zufahrtsstraße: **22 $ für Ausländer und 7 $ für Einwohner Panamas**, die Pass oder Aufenthaltsausweis vorzeigen. Kinder unter 10 Jahren sind befreit. Sie wird pro Person erhoben, nicht pro Gruppe, und ist vom Tourpreis getrennt.
 
-Auf unseren Touren kann der Fahrer sie auch per Karte annehmen, aber betrachten Sie das als Notlösung und haben Sie sie bar dabei, pro Person abgezählt in kleinen Scheinen, damit der Halt am Kontrollposten eine Minute dauert. Die Steuer geht an die Guna-Behörden, nicht an den Anbieter; [Wohin geht die Gemeinschaftssteuer?](/de/blog/where-does-community-tax-go) erklärt, wer sie erhebt und was sie finanziert.
+Auf unseren Touren kann der Fahrer sie auch per Karte gegen 7 % Gebühr annehmen, aber betrachten Sie das als Notlösung und haben Sie sie bar dabei, pro Person abgezählt in kleinen Scheinen, damit der Halt am Kontrollposten eine Minute dauert. Die Steuer geht an die Guna-Behörden, nicht an den Anbieter; [Wohin geht die Gemeinschaftssteuer?](/de/blog/where-does-community-tax-go) erklärt, wer sie erhebt und was sie finanziert.
 
 ## Tagestour: wofür das Bargeld wirklich ist
 
@@ -69,7 +69,7 @@ Nein. Nirgendwo in Guna Yala gibt es Geldautomaten, weder auf den Inseln noch en
 
 ### Kann ich auf den San-Blas-Inseln mit Karte zahlen?
 
-Auf den Inseln nicht. Getränke, Snacks, Kunsthandwerk und Trinkgeld gehen nur bar. Auf unseren Touren kann die Eintrittssteuer am Kontrollposten auch per Karte beim Fahrer bezahlt werden, doch Bargeld ist der sicherere Plan.
+Auf den Inseln nicht. Getränke, Snacks, Kunsthandwerk und Trinkgeld gehen nur bar. Auf unseren Touren kann die Eintrittssteuer am Kontrollposten auch per Karte beim Fahrer gegen 7 % Gebühr bezahlt werden, doch Bargeld ist der sicherere Plan.
 
 ### Welche Währung gilt in San Blas?
 

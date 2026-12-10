@@ -61,7 +61,7 @@ Martínez Mauri señala que, en la práctica, el Congreso ha regulado mediante c
 
 - **Monto:** $22 por visitante extranjero, $7 para residentes en Panamá que muestren pasaporte o carné de residencia. Los menores de 10 años están exentos.
 - **Cuándo y dónde:** el día del viaje, en el puesto de control de la comarca en la carretera de entrada, antes de llegar al puerto de Cartí.
-- **Cómo:** en efectivo, idealmente contado por persona en billetes pequeños. En nuestros tours el conductor también puede cobrarlo con tarjeta, como explica nuestra [página de precios](/es/prices).
+- **Cómo:** en efectivo, idealmente contado por persona en billetes pequeños. En nuestros tours el conductor también puede cobrarlo con tarjeta, con un recargo del 7 %, como explica nuestra [página de precios](/es/prices).
 - **No está en ningún precio de tour:** ni en los nuestros ni en los de nadie, porque no es dinero del operador.
 
 Qué más llevar en efectivo, y para qué tipo de viaje, lo cubre [¿necesitas efectivo en San Blas?](/es/blog/do-you-need-cash-in-san-blas).

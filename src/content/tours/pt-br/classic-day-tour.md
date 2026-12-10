@@ -25,7 +25,7 @@ Alguns operadores embaralham a linha entre seus pacotes; preferimos ser claros. 
 - ✅ Coletes salva-vidas e um guia Guna local
 - ⛔ Snorkel guiado no recife (apenas passeio VIP)
 - ⛔ Equipamento de snorkel, toalhas e sabonete — leve os seus
-- ⛔ Taxa comunitária de Guna Yala (paga separadamente, em dinheiro ou com cartão ao motorista)
+- ⛔ Taxa comunitária de Guna Yala (paga separadamente, em dinheiro ou com cartão ao motorista, com uma taxa de 7%)
 
 ## Um dia típico
 

@@ -149,7 +149,7 @@ More of them, in full, are on our [reviews page](/reviews).
 
 - **Starting point:** every route leaves from the Cartí embarkation point; the trip there is covered in [how to get to San Blas](/guides/how-to-get-to-san-blas).
 - **Pickup and return:** from 5:00 AM at your Panama City hotel; back between about 6:30 and 7:30 PM.
-- **Comarca entry tax:** paid on arrival in Guna Yala, in cash or by card to our driver, separately from the tour.
+- **Comarca entry tax:** paid on arrival in Guna Yala, in cash or by card to our driver with a 7% card fee, separately from the tour.
 - **Documents:** your original passport or ID; a photocopy is not accepted at the checkpoint.
 - **Babies up to four** travel on a parent's lap and do not take a seat.
 - **Booking for tomorrow:** online booking for the next day closes at 7:30 PM, Panama time.

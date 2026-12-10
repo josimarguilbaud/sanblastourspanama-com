@@ -37,7 +37,7 @@ Partout à San Blas, les cabanes d'une même catégorie sont quasi identiques d'
 - Un arrêt à la Piscine Naturelle
 - Un guide guna local
 
-**Non compris :** boissons et en-cas, alcools, la taxe communautaire de Guna Yala (à part, en espèces ou par carte au chauffeur), le matériel de snorkeling et les effets personnels comme serviettes et savon.
+**Non compris :** boissons et en-cas, alcools, la taxe communautaire de Guna Yala (à part, en espèces ou par carte au chauffeur, avec des frais de 7 %), le matériel de snorkeling et les effets personnels comme serviettes et savon.
 
 Comme rien ne se paie par carte sur les îles, boissons et extras d'un séjour se règlent en espèces ; [faut-il des espèces à San Blas ?](/fr/blog/do-you-need-cash-in-san-blas) explique quoi prévoir.
 

@@ -40,7 +40,7 @@ Damit ist der Vorabend die eigentliche Frist. Ein paar Gewohnheiten helfen:
 - **Laden Sie das Handy auf 100 % und die Powerbank ebenfalls.** Die Straße ist die erste Etappe eines langen Tages, und das Telefon verbringt sie mit der Suche nach einem Netz.
 - **Schalten Sie in den Flugmodus, sobald der Empfang weg ist.** Ein Telefon, das nach Netz sucht, leert seinen Akku viel schneller als eines, das es aufgegeben hat, und diesen Akku brauchen Sie später für Fotos.
 
-Eine Sache auf der Straße hat doch mit Bezahlen zu tun: Die Eintrittssteuer der Comarca wird unterwegs erhoben und kann bar oder mit Karte bei unserem Fahrer bezahlt werden. Der [Bargeld-Leitfaden](/de/blog/do-you-need-cash-in-san-blas) erklärt, was Sie sonst noch mitnehmen sollten; für diesen Artikel zählt nur, dass Sie dafür kein Telefon mit Empfang brauchen.
+Eine Sache auf der Straße hat doch mit Bezahlen zu tun: Die Eintrittssteuer der Comarca wird unterwegs erhoben und kann bar oder mit Karte bei unserem Fahrer gegen 7 % Gebühr bezahlt werden. Der [Bargeld-Leitfaden](/de/blog/do-you-need-cash-in-san-blas) erklärt, was Sie sonst noch mitnehmen sollten; für diesen Artikel zählt nur, dass Sie dafür kein Telefon mit Empfang brauchen.
 
 ## Gibt es Empfang oder WLAN am Hafen von Cartí?
 
@@ -155,7 +155,7 @@ Wenn Sie genau dieser Teil reizt, ist unser Paket [Digital Detox](/de/tours/pack
 ## Praktischer Überblick: eine Übernachtung, aus Sicht der Verbindung
 
 - **In jedem Aufenthalt inbegriffen:** Hin- und Rückfahrt im 4x4 ab Ihrer Unterkunft in Panama-Stadt, Bootstransfers, Ihre Hütte, Frühstück, Mittag- und Abendessen, eine Tour zu zwei weiteren Inseln, ein Halt an der Piscina Natural und ein Guna-Guide.
-- **Nicht inbegriffen:** Getränke und Snacks, Alkohol, die Steuer der Comarca (bar oder mit Karte bei unserem Fahrer), Schnorchelausrüstung und persönliche Dinge wie Handtücher und Seife.
+- **Nicht inbegriffen:** Getränke und Snacks, Alkohol, die Steuer der Comarca (bar oder mit Karte bei unserem Fahrer gegen 7 % Gebühr), Schnorchelausrüstung und persönliche Dinge wie Handtücher und Seife.
 - **Für die Verbindung mitnehmen:** eine geladene Powerbank, eine Stirnlampe, einen Trockenbeutel oder eine wasserdichte Hülle, Offline-Downloads und eine Uhr. Bargeld für Extras, wie im [Bargeld-Leitfaden](/de/blog/do-you-need-cash-in-san-blas) erklärt.
 - **Zeiten:** Abholung 5:00 bis 5:45 Uhr, Cartí gegen 8:30 Uhr, die Insel gegen 9:30 Uhr, Abendessen um 18:00 Uhr, Frühstück um 7:00 Uhr und zurück in Panama-Stadt am letzten Tag gegen 13:00 bis 13:30 Uhr. Aufenthalte dauern eine bis drei Nächte.
 - **Was Sie besser nicht planen:** einen Videoanruf, eine Live-Frist bei der Arbeit oder eine volle Ladung jeden Abend.

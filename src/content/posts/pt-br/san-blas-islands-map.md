@@ -149,7 +149,7 @@ Outras, completas, estão na nossa [página de avaliações](/pt-br/reviews).
 
 - **Ponto de partida:** todos os roteiros saem do ponto de embarque de Cartí; o trajeto até lá está explicado em [como chegar a San Blas](/pt-br/guides/how-to-get-to-san-blas).
 - **Busca e volta:** a partir das 5h no seu hotel na Cidade do Panamá; volta entre 18h30 e 19h30, mais ou menos.
-- **Taxa de entrada da comarca:** paga na chegada a Guna Yala, em espécie ou com cartão ao nosso motorista, à parte do passeio.
+- **Taxa de entrada da comarca:** paga na chegada a Guna Yala, em espécie ou com cartão ao nosso motorista, com uma taxa de 7%, à parte do passeio.
 - **Documentos:** seu passaporte ou documento de identidade original; cópia não é aceita no controle.
 - **Bebês de até quatro anos** viajam no colo de um dos pais e não ocupam assento.
 - **Reserva para amanhã:** a reserva on-line para o dia seguinte fecha às 19h30, horário do Panamá.

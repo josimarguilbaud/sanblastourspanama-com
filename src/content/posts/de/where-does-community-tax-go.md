@@ -61,7 +61,7 @@ Martínez Mauri stellt fest, dass der Kongress in der Praxis über Gebühren und
 
 - **Betrag:** 22 $ pro ausländischem Besucher, 7 $ für Einwohner Panamas, die Pass oder Aufenthaltsausweis vorzeigen. Kinder unter 10 Jahren sind befreit.
 - **Wann und wo:** am Reisetag, am Kontrollposten der Comarca an der Zufahrtsstraße, bevor Sie den Hafen von Cartí erreichen.
-- **Wie:** bar, am besten pro Person abgezählt in kleinen Scheinen. Auf unseren Touren kann der Fahrer sie auch per Karte annehmen, wie unsere [Preisseite](/de/prices) erklärt.
+- **Wie:** bar, am besten pro Person abgezählt in kleinen Scheinen. Auf unseren Touren kann der Fahrer sie auch per Karte gegen 7 % Gebühr annehmen, wie unsere [Preisseite](/de/prices) erklärt.
 - **In keinem Tourpreis enthalten:** weder bei uns noch bei anderen, weil es nicht das Geld des Anbieters ist.
 
 Was Sie sonst noch bar brauchen, und für welche Art von Reise, behandelt [Braucht man Bargeld in San Blas?](/de/blog/do-you-need-cash-in-san-blas).

@@ -37,7 +37,7 @@ In ganz San Blas sind Hütten derselben Kategorie von Insel zu Insel nahezu iden
 - Ein Stopp am Natural Pool
 - Ein einheimischer Guna-Guide
 
-**Nicht enthalten:** Getränke und Snacks, Alkohol, die Gemeindegebühr von Guna Yala (separat, bar oder mit Karte beim Fahrer), Schnorchelausrüstung sowie persönliche Dinge wie Handtücher und Seife.
+**Nicht enthalten:** Getränke und Snacks, Alkohol, die Gemeindegebühr von Guna Yala (separat, bar oder mit Karte beim Fahrer gegen 7 % Gebühr), Schnorchelausrüstung sowie persönliche Dinge wie Handtücher und Seife.
 
 Da auf den Inseln nichts mit Karte bezahlt wird, laufen Getränke und Extras während eines Aufenthalts bar; [Braucht man Bargeld in San Blas?](/de/blog/do-you-need-cash-in-san-blas) erklärt, was Sie mitnehmen sollten.
 

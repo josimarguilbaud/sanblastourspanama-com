@@ -135,7 +135,7 @@ Três viajantes que dormiram nas ilhas, com as próprias palavras:
 ## As estadias em San Blas na prática
 
 - **O que está incluído:** o 4x4 compartilhado de ida e volta desde a Cidade do Panamá, os traslados compartilhados de lancha, a cabana que você escolher, café da manhã, almoço e jantar, um passeio a outras duas ilhas, a Piscina Natural, a entrada na ilha e o uso das instalações, e um guia local.
-- **O que não está:** bebidas e lanches, equipamento de snorkel, gorjetas e a taxa de entrada da comarca, paga em dinheiro ou com cartão ao nosso motorista.
+- **O que não está:** bebidas e lanches, equipamento de snorkel, gorjetas e a taxa de entrada da comarca, paga em dinheiro ou com cartão ao nosso motorista, com uma taxa de 7%.
 - **O que levar:** o seu passaporte original ou carteira de residente, dinheiro suficiente para a estadia inteira (não há caixa eletrônico e as ilhas não aceitam cartão), roupa de banho e toalha, roupas leves, sandálias de água, protetor solar biodegradável e repelente, uma câmera ou o celular com carregador portátil e, se quiser, uma caixa térmica pequena.
 - **Horários:** busca às 5h no primeiro dia, chegada a Cartí por volta das 7h30; no último dia, de volta à Cidade do Panamá entre 11h e 13h30; check-out tardio até umas 15h ou 15h30, por uma pequena taxa por pessoa.
 - **Regras de reserva:** de uma a três noites; a reserva é por tipo de cabana e a ilha é confirmada conforme a disponibilidade; pelo menos 60 dias de antecedência; hoje você paga um sinal de 50 % e o restante no dia da viagem.

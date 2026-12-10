@@ -230,7 +230,7 @@ export const portada: Record<Locale, TextoPortada> = {
         },
         {
           q: 'What is the Guna Yala community tax?',
-          a: 'An entry tax set by the Guna authorities: {impExtranjero} for foreigners and {impResidente} for residents, per person. It is not included in the tour price and is paid at the Guna Yala border, in cash or by card to the driver.',
+          a: 'An entry tax set by the Guna authorities: {impExtranjero} for foreigners and {impResidente} for residents, per person. It is not included in the tour price and is paid at the Guna Yala border, in cash or by card to the driver with a {tarjeta}% card fee.',
         },
         {
           q: 'What happens if the sea is too rough to go?',
@@ -356,7 +356,7 @@ export const portada: Record<Locale, TextoPortada> = {
         },
         {
           q: '¿Qué es el impuesto de la comarca Guna Yala?',
-          a: 'Un impuesto de entrada que fijan las autoridades Guna: {impExtranjero} para extranjeros y {impResidente} para residentes, por persona. No va incluido en el precio del tour y se paga en la frontera de Guna Yala, en efectivo o con tarjeta al conductor.',
+          a: 'Un impuesto de entrada que fijan las autoridades Guna: {impExtranjero} para extranjeros y {impResidente} para residentes, por persona. No va incluido en el precio del tour y se paga en la frontera de Guna Yala, en efectivo o con tarjeta al conductor con un recargo del {tarjeta} %.',
         },
         {
           q: '¿Qué pasa si el mar no deja salir?',
@@ -482,7 +482,7 @@ export const portada: Record<Locale, TextoPortada> = {
         },
         {
           q: 'Was ist die Gemeindesteuer von Guna Yala?',
-          a: 'Eine Eintrittsgebühr der Guna-Behörden: {impExtranjero} für Ausländer und {impResidente} für Einwohner, pro Person. Sie ist nicht im Tourpreis enthalten und wird an der Grenze von Guna Yala bezahlt, bar oder mit Karte beim Fahrer.',
+          a: 'Eine Eintrittsgebühr der Guna-Behörden: {impExtranjero} für Ausländer und {impResidente} für Einwohner, pro Person. Sie ist nicht im Tourpreis enthalten und wird an der Grenze von Guna Yala bezahlt, bar oder mit Karte beim Fahrer gegen {tarjeta} % Gebühr.',
         },
         {
           q: 'Was passiert, wenn das Meer zu rau ist?',
@@ -608,7 +608,7 @@ export const portada: Record<Locale, TextoPortada> = {
         },
         {
           q: 'Qu’est-ce que la taxe de la comarque Guna Yala ?',
-          a: 'Une taxe d’entrée fixée par les autorités guna : {impExtranjero} pour les étrangers et {impResidente} pour les résidents, par personne. Elle n’est pas incluse dans le prix et se paie à la frontière de Guna Yala, en espèces ou par carte au chauffeur.',
+          a: 'Une taxe d’entrée fixée par les autorités guna : {impExtranjero} pour les étrangers et {impResidente} pour les résidents, par personne. Elle n’est pas incluse dans le prix et se paie à la frontière de Guna Yala, en espèces ou par carte au chauffeur, avec des frais de {tarjeta} %.',
         },
         {
           q: 'Que se passe-t-il si la mer est trop agitée ?',
@@ -734,7 +734,7 @@ export const portada: Record<Locale, TextoPortada> = {
         },
         {
           q: 'O que é a taxa da comarca Guna Yala?',
-          a: 'Uma taxa de entrada definida pelas autoridades Guna: {impExtranjero} para estrangeiros e {impResidente} para residentes, por pessoa. Não está incluída no preço do passeio e é paga na fronteira de Guna Yala, em dinheiro ou com cartão ao motorista.',
+          a: 'Uma taxa de entrada definida pelas autoridades Guna: {impExtranjero} para estrangeiros e {impResidente} para residentes, por pessoa. Não está incluída no preço do passeio e é paga na fronteira de Guna Yala, em dinheiro ou com cartão ao motorista, com uma taxa de {tarjeta} %.',
         },
         {
           q: 'E se o mar estiver agitado demais?',

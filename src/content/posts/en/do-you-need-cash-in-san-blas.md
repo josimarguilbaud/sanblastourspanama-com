@@ -9,7 +9,7 @@ seoTitle: "Cash in San Blas: What You Pay For on Every Kind of Trip"
 seoDescription: "No ATMs in Guna Yala, no card terminals on the islands. What you pay in cash on a day trip, an island stay or a sailing trip, and where to withdraw it."
 ---
 
-**Yes. Guna Yala has no ATMs and the islands have no card terminals, so everything you spend inside the comarca is paid in US dollars, in cash. The one fixed cost is the entry tax — $22 for foreigners, $7 for Panamanian residents — which is not in any tour price and, on our tours, can also go on a card with the driver. How much more you need depends on whether you come for a day, a few nights or a sailing trip.**
+**Yes. Guna Yala has no ATMs and the islands have no card terminals, so everything you spend inside the comarca is paid in US dollars, in cash. The one fixed cost is the entry tax — $22 for foreigners, $7 for Panamanian residents — which is not in any tour price and, on our tours, can also go on a card with the driver, with a 7% card fee. How much more you need depends on whether you come for a day, a few nights or a sailing trip.**
 
 ## Why there are no ATMs or card machines
 
@@ -33,7 +33,7 @@ Two notes on the table. On day tours that include snorkelling, the gear is provi
 
 Every visitor pays the comarca's entry tax at the checkpoint on the road in: **$22 for foreigners and $7 for Panamanian residents** who show a passport or residency card. Children under 10 are exempt. It is charged per person, not per group, and it is separate from whatever you paid for the tour.
 
-On our tours the driver can also take it by card, but treat that as a backup and carry it in cash, counted out per person in small bills, so the stop at the checkpoint takes a minute. The tax goes to the Guna authorities, not to the operator; [where the community tax goes](/blog/where-does-community-tax-go) explains who collects it and what it funds.
+On our tours the driver can also take it by card with a 7% fee, but treat that as a backup and carry it in cash, counted out per person in small bills, so the stop at the checkpoint takes a minute. The tax goes to the Guna authorities, not to the operator; [where the community tax goes](/blog/where-does-community-tax-go) explains who collects it and what it funds.
 
 ## Day tour: what the cash is actually for
 
@@ -69,7 +69,7 @@ No. There are no ATMs anywhere in Guna Yala, on the islands or along the road fr
 
 ### Can I pay by card on the San Blas islands?
 
-Not on the islands. Drinks, snacks, crafts and tips are cash only. On our tours, the entry tax can also be paid by card to the driver at the checkpoint, but carrying it in cash is the safer plan.
+Not on the islands. Drinks, snacks, crafts and tips are cash only. On our tours, the entry tax can also be paid by card to the driver at the checkpoint, with a 7% card fee, but carrying it in cash is the safer plan.
 
 ### What currency is used in San Blas?
 

@@ -135,7 +135,7 @@ Tres viajeros que durmieron en las islas, con sus propias palabras:
 ## Las estadías en San Blas en la práctica
 
 - **Qué incluye:** el 4x4 compartido de ida y vuelta desde Ciudad de Panamá, los traslados compartidos en lancha, la cabaña que elijas, desayuno, almuerzo y cena, un tour a otras dos islas, la Piscina Natural, la entrada a la isla y el uso de sus instalaciones, y un guía local.
-- **Qué no incluye:** bebidas y snacks, equipo de snorkel, propinas y el impuesto de entrada a la comarca, que se paga en efectivo o con tarjeta a nuestro conductor.
+- **Qué no incluye:** bebidas y snacks, equipo de snorkel, propinas y el impuesto de entrada a la comarca, que se paga en efectivo o con tarjeta a nuestro conductor con un recargo del 7 %.
 - **Qué llevar:** tu pasaporte original o tu carné de residente, efectivo suficiente para toda la estadía (no hay cajeros y en las islas no aceptan tarjeta), traje de baño y toalla, ropa ligera, sandalias de agua, protector solar biodegradable y repelente, una cámara o el teléfono con un cargador portátil y, si quieres, una neverita pequeña.
 - **Horarios:** recogida a las 5:00 el primer día, llegada a Cartí hacia las 7:30; el último día, de vuelta en Ciudad de Panamá entre las 11:00 a. m. y la 1:30 p. m.; salida tardía hasta más o menos las 3:00 o 3:30 p. m. por un pequeño cargo por persona.
 - **Reglas de reserva:** de una a tres noches; se reserva por tipo de cabaña y la isla se confirma según disponibilidad; al menos 60 días de antelación; hoy pagas un abono del 50 % y el resto el día del viaje.

@@ -113,7 +113,7 @@ Ter isso claro evita decepções.
 - **Nada de mergulho com cilindro.** O snorkel na superfície é o jeito de ver os recifes.
 - **Nada de resorts, beach clubs ou vida noturna.** Hospedagem aqui significa cabanas simples administradas por Guna.
 - **Nada de Wi-Fi nas ilhas**, e um sinal de celular com que não dá para contar.
-- **Nada de caixas eletrônicos nem maquininhas.** Dinheiro em espécie para extras e lembranças; a taxa de entrada da comarca pode ser paga em espécie ou com cartão ao nosso motorista.
+- **Nada de caixas eletrônicos nem maquininhas.** Dinheiro em espécie para extras e lembranças; a taxa de entrada da comarca pode ser paga em espécie ou com cartão ao nosso motorista, com uma taxa de 7%.
 - **Nenhuma garantia de uma ilha específica.** Os roteiros dependem do tempo e do mar no dia, e as estadias são confirmadas por tipo de cabana.
 - **Não tocar nas estrelas-do-mar, não pegar cocos** e nada de fotos de pessoas sem pedir.
 
@@ -160,7 +160,7 @@ As vinte avaliações estão na nossa [página de avaliações](/pt-br/reviews).
 
 - **Leve:** protetor solar biodegradável, chapéu, toalha, bolsa estanque e sua própria máscara, se tiver; nossa [lista do que levar](/pt-br/guides/what-to-pack) tem o resto.
 - **Dinheiro:** notas pequenas para molas, cocos e bebidas; não há caixas eletrônicos na comarca.
-- **Taxa de entrada da comarca:** paga na chegada a Guna Yala, em espécie ou com cartão ao nosso motorista, à parte do passeio.
+- **Taxa de entrada da comarca:** paga na chegada a Guna Yala, em espécie ou com cartão ao nosso motorista, com uma taxa de 7%, à parte do passeio.
 - **Documentos:** seu passaporte ou documento de identidade original; cópia não é aceita no controle.
 - **Crianças:** bebês de até quatro anos vão no colo de um dos pais e não ocupam assento; todos usam colete salva-vidas nos barcos.
 - **Horários:** busca a partir das 5h, volta entre 18h30 e 19h30, mais ou menos; a reserva on-line para o dia seguinte fecha às 19h30, horário do Panamá.

@@ -23,7 +23,7 @@ Nicht jeder Anbieter sagt das offen, wir schon: VIP ist eine **andere Route**, k
 - ✅ Ein Stopp in einer **Guna-Gemeinde**, wo Molas von den Kunsthandwerkerinnen selbst gefertigt und verkauft werden
 - ✅ Die Route: Isla Hierva, das Wrack von Perro Chico, der Naturpool und eine Guna-Gemeinde
 - ✅ Schnorchelausrüstung inklusive (bringen Sie Ihre eigene Maske mit, wenn Ihnen die Passform wichtig ist)
-- ⛔ Guna-Yala-Gemeinschaftssteuer (separat, bar oder mit Karte beim Fahrer — der Betrag steht in unseren [häufigen Fragen](/de/faq))
+- ⛔ Guna-Yala-Gemeinschaftssteuer (separat, bar oder mit Karte beim Fahrer gegen 7 % Gebühr — der Betrag steht in unseren [häufigen Fragen](/de/faq))
 
 ## Das Schnorcheln am Schiffswrack
 

@@ -33,7 +33,7 @@ El día recorre Isla Tortuga, Banedup e Isla Estrella, y para en la Piscina Natu
 - ✅ Guía Guna experimentado
 - ✅ Equipo de snorkel y chalecos salvavidas
 - ✅ Almuerzo con bebida
-- ⛔ Impuesto de entrada a Guna Yala (se paga aparte, en efectivo o con tarjeta al conductor)
+- ⛔ Impuesto de entrada a Guna Yala (se paga aparte, en efectivo o con tarjeta al conductor con un recargo del 7 %)
 
 ## Para quién es este viaje
 

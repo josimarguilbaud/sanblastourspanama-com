@@ -149,7 +149,7 @@ D'autres témoignages, en version complète, vous attendent sur notre [page d'av
 
 - **Point de départ :** tous les itinéraires partent de l'embarcadère de Cartí ; le trajet jusque-là est expliqué dans [comment aller à San Blas](/fr/guides/how-to-get-to-san-blas).
 - **Prise en charge et retour :** à partir de 5 h 00 à votre hôtel de Panama City ; retour entre 18 h 30 et 19 h 30 environ.
-- **Taxe d'entrée de la comarca :** payée à l'arrivée à Guna Yala, en espèces ou par carte à notre chauffeur, en dehors du prix de l'excursion.
+- **Taxe d'entrée de la comarca :** payée à l'arrivée à Guna Yala, en espèces ou par carte à notre chauffeur, avec des frais de 7 %, en dehors du prix de l'excursion.
 - **Documents :** votre passeport ou votre pièce d'identité en original ; une photocopie n'est pas acceptée au poste de contrôle.
 - **Les bébés jusqu'à quatre ans** voyagent sur les genoux d'un parent et n'occupent pas de siège.
 - **Réserver pour le lendemain :** la réservation en ligne pour le jour suivant ferme à 19 h 30, heure du Panama.

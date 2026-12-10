@@ -113,7 +113,7 @@ Tenerlo claro ahorra decepciones.
 - **Nada de buceo con tanque.** El snorkel desde la superficie es la forma de ver los arrecifes.
 - **Ni resorts, ni clubes de playa, ni vida nocturna.** El alojamiento son cabañas sencillas gestionadas por gunas.
 - **Sin wifi en las islas**, y con una señal de celular en la que no puedes confiar.
-- **Sin cajeros ni datáfonos.** Efectivo para extras y recuerdos; el impuesto de entrada a la comarca se puede pagar en efectivo o con tarjeta a nuestro conductor.
+- **Sin cajeros ni datáfonos.** Efectivo para extras y recuerdos; el impuesto de entrada a la comarca se puede pagar en efectivo o con tarjeta a nuestro conductor con un recargo del 7 %.
 - **Sin garantía de una isla concreta.** Las rutas dependen del tiempo y del mar del día, y las estadías se confirman por tipo de cabaña.
 - **No se tocan las estrellas de mar, no se recogen cocos** y no se fotografía a nadie sin preguntar.
 
@@ -160,7 +160,7 @@ Las veinte opiniones están en nuestra [página de opiniones](/es/reviews).
 
 - **Qué llevar:** protector solar biodegradable, sombrero, toalla, una bolsa seca y tu propia máscara si tienes una; nuestra [lista de equipaje](/es/guides/what-to-pack) tiene el resto.
 - **Efectivo:** billetes pequeños para molas, cocos y bebidas; en la comarca no hay cajeros.
-- **Impuesto de entrada a la comarca:** se paga al llegar a Guna Yala, en efectivo o con tarjeta a nuestro conductor, aparte del tour.
+- **Impuesto de entrada a la comarca:** se paga al llegar a Guna Yala, en efectivo o con tarjeta a nuestro conductor con un recargo del 7 %, aparte del tour.
 - **Documentos:** tu pasaporte o cédula original; en el puesto de control no se acepta una fotocopia.
 - **Niños:** los bebés de hasta cuatro años van en el regazo de uno de sus padres y no ocupan asiento; en las lanchas todos llevan chaleco salvavidas.
 - **Horarios:** recogida desde las 5:00 AM, regreso más o menos entre las 6:30 y las 7:30 PM; la reserva en línea para el día siguiente cierra a las 7:30 PM, hora de Panamá.

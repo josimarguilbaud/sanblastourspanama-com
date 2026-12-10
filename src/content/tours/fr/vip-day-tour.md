@@ -23,7 +23,7 @@ Tous les prestataires ne le disent pas franchement ; nous, si : la VIP est un **
 - ✅ Un arrêt dans une **communauté Guna**, où les molas sont fabriquées et vendues par les artisanes elles-mêmes
 - ✅ L'itinéraire : Isla Hierva, l'épave de Perro Chico, la Piscine Naturelle et une communauté Guna
 - ✅ Matériel de snorkeling inclus (apportez votre masque si la taille compte pour vous)
-- ⛔ Taxe communautaire de Guna Yala (payée séparément, en espèces ou par carte au chauffeur — montant dans nos [questions fréquentes](/fr/faq))
+- ⛔ Taxe communautaire de Guna Yala (payée séparément, en espèces ou par carte au chauffeur, avec des frais de 7 % — montant dans nos [questions fréquentes](/fr/faq))
 
 ## Le snorkeling sur l'épave
 

@@ -9,7 +9,7 @@ seoTitle: "Efectivo en San Blas: Qué Pagas en Cada Tipo de Viaje"
 seoDescription: "Sin cajeros en Guna Yala ni datáfonos en las islas. Qué pagas en efectivo en un tour de un día, una estadía o un viaje en velero, y dónde sacarlo."
 ---
 
-**Sí. En Guna Yala no hay cajeros y en las islas no hay datáfonos, así que todo lo que gastes dentro de la comarca se paga en dólares estadounidenses, en efectivo. El único costo fijo es el impuesto de entrada — $22 para extranjeros, $7 para residentes en Panamá —, que no está en el precio de ningún tour y, en nuestros tours, también admite tarjeta con el conductor. Cuánto más necesitas depende de si vienes un día, unas noches o en velero.**
+**Sí. En Guna Yala no hay cajeros y en las islas no hay datáfonos, así que todo lo que gastes dentro de la comarca se paga en dólares estadounidenses, en efectivo. El único costo fijo es el impuesto de entrada — $22 para extranjeros, $7 para residentes en Panamá —, que no está en el precio de ningún tour y, en nuestros tours, también admite tarjeta con el conductor, con un recargo del 7 %. Cuánto más necesitas depende de si vienes un día, unas noches o en velero.**
 
 ## Por qué no hay cajeros ni datáfonos
 
@@ -33,7 +33,7 @@ Dos notas sobre la tabla. En los tours de un día que incluyen snorkel, el equip
 
 Cada visitante paga el impuesto de entrada de la comarca en el control de la carretera de acceso: **$22 para extranjeros y $7 para residentes en Panamá** que muestren pasaporte o carné de residencia. Los menores de 10 años están exentos. Se cobra por persona, no por grupo, y va aparte de lo que pagaste por el tour.
 
-En nuestros tours el conductor también puede cobrarlo con tarjeta, pero tómalo como respaldo y llévalo en efectivo, contado por persona y en billetes pequeños, para que la parada en el control dure un minuto. El impuesto va a las autoridades gunas, no al operador; [a dónde va el impuesto comunitario](/es/blog/where-does-community-tax-go) explica quién lo cobra y qué financia.
+En nuestros tours el conductor también puede cobrarlo con tarjeta con un recargo del 7 %, pero tómalo como respaldo y llévalo en efectivo, contado por persona y en billetes pequeños, para que la parada en el control dure un minuto. El impuesto va a las autoridades gunas, no al operador; [a dónde va el impuesto comunitario](/es/blog/where-does-community-tax-go) explica quién lo cobra y qué financia.
 
 ## Tour de un día: para qué es realmente el efectivo
 
@@ -69,7 +69,7 @@ No. No hay cajeros en ningún punto de Guna Yala, ni en las islas ni en la carre
 
 ### ¿Puedo pagar con tarjeta en las islas de San Blas?
 
-En las islas, no. Bebidas, snacks, artesanías y propinas se pagan solo en efectivo. En nuestros tours, el impuesto de entrada también puede pagarse con tarjeta al conductor en el control, pero llevarlo en efectivo es el plan más seguro.
+En las islas, no. Bebidas, snacks, artesanías y propinas se pagan solo en efectivo. En nuestros tours, el impuesto de entrada también puede pagarse con tarjeta al conductor en el control, con un recargo del 7 %, pero llevarlo en efectivo es el plan más seguro.
 
 ### ¿Qué moneda se usa en San Blas?
 

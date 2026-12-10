@@ -135,7 +135,7 @@ Trois voyageurs qui ont dormi sur les îles, avec leurs propres mots :
 ## Les séjours à San Blas en pratique
 
 - **Ce qui est compris :** le 4x4 partagé aller-retour depuis Panama City, les transferts partagés en bateau, la cabane choisie, petit-déjeuner, déjeuner et dîner, un tour vers deux autres îles, la Piscina Natural, l'entrée sur l'île et l'usage de ses installations, ainsi qu'un guide local.
-- **Ce qui ne l'est pas :** les boissons et en-cas, l'équipement de snorkeling, les pourboires et la taxe d'entrée de la comarca, payée en espèces ou par carte à notre chauffeur.
+- **Ce qui ne l'est pas :** les boissons et en-cas, l'équipement de snorkeling, les pourboires et la taxe d'entrée de la comarca, payée en espèces ou par carte à notre chauffeur, avec des frais de 7 %.
 - **À emporter :** votre passeport original ou votre carte de résident, assez d'espèces pour tout le séjour (il n'y a pas de distributeur et les îles n'acceptent pas les cartes), maillot et serviette, vêtements légers, sandales d'eau, crème solaire biodégradable et répulsif, un appareil photo ou votre téléphone avec une batterie externe et, si vous le souhaitez, une petite glacière.
 - **Horaires :** prise en charge à 5 h le premier jour, arrivée à Cartí vers 7 h 30 ; le dernier jour, retour à Panama City entre 11 h et 13 h 30 ; départ tardif jusqu'à 15 h ou 15 h 30 environ, moyennant un petit supplément par personne.
 - **Règles de réservation :** d'une à trois nuits ; réservation par type de cabane, l'île étant confirmée selon les disponibilités ; au moins 60 jours d'avance ; aujourd'hui, un acompte de 50 %, le reste le jour du départ.

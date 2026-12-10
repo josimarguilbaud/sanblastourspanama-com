@@ -180,7 +180,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     fueraH2: 'What the price does not include',
     impuestoTitulo: 'The Guna Yala comarca tax',
     impuestoTexto:
-      '${impExtranjero} per foreign visitor and ${impResidente} for Panamanian residents who show a passport or residency card. It is not part of any tour price, here or anywhere else: it is a territorial entry fee that goes to the Guna community and is collected at the Guna Yala border on the way in, in cash or by card to the driver. Budget for it before you leave the city — it is the single thing travellers most often did not know about.',
+      '${impExtranjero} per foreign visitor and ${impResidente} for Panamanian residents who show a passport or residency card. It is not part of any tour price, here or anywhere else: it is a territorial entry fee that goes to the Guna community and is collected at the Guna Yala border on the way in, in cash or by card to the driver with a {tarjeta}% card fee. Budget for it before you leave the city — it is the single thing travellers most often did not know about.',
     fueraIntro: 'Beyond the tax, these are the things you will actually spend money on:',
     fuera: [
       'Alcoholic drinks and snacks, both on the boat and on the islands.',
@@ -195,7 +195,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     pago: [
       'You book online with a deposit, not the full amount. The deposit for each day tour is in the table above; an overnight stay takes half the total.',
       'The balance is paid on the day of the tour, when the driver picks you up. Nothing else is charged to your card afterwards.',
-      'Paying by card adds a {tarjeta}% web service fee on the amount charged at that moment. It is a payment-processing charge, not part of the tour price, and it does not apply to the balance you pay on the day.',
+      'Paying by card adds a {tarjeta}% web service fee on the amount charged at that moment. It is a payment-processing charge, not part of the tour price, and it does not apply to a balance you pay in cash on the day. Paying the driver by card that day, for the balance or the comarca tax, carries a {tarjeta}% card fee.',
       'Bring cash. There is no ATM anywhere in the archipelago, and the island kiosks, the bars and the mola sellers do not take cards — whatever you did not bring with you, you do not have.',
     ],
 
@@ -240,7 +240,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: 'Is the Guna Yala tax included in the tour price?',
-        a: 'No, and no operator includes it. It is a comarca entry fee that goes to the Guna community, collected at the border checkpoint on the way in, in cash or by card to the driver: ${impExtranjero} per foreign visitor and ${impResidente} for Panamanian residents who show a passport or residency card.',
+        a: 'No, and no operator includes it. It is a comarca entry fee that goes to the Guna community, collected at the border checkpoint on the way in, in cash or by card to the driver with a {tarjeta}% card fee: ${impExtranjero} per foreign visitor and ${impResidente} for Panamanian residents who show a passport or residency card.',
       },
       {
         q: 'Do I have to pay the whole tour up front?',
@@ -248,7 +248,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: 'Why is there a {tarjeta}% fee when I pay by card?',
-        a: 'It is the web service fee for processing a card payment, added to the amount charged at that moment. It is not part of the tour price and it does not apply to the balance you pay on the day of the tour.',
+        a: 'It is the web service fee for processing a card payment, added to the amount charged at that moment. It is not part of the tour price and it does not apply to a balance you pay in cash on the day of the tour; paying the driver by card that day carries a {tarjeta}% card fee too.',
       },
       {
         q: 'How much cash should I bring to San Blas?',
@@ -354,7 +354,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     fueraH2: 'Lo que el precio no incluye',
     impuestoTitulo: 'El impuesto de la comarca de Guna Yala',
     impuestoTexto:
-      '${impExtranjero} por visitante extranjero y ${impResidente} para residentes panameños que muestren pasaporte o carné de residencia. No forma parte del precio de ningún tour, ni aquí ni en ninguna otra agencia: es una entrada al territorio que va a la comunidad Guna y se cobra en la frontera de Guna Yala al entrar, en efectivo o con tarjeta al conductor. Cuéntalo en el presupuesto antes de salir de la ciudad: es lo que más veces sorprende a quien no lo sabía.',
+      '${impExtranjero} por visitante extranjero y ${impResidente} para residentes panameños que muestren pasaporte o carné de residencia. No forma parte del precio de ningún tour, ni aquí ni en ninguna otra agencia: es una entrada al territorio que va a la comunidad Guna y se cobra en la frontera de Guna Yala al entrar, en efectivo o con tarjeta al conductor con un recargo del {tarjeta}%. Cuéntalo en el presupuesto antes de salir de la ciudad: es lo que más veces sorprende a quien no lo sabía.',
     fueraIntro: 'Además del impuesto, esto es en lo que de verdad vas a gastar:',
     fuera: [
       'Bebidas alcohólicas y snacks, tanto en la lancha como en las islas.',
@@ -369,7 +369,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     pago: [
       'Se reserva en línea con un abono, no con el total. El abono de cada tour de un día está en la tabla de arriba; una estadía se reserva con la mitad del total.',
       'El saldo se paga el día del tour, cuando el conductor pasa a buscarte. Después no se le cobra nada más a tu tarjeta.',
-      'Pagar con tarjeta añade un {tarjeta}% de costo por servicio web sobre lo que se cobra en ese momento. Es un cargo de procesamiento, no parte del precio del tour, y no se aplica al saldo que pagas el día del viaje.',
+      'Pagar con tarjeta añade un {tarjeta}% de costo por servicio web sobre lo que se cobra en ese momento. Es un cargo de procesamiento, no parte del precio del tour, y no se aplica al saldo que pagas en efectivo el día del viaje. Si ese día le pagas al conductor con tarjeta, el saldo o el impuesto de la comarca, se cobra con un recargo del {tarjeta}%.',
       'Lleva efectivo. En todo el archipiélago no hay un solo cajero automático, y ni los kioscos de la isla ni los bares ni quien vende molas aceptan tarjeta: lo que no llevaste, no lo tienes.',
     ],
 
@@ -414,7 +414,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: '¿El impuesto de Guna Yala va incluido en el precio del tour?',
-        a: 'No, y ninguna agencia lo incluye. Es una entrada a la comarca que va a la comunidad Guna y se cobra en el puesto fronterizo al entrar, en efectivo o con tarjeta al conductor: ${impExtranjero} por visitante extranjero y ${impResidente} para residentes panameños que muestren pasaporte o carné de residencia.',
+        a: 'No, y ninguna agencia lo incluye. Es una entrada a la comarca que va a la comunidad Guna y se cobra en el puesto fronterizo al entrar, en efectivo o con tarjeta al conductor con un recargo del {tarjeta}%: ${impExtranjero} por visitante extranjero y ${impResidente} para residentes panameños que muestren pasaporte o carné de residencia.',
       },
       {
         q: '¿Hay que pagar el tour completo por adelantado?',
@@ -422,7 +422,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: '¿Por qué hay un {tarjeta}% al pagar con tarjeta?',
-        a: 'Es el costo por servicio web de procesar un pago con tarjeta, que se suma a lo que se cobra en ese momento. No es parte del precio del tour y no se aplica al saldo que pagas el día del viaje.',
+        a: 'Es el costo por servicio web de procesar un pago con tarjeta, que se suma a lo que se cobra en ese momento. No es parte del precio del tour y no se aplica al saldo que pagas en efectivo el día del viaje; si ese día le pagas al conductor con tarjeta, también lleva un recargo del {tarjeta}%.',
       },
       {
         q: '¿Cuánto efectivo hay que llevar a San Blas?',
@@ -528,7 +528,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     fueraH2: 'Was im Preis nicht enthalten ist',
     impuestoTitulo: 'Die Gebühr des Comarca Guna Yala',
     impuestoTexto:
-      '${impExtranjero} pro ausländischem Besucher und ${impResidente} für Personen mit Wohnsitz in Panama, die Reisepass oder Aufenthaltskarte vorzeigen. Sie ist in keinem Tourpreis enthalten, weder bei uns noch bei einem anderen Anbieter: Es ist eine Gebühr für das Betreten des Gebiets, die der Guna-Gemeinschaft zugutekommt und bei der Einreise an der Grenze von Guna Yala erhoben wird, bar oder per Karte beim Fahrer. Planen Sie sie ein, bevor Sie die Stadt verlassen — es ist der Punkt, der Reisende am häufigsten überrascht.',
+      '${impExtranjero} pro ausländischem Besucher und ${impResidente} für Personen mit Wohnsitz in Panama, die Reisepass oder Aufenthaltskarte vorzeigen. Sie ist in keinem Tourpreis enthalten, weder bei uns noch bei einem anderen Anbieter: Es ist eine Gebühr für das Betreten des Gebiets, die der Guna-Gemeinschaft zugutekommt und bei der Einreise an der Grenze von Guna Yala erhoben wird, bar oder per Karte beim Fahrer gegen {tarjeta}% Gebühr. Planen Sie sie ein, bevor Sie die Stadt verlassen — es ist der Punkt, der Reisende am häufigsten überrascht.',
     fueraIntro: 'Über die Gebühr hinaus geben Sie erfahrungsgemäß dafür Geld aus:',
     fuera: [
       'Alkoholische Getränke und Snacks, im Boot wie auf den Inseln.',
@@ -543,7 +543,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     pago: [
       'Sie buchen online mit einer Anzahlung, nicht mit dem vollen Betrag. Die Anzahlung je Tagestour steht in der Tabelle oben; bei einer Übernachtung ist es die Hälfte der Gesamtsumme.',
       'Den Rest zahlen Sie am Tag der Tour, wenn der Fahrer Sie abholt. Danach wird Ihrer Karte nichts weiter belastet.',
-      'Bei Kartenzahlung kommen {tarjeta}% Web-Servicegebühr auf den in diesem Moment belasteten Betrag hinzu. Das ist eine Bearbeitungsgebühr, kein Teil des Tourpreises, und sie gilt nicht für den Restbetrag am Reisetag.',
+      'Bei Kartenzahlung kommen {tarjeta}% Web-Servicegebühr auf den in diesem Moment belasteten Betrag hinzu. Das ist eine Bearbeitungsgebühr, kein Teil des Tourpreises, und sie gilt nicht für den Restbetrag, den Sie am Reisetag bar zahlen. Den Rest oder die Gebühr des Comarca können Sie an diesem Tag auch mit Karte beim Fahrer zahlen, dann aber gegen {tarjeta}% Gebühr.',
       'Nehmen Sie Bargeld mit. Im gesamten Archipel gibt es keinen einzigen Geldautomaten, und weder die Kioske auf den Inseln noch die Bars noch die Mola-Verkäuferinnen nehmen Karten — was Sie nicht dabeihaben, haben Sie nicht.',
     ],
 
@@ -588,7 +588,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: 'Ist die Guna-Yala-Gebühr im Tourpreis enthalten?',
-        a: 'Nein, und kein Anbieter schließt sie ein. Es ist eine Eintrittsgebühr für das Comarca, die der Guna-Gemeinschaft zugutekommt und bei der Einreise am Grenzposten erhoben wird, bar oder per Karte beim Fahrer: ${impExtranjero} pro ausländischem Besucher und ${impResidente} für Personen mit Wohnsitz in Panama, die Reisepass oder Aufenthaltskarte vorzeigen.',
+        a: 'Nein, und kein Anbieter schließt sie ein. Es ist eine Eintrittsgebühr für das Comarca, die der Guna-Gemeinschaft zugutekommt und bei der Einreise am Grenzposten erhoben wird, bar oder per Karte beim Fahrer gegen {tarjeta}% Gebühr: ${impExtranjero} pro ausländischem Besucher und ${impResidente} für Personen mit Wohnsitz in Panama, die Reisepass oder Aufenthaltskarte vorzeigen.',
       },
       {
         q: 'Muss ich die Tour im Voraus komplett bezahlen?',
@@ -596,7 +596,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: 'Warum kommen bei Kartenzahlung {tarjeta}% dazu?',
-        a: 'Das ist die Web-Servicegebühr für die Abwicklung einer Kartenzahlung, die auf den in diesem Moment belasteten Betrag aufgeschlagen wird. Sie gehört nicht zum Tourpreis und fällt nicht auf den Restbetrag am Reisetag an.',
+        a: 'Das ist die Web-Servicegebühr für die Abwicklung einer Kartenzahlung, die auf den in diesem Moment belasteten Betrag aufgeschlagen wird. Sie gehört nicht zum Tourpreis und fällt nicht auf den Restbetrag an, den Sie am Reisetag bar zahlen; mit Karte beim Fahrer geht es an diesem Tag ebenfalls nur gegen {tarjeta}% Gebühr.',
       },
       {
         q: 'Wie viel Bargeld sollte ich nach San Blas mitnehmen?',
@@ -702,7 +702,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     fueraH2: 'Ce que le prix ne comprend pas',
     impuestoTitulo: 'La taxe de la comarca Guna Yala',
     impuestoTexto:
-      '${impExtranjero} par visiteur étranger et ${impResidente} pour les résidents panaméens présentant un passeport ou une carte de résidence. Elle ne fait partie du prix d’aucune excursion, ni chez nous ni ailleurs : c’est un droit d’entrée sur le territoire qui revient à la communauté Guna, perçu à la frontière de Guna Yala à l’aller, en espèces ou par carte auprès du chauffeur. Prévoyez-la avant de quitter la ville : c’est ce qui surprend le plus souvent les voyageurs qui l’ignoraient.',
+      '${impExtranjero} par visiteur étranger et ${impResidente} pour les résidents panaméens présentant un passeport ou une carte de résidence. Elle ne fait partie du prix d’aucune excursion, ni chez nous ni ailleurs : c’est un droit d’entrée sur le territoire qui revient à la communauté Guna, perçu à la frontière de Guna Yala à l’aller, en espèces ou par carte auprès du chauffeur, avec des frais de {tarjeta}%. Prévoyez-la avant de quitter la ville : c’est ce qui surprend le plus souvent les voyageurs qui l’ignoraient.',
     fueraIntro: 'Au-delà de la taxe, voici ce qui vous coûtera vraiment de l’argent :',
     fuera: [
       'Boissons alcoolisées et en-cas, aussi bien sur le bateau que sur les îles.',
@@ -717,7 +717,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     pago: [
       'Vous réservez en ligne avec un acompte, pas la totalité. L’acompte de chaque excursion figure dans le tableau ci-dessus ; pour une nuit sur les îles, c’est la moitié du total.',
       'Le solde se règle le jour de l’excursion, au moment où le chauffeur vient vous chercher. Rien d’autre n’est ensuite débité de votre carte.',
-      'Le paiement par carte ajoute {tarjeta}% de frais de service web sur le montant débité à ce moment-là. C’est un frais de traitement, pas une partie du prix de l’excursion, et il ne s’applique pas au solde payé le jour même.',
+      'Le paiement par carte ajoute {tarjeta}% de frais de service web sur le montant débité à ce moment-là. C’est un frais de traitement, pas une partie du prix de l’excursion, et il ne s’applique pas au solde payé en espèces le jour même. Ce jour-là, régler le solde ou la taxe de la comarca par carte auprès du chauffeur se fait avec des frais de {tarjeta}%.',
       'Emportez des espèces. Il n’y a pas un seul distributeur dans tout l’archipel, et ni les kiosques des îles, ni les bars, ni les vendeuses de molas n’acceptent la carte : ce que vous n’avez pas emporté, vous ne l’avez pas.',
     ],
 
@@ -762,7 +762,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: 'La taxe Guna Yala est-elle comprise dans le prix ?',
-        a: 'Non, et aucun opérateur ne l’inclut. C’est un droit d’entrée dans la comarca qui revient à la communauté Guna, perçu au poste frontière à l’aller, en espèces ou par carte auprès du chauffeur : ${impExtranjero} par visiteur étranger et ${impResidente} pour les résidents panaméens présentant un passeport ou une carte de résidence.',
+        a: 'Non, et aucun opérateur ne l’inclut. C’est un droit d’entrée dans la comarca qui revient à la communauté Guna, perçu au poste frontière à l’aller, en espèces ou par carte auprès du chauffeur, avec des frais de {tarjeta}% : ${impExtranjero} par visiteur étranger et ${impResidente} pour les résidents panaméens présentant un passeport ou une carte de résidence.',
       },
       {
         q: 'Faut-il payer la totalité à l’avance ?',
@@ -770,7 +770,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: 'Pourquoi {tarjeta}% de plus en payant par carte ?',
-        a: 'Ce sont les frais de service web pour traiter un paiement par carte, ajoutés au montant débité à ce moment-là. Ils ne font pas partie du prix de l’excursion et ne s’appliquent pas au solde réglé le jour même.',
+        a: 'Ce sont les frais de service web pour traiter un paiement par carte, ajoutés au montant débité à ce moment-là. Ils ne font pas partie du prix de l’excursion et ne s’appliquent pas au solde réglé en espèces le jour même ; ce jour-là, un paiement par carte auprès du chauffeur se fait aussi avec des frais de {tarjeta}%.',
       },
       {
         q: 'Combien d’espèces faut-il emporter à San Blas ?',
@@ -876,7 +876,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     fueraH2: 'O que o preço não inclui',
     impuestoTitulo: 'A taxa da comarca de Guna Yala',
     impuestoTexto:
-      '${impExtranjero} por visitante estrangeiro e ${impResidente} para residentes panamenhos que apresentem passaporte ou carteira de residência. Não faz parte do preço de nenhum passeio, nem aqui nem em outra agência: é uma entrada no território que vai para a comunidade Guna e é cobrada na fronteira de Guna Yala na ida, em dinheiro ou no cartão com o motorista. Coloque no orçamento antes de sair da cidade — é o que mais pega de surpresa quem não sabia.',
+      '${impExtranjero} por visitante estrangeiro e ${impResidente} para residentes panamenhos que apresentem passaporte ou carteira de residência. Não faz parte do preço de nenhum passeio, nem aqui nem em outra agência: é uma entrada no território que vai para a comunidade Guna e é cobrada na fronteira de Guna Yala na ida, em dinheiro ou no cartão com o motorista, com uma taxa de {tarjeta}%. Coloque no orçamento antes de sair da cidade — é o que mais pega de surpresa quem não sabia.',
     fueraIntro: 'Além da taxa, é nisto que você realmente vai gastar:',
     fuera: [
       'Bebidas alcoólicas e lanches, tanto na lancha quanto nas ilhas.',
@@ -891,7 +891,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
     pago: [
       'A reserva online é feita com um sinal, não com o valor total. O sinal de cada passeio de um dia está na tabela acima; uma estadia se reserva com metade do total.',
       'O saldo é pago no dia do passeio, quando o motorista vem buscar você. Depois disso, nada mais é debitado do seu cartão.',
-      'Pagar com cartão acrescenta {tarjeta}% de custo por serviço web sobre o valor cobrado naquele momento. É uma taxa de processamento, não parte do preço do passeio, e não se aplica ao saldo pago no dia.',
+      'Pagar com cartão acrescenta {tarjeta}% de custo por serviço web sobre o valor cobrado naquele momento. É uma taxa de processamento, não parte do preço do passeio, e não se aplica ao saldo pago em dinheiro no dia. Se nesse dia você pagar o saldo ou a taxa da comarca com cartão ao motorista, o pagamento tem uma taxa de {tarjeta}%.',
       'Leve dinheiro. Em todo o arquipélago não há um único caixa eletrônico, e nem os quiosques da ilha, nem os bares, nem quem vende molas aceitam cartão: o que você não levou, você não tem.',
     ],
 
@@ -936,7 +936,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: 'A taxa de Guna Yala está incluída no preço do passeio?',
-        a: 'Não, e nenhuma agência inclui. É uma entrada na comarca que vai para a comunidade Guna e é cobrada no posto de fronteira na ida, em dinheiro ou no cartão com o motorista: ${impExtranjero} por visitante estrangeiro e ${impResidente} para residentes panamenhos que apresentem passaporte ou carteira de residência.',
+        a: 'Não, e nenhuma agência inclui. É uma entrada na comarca que vai para a comunidade Guna e é cobrada no posto de fronteira na ida, em dinheiro ou no cartão com o motorista, com uma taxa de {tarjeta}%: ${impExtranjero} por visitante estrangeiro e ${impResidente} para residentes panamenhos que apresentem passaporte ou carteira de residência.',
       },
       {
         q: 'É preciso pagar o passeio inteiro adiantado?',
@@ -944,7 +944,7 @@ export const TEXTO_PRECIOS: Record<Locale, TextoPrecios> = {
       },
       {
         q: 'Por que tem {tarjeta}% a mais pagando com cartão?',
-        a: 'É o custo por serviço web de processar um pagamento com cartão, somado ao valor cobrado naquele momento. Não faz parte do preço do passeio e não se aplica ao saldo pago no dia da viagem.',
+        a: 'É o custo por serviço web de processar um pagamento com cartão, somado ao valor cobrado naquele momento. Não faz parte do preço do passeio e não se aplica ao saldo pago em dinheiro no dia da viagem; com cartão ao motorista, nesse dia, também há uma taxa de {tarjeta}%.',
       },
       {
         q: 'Quanto dinheiro em espécie levar para San Blas?',
